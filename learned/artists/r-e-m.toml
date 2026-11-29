@@ -1,8 +1,12 @@
-plays = 1.0
-last = "2026-10-08"
+plays = 1.8207805751280808
+last = "2026-11-29"
 weight = 1.0
 
 [tops."Losing My Religion"]
 plays = 1.0
 last = "2026-10-08"
 liked = true
+
+[tops."Welcome To The Occupation - Remastered"]
+plays = 1.0
+last = "2026-11-29"
