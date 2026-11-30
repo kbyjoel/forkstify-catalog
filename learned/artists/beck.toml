@@ -1,5 +1,5 @@
-plays = 11.520426039135884
-last = "2026-11-02"
+plays = 11.358171947830202
+last = "2026-11-30"
 weight = 1.0
 
 [tops."Everybody's Gotta Learn Sometime"]
@@ -20,8 +20,8 @@ plays = 1.852553936505782
 last = "2026-10-22"
 
 [tops.Phase]
-plays = 1.9025350056933643
-last = "2026-11-02"
+plays = 2.710595134137603
+last = "2026-11-30"
 liked = true
 
 [tops."Star - 2020"]
