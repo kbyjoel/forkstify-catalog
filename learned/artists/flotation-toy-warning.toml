@@ -1,5 +1,5 @@
-plays = 16.373513607809734
-last = "2026-11-06"
+plays = 15.947011848915972
+last = "2026-11-30"
 weight = 1.0
 
 [tops."Donald pleasance"]
@@ -24,8 +24,8 @@ plays = 1.0
 last = "2026-11-02"
 
 [tops."Popstar researching oblivion"]
-plays = 4.402301203753447
-last = "2026-11-06"
+plays = 5.0187616312001815
+last = "2026-11-30"
 
 [connections]
 arcade-fire = 3
