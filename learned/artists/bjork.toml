@@ -1,10 +1,15 @@
-plays = 3.687322343808252
-last = "2026-10-13"
+plays = 6.049559656918101
+last = "2026-12-02"
 weight = 1.0
 
 [tops."Army Of Me - Live"]
 plays = 1.0
 last = "2026-10-13"
+
+[tops.Bachelorette]
+plays = 3.0
+last = "2026-12-02"
+liked = true
 
 [tops.Berghain]
 plays = 1.0

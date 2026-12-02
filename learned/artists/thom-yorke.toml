@@ -1,10 +1,10 @@
-plays = 2.6730810956020883
-last = "2026-11-02"
+plays = 4.385216207350894
+last = "2026-12-02"
 weight = 1.0
 
 [tops.Analyse]
-plays = 1.0
-last = "2026-09-18"
+plays = 2.752123299997893
+last = "2026-12-02"
 
 [tops."Hearing Damage"]
 plays = 1.0

@@ -1,10 +1,14 @@
-plays = 4.372684042236656
-last = "2026-12-01"
+plays = 7.356107795171894
+last = "2026-12-02"
 weight = 1.0
 
+[tops."Moon Fever"]
+plays = 2.0
+last = "2026-12-02"
+
 [tops."Playground Love"]
-plays = 2.5914451830557343
-last = "2026-12-01"
+plays = 3.5816213688505014
+last = "2026-12-02"
 
 [tops."Sexy Boy"]
 plays = 1.7812388591809216

@@ -1,5 +1,5 @@
-plays = 13.110210902358068
-last = "2026-11-25"
+plays = 13.766249331978797
+last = "2026-12-02"
 weight = 1.0
 
 [tops."999.999.999"]
@@ -26,6 +26,10 @@ liked = true
 [tops."Meltdown goo"]
 plays = 1.0
 last = "2026-11-06"
+
+[tops."b&s skit"]
+plays = 1.0
+last = "2026-12-02"
 
 [tops."de la friche 3/4"]
 plays = 1.0
