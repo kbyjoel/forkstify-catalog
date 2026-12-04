@@ -1,10 +1,17 @@
-plays = 2.4877298285837552
+plays = 3.4877298285837552
 last = "2026-12-04"
 weight = 1.0
 
 [tops."Boys Don't Cry"]
 plays = 1.0
 last = "2026-09-10"
+
+[tops."In Between Days"]
+plays = 1.0
+last = "2026-12-04"
+
+[tops."Lovesong - 2010 Remaster"]
+liked = true
 
 [tops.Lullaby]
 plays = 1.0
