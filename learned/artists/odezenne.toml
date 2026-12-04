@@ -45,5 +45,6 @@ plays = 2.871419513355039
 last = "2026-09-25"
 
 [connections]
+andrea-laszlo-de-simone = 4
 fiona-apple = 3
 gwendoline = 4
