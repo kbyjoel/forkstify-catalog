@@ -1,5 +1,5 @@
-plays = 3.0
-last = "2026-09-10"
+plays = 3.172278497485938
+last = "2026-12-04"
 weight = 1.0
 
 [tops."Bigmouth Strikes Again"]
@@ -13,3 +13,7 @@ last = "2026-09-10"
 [tops."There Is a Light That Never Goes Out"]
 plays = 1.0
 last = "2026-09-10"
+
+[tops."This Charming Man"]
+plays = 1.0
+last = "2026-12-04"
