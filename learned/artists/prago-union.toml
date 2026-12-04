@@ -1,8 +1,16 @@
-plays = 3.0
+plays = 5.0
 last = "2026-12-04"
 weight = 1.0
 
 [tops."Apropó"]
+plays = 1.0
+last = "2026-12-04"
+
+[tops."Dezorient express"]
+plays = 1.0
+last = "2026-12-04"
+
+[tops."Myšlenkovej pochod"]
 plays = 1.0
 last = "2026-12-04"
 

@@ -1,6 +1,10 @@
-plays = 1.9268520427343785
-last = "2026-09-30"
+plays = 2.5053316916762345
+last = "2026-12-04"
 weight = 1.0
+
+[tops.Bone]
+plays = 1.0
+last = "2026-12-04"
 
 [tops."Kool Thing"]
 plays = 1.0
