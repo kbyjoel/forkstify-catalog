@@ -1,5 +1,5 @@
-plays = 2.8132458697724774
-last = "2026-10-16"
+plays = 3.335517888027599
+last = "2026-12-04"
 weight = 1.0
 
 [tops."Blister In The Sun"]
@@ -11,3 +11,7 @@ liked = true
 plays = 1.8722053386067754
 last = "2026-10-16"
 liked = true
+
+[tops."Out The Window"]
+plays = 1.0
+last = "2026-12-04"
