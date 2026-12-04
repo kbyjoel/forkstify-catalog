@@ -15,7 +15,7 @@ tops = [
 ]
 
 links = [
-  { to = "tata-bojs", type = "audience" },
+  { to = "tata-bojs", type = "scene" },
   { to = "mnaga-a-zdorp", type = "audience" },
   { to = "monkey-business", type = "audience" },
   { to = "roman-holy", type = "audience" },
