@@ -1,4 +1,4 @@
-plays = 4.487729828583755
+plays = 6.487729828583755
 last = "2026-12-04"
 weight = 1.0
 
@@ -11,7 +11,7 @@ plays = 1.0
 last = "2026-12-04"
 
 [tops."Lovesong - 2010 Remaster"]
-plays = 1.0
+plays = 3.0
 last = "2026-12-04"
 liked = true
 
