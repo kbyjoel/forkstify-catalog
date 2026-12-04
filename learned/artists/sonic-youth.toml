@@ -1,8 +1,12 @@
-plays = 2.5053316916762345
+plays = 4.5053316916762345
 last = "2026-12-04"
 weight = 1.0
 
 [tops.Bone]
+plays = 1.0
+last = "2026-12-04"
+
+[tops."Bull In The Heather (Album Version)"]
 plays = 1.0
 last = "2026-12-04"
 
@@ -11,5 +15,5 @@ plays = 1.0
 last = "2026-09-30"
 
 [tops."Teen Age Riot (Album Version)"]
-plays = 1.0
-last = "2026-09-10"
+plays = 1.7240928324953129
+last = "2026-12-04"
