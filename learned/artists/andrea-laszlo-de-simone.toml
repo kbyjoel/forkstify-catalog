@@ -1,8 +1,10 @@
-plays = 8.219439985172963
+plays = 9.219439985172963
 last = "2026-12-07"
 weight = 1.4285714626312256
 
 [tops.Conchiglie]
+plays = 1.0
+last = "2026-12-07"
 liked = true
 
 [tops."Fiore mio"]
