@@ -1,10 +1,14 @@
-plays = 11.327427905164
-last = "2026-12-02"
+plays = 12.072212956709357
+last = "2026-12-08"
 weight = 1.4285714626312256
 
 [tops."Everything in Its Right Place"]
 plays = 1.0
 last = "2026-09-15"
+
+[tops."Go Slowly"]
+plays = 1.0
+last = "2026-12-08"
 
 [tops."In Limbo"]
 plays = 2.0
