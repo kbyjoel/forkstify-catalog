@@ -1,6 +1,10 @@
-plays = 1.0
-last = "2026-11-06"
+plays = 1.8855572812966264
+last = "2026-12-08"
 weight = 1.4285714626312256
+
+[tops."Big Bad Mo"]
+plays = 1.0
+last = "2026-12-08"
 
 [tops."H.O.O.D"]
 plays = 1.0
