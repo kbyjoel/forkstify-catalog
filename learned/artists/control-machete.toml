@@ -1,5 +1,5 @@
-plays = 19.861294142206877
-last = "2026-11-07"
+plays = 18.65524225192216
+last = "2026-12-08"
 weight = 1.0
 
 [tops."Comprendes, Mendes?"]
@@ -11,8 +11,8 @@ plays = 2.702023260146559
 last = "2026-11-07"
 
 [tops."Danzón"]
-plays = 6.875303220433724
-last = "2026-11-07"
+plays = 7.111643231456132
+last = "2026-12-08"
 liked = true
 
 [tops.Ileso]
@@ -36,6 +36,7 @@ liked = true
 [connections]
 asian-dub-foundation = 2
 iam = 3
+kneecap = 3
 mano-negra = 3
 manu-chao = 2
 rage-against-the-machine = 3
