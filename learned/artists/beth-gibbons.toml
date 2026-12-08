@@ -1,15 +1,15 @@
-plays = 6.2586346240194635
-last = "2026-11-30"
+plays = 8.07132893601047
+last = "2026-12-08"
 weight = 1.0
 
 [tops.Mysteries]
-plays = 4.047411395777461
-last = "2026-11-30"
+plays = 4.926282232360239
+last = "2026-12-08"
 liked = true
 
 [tops.Show]
-plays = 1.0
-last = "2026-09-08"
+plays = 1.7077785097321176
+last = "2026-12-08"
 
 [tops."Tom The Model"]
 plays = 1.9849225533211117

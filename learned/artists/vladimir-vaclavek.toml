@@ -9,3 +9,6 @@ last = "2026-09-11"
 [tops."Zeleny Vinecek"]
 plays = 1.0
 last = "2026-09-11"
+
+[connections]
+traband = 3
