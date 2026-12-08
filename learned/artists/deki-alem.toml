@@ -1,7 +1,11 @@
-plays = 1.0
+plays = 2.0
 last = "2026-12-08"
 weight = 1.0
 
 [tops.Shadowman]
+plays = 1.0
+last = "2026-12-08"
+
+[tops."Undercover Ecstasy"]
 plays = 1.0
 last = "2026-12-08"
