@@ -16,7 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "genesis-owusu", type = "audience" },
+  { to = "genesis-owusu", type = "similar" },
   { to = "fat-dog", type = "audience" },
   { to = "wet-leg", type = "audience" },
   { to = "man-woman-chainsaw", type = "audience" },
