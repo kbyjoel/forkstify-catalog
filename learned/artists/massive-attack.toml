@@ -1,10 +1,14 @@
-plays = 6.865429611745859
-last = "2026-12-02"
+plays = 7.710746635244026
+last = "2026-12-08"
 weight = 1.0
 
 [tops."Paradise Circus"]
 plays = 1.8822002547785925
 last = "2026-10-13"
+
+[tops."Ritual Spirit"]
+plays = 1.0
+last = "2026-12-08"
 
 [tops.Teardrop]
 plays = 1.0
