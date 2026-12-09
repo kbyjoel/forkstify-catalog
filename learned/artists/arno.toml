@@ -1,7 +1,12 @@
-plays = 3.4570506131826484
+plays = 5.457050613182648
 last = "2026-12-09"
 weight = 1.0
 added = true
+
+[tops."Il est tombé du ciel"]
+plays = 1.0
+last = "2026-12-09"
+liked = true
 
 [tops."Je ne veux pas être grand"]
 plays = 1.0
@@ -12,3 +17,7 @@ liked = true
 plays = 2.4570506131826484
 last = "2026-12-09"
 liked = true
+
+[tops."Trouble In Mind"]
+plays = 1.0
+last = "2026-12-09"
