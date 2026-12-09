@@ -1,11 +1,15 @@
-plays = 3.7778541645383847
-last = "2026-11-16"
+plays = 4.46184135839228
+last = "2026-12-09"
 weight = 1.0
 added = true
 
 [tops."Eusa: VIII. Penn Ar Lann"]
 plays = 1.0
 last = "2026-11-16"
+
+[tops."La Valse d'Amélie (Version piano)"]
+plays = 1.0
+last = "2026-12-09"
 
 [tops."La valse d'Amélie"]
 plays = 2.7778541645383847
