@@ -6,3 +6,7 @@ added = true
 [tops."Baise les gens"]
 plays = 1.0
 last = "2026-09-25"
+
+[links.le-klub-des-7]
+strength = 4
+how = "similar"
