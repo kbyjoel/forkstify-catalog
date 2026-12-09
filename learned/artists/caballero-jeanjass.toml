@@ -1,6 +1,14 @@
-plays = 1.0
+plays = 3.0
 last = "2026-12-09"
 weight = 1.0
+
+[tops.Bae]
+plays = 1.0
+last = "2026-12-09"
+
+[tops."Comic sans MS"]
+plays = 1.0
+last = "2026-12-09"
 
 [tops."Les Tiktoks de Bardella"]
 plays = 1.0
