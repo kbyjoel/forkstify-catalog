@@ -1,6 +1,7 @@
 plays = 2.0
 last = "2026-09-11"
 weight = 1.0
+added = true
 
 [tops."Vzpomínka"]
 plays = 1.0

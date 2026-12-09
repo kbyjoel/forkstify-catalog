@@ -1,6 +1,7 @@
 plays = 3.895705202204839
 last = "2026-10-16"
 weight = 1.0
+added = true
 
 [tops."Chanter pour ceux qui sont loin de chez eux"]
 plays = 1.0

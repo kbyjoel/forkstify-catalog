@@ -1,6 +1,7 @@
 plays = 1.0
 last = "2026-12-04"
 weight = 1.4285714626312256
+added = true
 
 [tops."The Place Where He Inserted the Blade"]
 plays = 1.0

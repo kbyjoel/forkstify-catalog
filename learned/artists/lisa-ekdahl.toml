@@ -1,6 +1,7 @@
 plays = 10.992418273579958
 last = "2026-11-17"
 weight = 1.0
+added = true
 
 [tops.Daybreak]
 plays = 1.0

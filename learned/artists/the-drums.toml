@@ -1,6 +1,7 @@
 plays = 2.8573113988121084
 last = "2026-10-19"
 weight = 1.0
+added = true
 
 [tops.Days]
 plays = 1.0

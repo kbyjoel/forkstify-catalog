@@ -1,6 +1,7 @@
 plays = 3.708600512284752
 last = "2026-11-02"
 weight = 1.0
+added = true
 
 [tops."Always Love"]
 skipped = 1

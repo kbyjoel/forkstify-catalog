@@ -1,6 +1,7 @@
 plays = 3.0
 last = "2026-11-16"
 weight = 1.4285714626312256
+added = true
 
 [tops."(Getting Some) Fun out of Life"]
 plays = 1.0

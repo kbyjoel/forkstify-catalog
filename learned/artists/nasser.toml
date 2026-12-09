@@ -1,6 +1,7 @@
 plays = 6.586902412724855
 last = "2026-10-10"
 weight = 1.0
+added = true
 
 [tops."Chaos A.D"]
 plays = 1.0

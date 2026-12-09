@@ -1,6 +1,7 @@
 plays = 1.0
 last = "2026-10-15"
 weight = 1.4285714626312256
+added = true
 
 [tops."La vie est un long fleuve de merde"]
 plays = 1.0

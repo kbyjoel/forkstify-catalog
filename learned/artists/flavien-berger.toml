@@ -1,6 +1,7 @@
 plays = 13.766249331978797
 last = "2026-12-02"
 weight = 1.0
+added = true
 
 [tops."999.999.999"]
 plays = 1.0

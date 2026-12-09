@@ -1,6 +1,7 @@
 plays = 2.9401448720811567
 last = "2026-09-17"
 weight = 1.0
+added = true
 
 [tops."Au café du canal"]
 skipped = 1
