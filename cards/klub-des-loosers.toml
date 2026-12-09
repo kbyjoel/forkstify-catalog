@@ -16,7 +16,7 @@ tops = [
 ]
 
 links = [
-  { to = "le-klub-des-7", type = "similar" },
+  { to = "le-klub-des-7", type = "audience" },
   { to = "soklak", type = "audience" },
   { to = "lucio-bukowski", type = "audience" },
   { to = "roce", type = "audience" },

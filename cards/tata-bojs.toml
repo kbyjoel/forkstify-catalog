@@ -19,6 +19,4 @@ links = [
   { to = "david-stypka", type = "audience" },
   { to = "mnaga-a-zdorp", type = "audience" },
   { to = "prago-union", type = "audience" },
-  { to = "traband", type = "similar" },
-  { to = "boo", type = "scene" },
 ]
