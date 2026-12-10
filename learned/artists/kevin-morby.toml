@@ -1,11 +1,12 @@
-plays = 4.559937386355004
-last = "2026-10-23"
+plays = 4.8000023635363664
+last = "2026-12-10"
 weight = 1.0
 added = true
 
 [tops."100,000"]
-plays = 1.9774692939481615
-last = "2026-09-30"
+plays = 2.510068711487708
+last = "2026-12-10"
+liked = true
 
 [tops.Congratulations]
 plays = 1.0
@@ -19,5 +20,5 @@ last = "2026-09-14"
 plays = 1.0
 last = "2026-09-21"
 
-[connections]
-cat-power = 3
+[links.cat-power]
+strength = 3
