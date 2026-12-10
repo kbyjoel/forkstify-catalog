@@ -1,5 +1,5 @@
-plays = 23.84524946106382
-last = "2026-12-08"
+plays = 25.664803974820526
+last = "2026-12-10"
 weight = 1.0
 added = true
 
@@ -12,13 +12,13 @@ plays = 1.9482160191351572
 last = "2026-10-15"
 
 [tops.Numb]
-plays = 4.693644346453706
-last = "2026-10-15"
+plays = 4.794366964915808
+last = "2026-12-10"
 liked = true
 
 [tops.Roads]
-plays = 5.605351709868238
-last = "2026-12-04"
+plays = 6.479059178176026
+last = "2026-12-10"
 liked = true
 
 [tops."Sour Times"]
