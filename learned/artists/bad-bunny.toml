@@ -1,4 +1,4 @@
-plays = 4.729322938180214
+plays = 5.729322938180214
 last = "2026-12-10"
 weight = 1.0
 added = true
@@ -14,3 +14,7 @@ last = "2026-12-10"
 [tops.NUEVAYoL]
 plays = 1.0
 last = "2026-10-02"
+
+[tops."¿Quien Tu Eres?"]
+plays = 1.0
+last = "2026-12-10"
