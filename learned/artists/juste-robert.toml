@@ -1,5 +1,5 @@
-plays = 4.0
-last = "2026-10-22"
+plays = 4.308156296168594
+last = "2026-12-11"
 weight = 1.0
 added = true
 
@@ -20,9 +20,22 @@ last = "2026-10-22"
 plays = 1.0
 last = "2026-10-22"
 
-[connections]
-bob-dylan = 2
-dominique-a = 3
-francoiz-breut = 3
-kevin-morby = 3
-leonard-cohen = 3
+[tops."Pissenlits de lumières"]
+plays = 1.0
+last = "2026-12-11"
+liked = true
+
+[links.bob-dylan]
+strength = 2
+
+[links.dominique-a]
+strength = 3
+
+[links.francoiz-breut]
+strength = 3
+
+[links.kevin-morby]
+strength = 3
+
+[links.leonard-cohen]
+strength = 3

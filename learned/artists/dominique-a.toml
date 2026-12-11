@@ -1,5 +1,5 @@
-plays = 7.65535304313968
-last = "2026-11-27"
+plays = 8.258928387640118
+last = "2026-12-11"
 weight = 1.0
 added = true
 
@@ -32,3 +32,7 @@ last = "2026-10-16"
 [tops."Rendez-nous la lumière"]
 plays = 1.0
 last = "2026-09-07"
+
+[tops."Retour Au Quartier Lointain"]
+plays = 1.0
+last = "2026-12-11"
