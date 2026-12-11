@@ -1,7 +1,11 @@
-plays = 4.262323202736676
-last = "2026-11-25"
+plays = 5.011018890703217
+last = "2026-12-11"
 weight = 1.0
 added = true
+
+[tops."Ginette (Corps de mots)"]
+plays = 1.0
+last = "2026-12-11"
 
 [tops."Je chante"]
 plays = 3.2623232027366758

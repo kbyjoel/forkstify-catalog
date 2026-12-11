@@ -1,5 +1,5 @@
-plays = 2.7694597719381457
-last = "2026-11-25"
+plays = 3.6061738948267164
+last = "2026-12-11"
 weight = 1.0
 added = true
 
@@ -11,3 +11,7 @@ liked = true
 [tops."Au creux de ton bras"]
 plays = 1.0
 last = "2026-11-25"
+
+[tops."Je reviens"]
+plays = 1.0
+last = "2026-12-11"
