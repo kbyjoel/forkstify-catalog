@@ -1,14 +1,16 @@
-plays = 4.0
-last = "2026-11-12"
+plays = 5.582820808819355
+last = "2026-12-11"
 weight = 1.4285714626312256
 added = true
 
 [tops."Gaston Miron"]
-plays = 1.0
-last = "2026-11-12"
+plays = 1.8957052022048388
+last = "2026-12-11"
 liked = true
 
 [tops."Jean Genet"]
+plays = 1.0
+last = "2026-12-11"
 liked = true
 
 [tops."Omaya, Pt. 3"]
