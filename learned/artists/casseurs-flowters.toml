@@ -3,7 +3,22 @@ last = "2026-11-06"
 weight = 1.0
 added = true
 
+[tops."18h30 - Bloqué"]
+liked = true
+albums = ["Orelsan et Gringe sont les Casseurs Flowters"]
+
+[tops."22h31 - Fais les backs"]
+liked = true
+albums = ["Orelsan et Gringe sont les Casseurs Flowters"]
+
 [tops."Inachevés"]
 plays = 1.0
 last = "2026-11-06"
+liked = true
+
+[tops."Si facile"]
+liked = true
+albums = ["Comment c'est loin"]
+
+[albums."Orelsan et Gringe sont les Casseurs Flowters"]
 liked = true
