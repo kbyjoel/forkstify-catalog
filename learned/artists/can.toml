@@ -28,6 +28,9 @@ plays = 2.932845810726623
 last = "2026-09-22"
 liked = true
 
+[albums."Tago Mago"]
+liked = true
+
 [links.archive]
 strength = 3
 

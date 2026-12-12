@@ -19,3 +19,6 @@ last = "2026-11-06"
 [tops."Un deux trois"]
 plays = 1.9811888466490064
 last = "2026-10-15"
+
+[albums."Cabadzi x Blier"]
+liked = true

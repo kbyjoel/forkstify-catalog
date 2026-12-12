@@ -77,3 +77,6 @@ last = "2026-10-21"
 [tops.Vous]
 plays = 2.0
 last = "2026-10-21"
+
+[albums."Le Fil"]
+liked = true
