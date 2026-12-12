@@ -6,3 +6,13 @@ added = true
 [tops."Qui de nous deux"]
 plays = 1.0
 last = "2026-09-09"
+
+[tops."Ton écho"]
+liked = true
+albums = ["Qui de nous deux"]
+
+[albums."Je dis aime"]
+liked = true
+
+[albums."Qui de nous deux"]
+liked = true
