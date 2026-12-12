@@ -26,3 +26,12 @@ last = "2026-09-22"
 [tops."Vitamin C"]
 plays = 2.932845810726623
 last = "2026-09-22"
+liked = true
+
+[links.archive]
+strength = 3
+
+[links.radiohead]
+strength = 3
+how = "influence"
+why = ["Kid A-era Radiohead draws on Can's hypnotic grooves and studio experimentation."]
