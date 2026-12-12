@@ -2,10 +2,14 @@ plays = 3.0
 last = "2026-09-12"
 weight = 1.0
 added = true
+starts = 1
 
 [tops."Hand in My Pocket"]
 plays = 1.0
 last = "2026-09-12"
+
+[tops."Hand in My Pocket - 2015 Remaster"]
+liked = true
 
 [tops.Ironic]
 plays = 1.0
