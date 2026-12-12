@@ -20,5 +20,4 @@ links = [
   { to = "the-kills", type = "similar" },
   { to = "deus", type = "audience" },
   { to = "the-dandy-warhols", type = "similar" },
-  { to = "cake", type = "scene", note = "Wry, deadpan mid-90s California alt-rock with quirky arrangements and dry humour." },
 ]
