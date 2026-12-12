@@ -2,6 +2,7 @@ plays = 21.412292737434466
 last = "2026-12-07"
 weight = 1.0
 added = true
+starts = 1
 
 [tops."Donald pleasance"]
 plays = 8.711758570220304
@@ -29,5 +30,5 @@ plays = 6.973215520604954
 last = "2026-12-02"
 liked = true
 
-[connections]
-arcade-fire = 3
+[links.arcade-fire]
+strength = 3
