@@ -11,3 +11,14 @@ last = "2026-10-16"
 plays = 1.916351242694219
 last = "2026-12-09"
 liked = true
+
+[links.oscar-peterson]
+strength = 3
+how = "influence"
+why = ["Virtuoso Canadian jazz piano that shaped Gonzales's playing."]
+
+[links.oscar-peterson-trio]
+strength = 3
+
+[links.yann-tiersen]
+strength = 3

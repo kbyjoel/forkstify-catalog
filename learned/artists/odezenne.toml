@@ -6,10 +6,17 @@ added = true
 [tops."Bouche à lèvres"]
 plays = 1.9339193426665793
 last = "2026-09-25"
+liked = true
+
+[tops.Caprice]
+liked = true
 
 [tops."Chewing gum"]
 plays = 1.0
 last = "2026-10-15"
+
+[tops.Hardcore]
+liked = true
 
 [tops.Houston]
 plays = 3.674927165774288
@@ -20,6 +27,12 @@ liked = true
 plays = 4.250374111954349
 last = "2026-11-06"
 
+[tops.Keskia]
+liked = true
+
+[tops.Merry-go-round]
+liked = true
+
 [tops.Novembre]
 plays = 1.7782772895314136
 last = "2026-11-11"
@@ -29,6 +42,9 @@ plays = 1.9198382235751414
 last = "2026-11-06"
 liked = true
 
+[tops."Pause Play"]
+liked = true
+
 [tops.Skizo]
 plays = 1.0
 last = "2026-09-25"
@@ -36,16 +52,24 @@ last = "2026-09-25"
 [tops."Souffle le vent"]
 plays = 3.410953536554862
 last = "2026-11-11"
+liked = true
 
 [tops."Tempête"]
 plays = 1.0
 last = "2026-11-11"
 
+[tops."Un corps à prendre"]
+liked = true
+
 [tops.Vilaine]
 plays = 2.871419513355039
 last = "2026-09-25"
 
-[connections]
-andrea-laszlo-de-simone = 4
-fiona-apple = 3
-gwendoline = 4
+[links.andrea-laszlo-de-simone]
+strength = 4
+
+[links.fiona-apple]
+strength = 3
+
+[links.gwendoline]
+strength = 4
