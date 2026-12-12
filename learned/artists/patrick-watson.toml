@@ -10,3 +10,7 @@ last = "2026-10-22"
 [tops."we fly for the ones we love"]
 plays = 1.0
 last = "2026-10-20"
+
+[links.sufjan-stevens]
+strength = 4
+how = "similar"

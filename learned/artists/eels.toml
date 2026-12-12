@@ -16,6 +16,11 @@ liked = true
 plays = 1.0
 last = "2026-10-14"
 
+[links.cake]
+strength = 3
+how = "scene"
+why = ["Wry, deadpan mid-90s California alt-rock with quirky arrangements and dry humour."]
+
 [links.elliott-smith]
 strength = 4
 

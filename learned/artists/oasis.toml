@@ -15,8 +15,23 @@ last = "2026-11-02"
 plays = 1.8923097063067758
 last = "2026-12-02"
 
-[connections]
-arctic-monkeys = 3
+[links.arctic-monkeys]
+strength = 3
+
+[links.blur]
+strength = 5
+how = "scene"
+why = ["The two defining bands of 90s Britpop, guitar anthems steeped in British pop."]
+
+[links.pulp]
+strength = 4
+how = "scene"
+why = ["Britpop headliners of the mid-90s, big singalong choruses about British working-class life."]
+
+[links.the-beatles]
+strength = 4
+how = "influence"
+why = ["Oasis's melodies, harmonies and psychedelic touches descend directly from the Beatles' songbook."]
 
 [declined]
 the-kinks = "2026-11-02"
