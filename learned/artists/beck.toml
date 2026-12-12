@@ -11,6 +11,8 @@ liked = true
 [tops.Loser]
 plays = 1.0
 last = "2026-09-10"
+liked = true
+albums = ["Mellow Gold"]
 
 [tops."No Money No Honey"]
 plays = 1.0
