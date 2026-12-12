@@ -16,10 +16,17 @@ plays = 2.8473296380796818
 last = "2026-11-02"
 liked = true
 
-[connections]
-jay-reatard = 3
-mac-demarco = 4
-the-liminanas = 2
+[albums."So Far So Good"]
+liked = true
+
+[links.jay-reatard]
+strength = 3
+
+[links.mac-demarco]
+strength = 4
+
+[links.the-liminanas]
+strength = 2
 
 [declined]
 la-femme = "2026-10-07"

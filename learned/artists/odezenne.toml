@@ -65,6 +65,18 @@ liked = true
 plays = 2.871419513355039
 last = "2026-09-25"
 
+[albums."DOULA (des couloirs des portières)"]
+liked = true
+
+[albums."DOULA (hypercouleurs)"]
+liked = true
+
+[albums."Dolziger Str. 2"]
+liked = true
+
+[albums.Pouchkine]
+liked = true
+
 [links.andrea-laszlo-de-simone]
 strength = 4
 

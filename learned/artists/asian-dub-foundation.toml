@@ -1,3 +1,6 @@
 plays = 0.0
 weight = 1.0
 added = true
+
+[albums."R.A.F.I."]
+liked = true

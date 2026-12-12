@@ -40,7 +40,14 @@ plays = 1.0
 last = "2026-12-02"
 liked = true
 
-[connections]
-flavien-berger = 3
-flotation-toy-warning = 3
-tame-impala = 3
+[albums."Uomo donna"]
+liked = true
+
+[links.flavien-berger]
+strength = 3
+
+[links.flotation-toy-warning]
+strength = 3
+
+[links.tame-impala]
+strength = 3
