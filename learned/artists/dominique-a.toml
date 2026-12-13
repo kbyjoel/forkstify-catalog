@@ -1,4 +1,4 @@
-plays = 22.18129542664864
+plays = 24.18129542664864
 last = "2026-12-13"
 weight = 1.0
 added = true
@@ -26,6 +26,10 @@ last = "2026-12-13"
 liked = true
 albums = ["La Fossette"]
 
+[tops."L'écho - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
+
 [tops."La folie des hommes - Remasterisé en 2012"]
 plays = 1.0
 last = "2026-12-13"
@@ -43,6 +47,10 @@ liked = true
 albums = ["La Mémoire neuve"]
 
 [tops."Le courage des oiseaux - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
+
+[tops."Le courage des oiseaux - Un disque sourd"]
 plays = 1.0
 last = "2026-12-13"
 
