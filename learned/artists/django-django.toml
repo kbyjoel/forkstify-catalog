@@ -1,6 +1,14 @@
 plays = 0.0
 weight = 1.0
 added = true
+starts = 1
+
+[tops.Default]
+liked = true
+albums = ["Django Django"]
 
 [tops."Year Of The Snake"]
 liked = true
+
+[links.concrete-knives]
+strength = 2
