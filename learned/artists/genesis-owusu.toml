@@ -1,5 +1,5 @@
-plays = 2.0
-last = "2026-12-08"
+plays = 2.962377693298013
+last = "2026-12-13"
 weight = 1.0
 added = true
 starts = 1
@@ -11,3 +11,7 @@ last = "2026-12-08"
 [tops.HELLSTAR]
 plays = 1.0
 last = "2026-12-08"
+
+[tops.STAMPEDE]
+plays = 1.0
+last = "2026-12-13"

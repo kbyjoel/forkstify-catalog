@@ -10,3 +10,6 @@ albums = ["Sexuality"]
 [tops."La ritournelle"]
 plays = 1.0
 last = "2026-10-22"
+
+[albums.Sexuality]
+liked = true
