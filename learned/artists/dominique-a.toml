@@ -1,4 +1,4 @@
-plays = 16.18129542664864
+plays = 19.18129542664864
 last = "2026-12-13"
 weight = 1.0
 added = true
@@ -34,10 +34,18 @@ last = "2026-11-25"
 liked = true
 albums = ["La Mémoire neuve"]
 
+[tops."Le courage des oiseaux - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
+
 [tops."Le travail"]
 plays = 2.6615401868227133
 last = "2026-12-11"
 liked = true
+
+[tops."Les habitudes se perdent - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops."Mes lapins - Remasterisé en 2012"]
 plays = 1.0
@@ -54,6 +62,10 @@ last = "2026-09-07"
 [tops."Retour Au Quartier Lointain"]
 plays = 1.0
 last = "2026-12-11"
+
+[tops."Sous la neige - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops."Trombes d'eau - Remasterisé en 2012"]
 plays = 1.0
