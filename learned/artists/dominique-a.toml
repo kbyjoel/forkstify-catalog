@@ -1,7 +1,11 @@
-plays = 19.18129542664864
+plays = 22.18129542664864
 last = "2026-12-13"
 weight = 1.0
 added = true
+
+[tops."Ce qui sépare - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops."Encore (Version alternative) - Remasterisé en 2012"]
 plays = 1.9482160191351572
@@ -21,6 +25,10 @@ plays = 1.0
 last = "2026-12-13"
 liked = true
 albums = ["La Fossette"]
+
+[tops."La folie des hommes - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops."Le Courage des oiseaux"]
 plays = 1.0
@@ -54,6 +62,10 @@ last = "2026-12-13"
 [tops."Où conduit l'escalier"]
 plays = 2.0
 last = "2026-10-16"
+
+[tops."Passé l'hiver - Remasterisé en 2012"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops."Rendez-nous la lumière"]
 plays = 1.0
