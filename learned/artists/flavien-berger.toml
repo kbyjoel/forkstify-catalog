@@ -2,6 +2,7 @@ plays = 13.766249331978797
 last = "2026-12-02"
 weight = 1.0
 added = true
+starts = 1
 
 [tops."999.999.999"]
 plays = 1.0
@@ -40,7 +41,11 @@ last = "2026-11-06"
 plays = 1.0
 last = "2026-10-15"
 
-[connections]
-air = 3
-bertrand-belin = 3
-odezenne = 4
+[links.air]
+strength = 3
+
+[links.bertrand-belin]
+strength = 3
+
+[links.odezenne]
+strength = 4

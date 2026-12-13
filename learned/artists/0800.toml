@@ -4,3 +4,6 @@ added = true
 
 [tops.Brother]
 liked = true
+
+[links.django-django]
+strength = 3

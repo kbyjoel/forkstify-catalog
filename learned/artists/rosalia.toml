@@ -15,5 +15,8 @@ plays = 1.0
 last = "2026-12-10"
 liked = true
 
+[albums.MOTOMAMI]
+liked = true
+
 [links.bjork]
 strength = 4
