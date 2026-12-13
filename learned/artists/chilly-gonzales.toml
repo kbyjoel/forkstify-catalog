@@ -1,7 +1,11 @@
-plays = 3.545490115698061
-last = "2026-12-09"
+plays = 4.492033177528098
+last = "2026-12-13"
 weight = 1.0
 added = true
+
+[tops."Daft Punk Medley"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops."Message Personnel"]
 plays = 2.0
