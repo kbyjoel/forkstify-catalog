@@ -1,4 +1,4 @@
-plays = 9.578884693973842
+plays = 12.578884693973842
 last = "2026-12-13"
 weight = 1.0
 added = true
@@ -7,9 +7,17 @@ added = true
 plays = 1.0
 last = "2026-12-13"
 
+[tops."Au jour le jour"]
+plays = 1.0
+last = "2026-12-13"
+
 [tops.Berger]
 plays = 1.0
 last = "2026-12-11"
+
+[tops."D'une dune"]
+plays = 1.0
+last = "2026-12-13"
 
 [tops.Douves]
 plays = 1.0
@@ -35,6 +43,10 @@ last = "2026-12-13"
 plays = 1.0
 last = "2026-12-13"
 
+[tops."Le mot juste"]
+plays = 1.0
+last = "2026-12-13"
+
 [tops."Que tu dis"]
 plays = 1.0
 last = "2026-12-13"
@@ -42,3 +54,7 @@ last = "2026-12-13"
 [tops."Un déluge"]
 plays = 1.0
 last = "2026-11-25"
+
+[albums."Cap Waller"]
+plays = 1.0
+last = "2026-12-13"
