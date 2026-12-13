@@ -3,6 +3,10 @@ last = "2026-10-22"
 weight = 1.0
 added = true
 
+[tops."L'amour et la violence"]
+liked = true
+albums = ["Sexuality"]
+
 [tops."La ritournelle"]
 plays = 1.0
 last = "2026-10-22"

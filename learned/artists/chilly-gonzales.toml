@@ -11,9 +11,20 @@ last = "2026-12-13"
 plays = 2.0
 last = "2026-10-16"
 
+[tops.Tearjerker]
+liked = true
+albums = ["Room 29"]
+
+[tops."The Tearjerker Returns"]
+liked = true
+albums = ["Room 29"]
+
 [tops.ZUSHILEAKS]
 plays = 1.916351242694219
 last = "2026-12-09"
+liked = true
+
+[albums."Room 29"]
 liked = true
 
 [links.oscar-peterson]
