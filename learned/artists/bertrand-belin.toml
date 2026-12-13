@@ -1,7 +1,11 @@
-plays = 7.578884693973842
+plays = 9.578884693973842
 last = "2026-12-13"
 weight = 1.0
 added = true
+
+[tops.Altesse]
+plays = 1.0
+last = "2026-12-13"
 
 [tops.Berger]
 plays = 1.0
@@ -24,6 +28,10 @@ plays = 1.0
 last = "2026-11-25"
 
 [tops."Je parle en fou"]
+plays = 1.0
+last = "2026-12-13"
+
+[tops."L'ajournement"]
 plays = 1.0
 last = "2026-12-13"
 
