@@ -11,3 +11,8 @@ liked = true
 [tops."White Keys"]
 plays = 1.0
 last = "2026-09-27"
+
+[links.ekkstacy]
+strength = 3
+how = "scene"
+why = ["Internet-era indie pop blending bedroom guitar with rap-adjacent vocals."]

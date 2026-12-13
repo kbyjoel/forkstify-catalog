@@ -1,0 +1,7 @@
+plays = 0.0
+weight = 1.0
+
+[links.archive]
+strength = 3
+how = "similar"
+why = ["Long, dark, cinematic tracks rising into dense post-rock climaxes."]

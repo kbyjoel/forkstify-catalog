@@ -1,14 +1,32 @@
-plays = 0.0
+plays = 2.0
+last = "2026-12-13"
 weight = 1.0
 added = true
 starts = 1
 
 [tops.Default]
+plays = 1.0
+last = "2026-12-13"
 liked = true
 albums = ["Django Django"]
 
 [tops."Year Of The Snake"]
+plays = 1.0
+last = "2026-12-13"
 liked = true
 
 [links.concrete-knives]
+strength = 2
+
+[links.la-femme]
+strength = 3
+how = "similar"
+why = ["Surf guitars, motorik beats and psychedelic synths with chanted group vocals."]
+
+[links.lcd-soundsystem]
+strength = 3
+how = "similar"
+why = ["Rock bands pulled onto the dancefloor by repetitive electronic beats."]
+
+[links.metronomy]
 strength = 2

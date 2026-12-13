@@ -34,6 +34,12 @@ liked = true
 [links.archive]
 strength = 3
 
+[links.godspeed-you-black-emperor]
+strength = 3
+
+[links.jefferson-airplane]
+strength = 3
+
 [links.radiohead]
 strength = 3
 how = "influence"
