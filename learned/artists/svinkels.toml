@@ -1,7 +1,12 @@
-plays = 4.188626393043478
-last = "2026-11-25"
+plays = 4.852858660597065
+last = "2026-12-17"
 weight = 1.4285714626312256
 added = true
+
+[tops."Association De Gens Normals"]
+plays = 1.0
+last = "2026-12-17"
+liked = true
 
 [tops."Bois mes p...... - Bécane Remix"]
 plays = 1.0
