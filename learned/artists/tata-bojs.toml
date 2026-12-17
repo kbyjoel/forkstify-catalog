@@ -1,11 +1,21 @@
-plays = 1.0
+plays = 2.0
 last = "2026-12-17"
 weight = 1.0
 added = true
 
+[tops."Snová"]
+liked = true
+albums = ["Biorytmy"]
+top = true
+
+[tops."Tanečnice"]
+plays = 1.0
+last = "2026-12-17"
+
 [tops."Umělá"]
 plays = 1.0
 last = "2026-12-17"
+top = false
 
 [links.boo]
 strength = 3
