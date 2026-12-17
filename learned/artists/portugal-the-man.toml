@@ -1,4 +1,4 @@
-plays = 2.718613364416849
+plays = 3.718613364416849
 last = "2026-12-17"
 weight = 1.0
 added = true
@@ -15,6 +15,10 @@ last = "2026-12-17"
 [tops."So Young"]
 plays = 1.0
 last = "2026-09-21"
+
+[tops.'Who’s Gonna Stop Me (feat. "Weird Al" Yankovic)']
+plays = 1.0
+last = "2026-12-17"
 
 [links.tame-impala]
 strength = 4

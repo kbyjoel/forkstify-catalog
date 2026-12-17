@@ -1,11 +1,13 @@
-plays = 1.8957052022048388
-last = "2026-10-20"
+plays = 2.52090117367366
+last = "2026-12-17"
 weight = 1.0
 added = true
 
 [tops.A-Punk]
-plays = 1.0
-last = "2026-10-20"
+plays = 1.802287809256811
+last = "2026-12-17"
+liked = true
+albums = ["Vampire Weekend"]
 
 [tops.Campus]
 plays = 1.0
