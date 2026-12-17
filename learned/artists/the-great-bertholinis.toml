@@ -2,5 +2,6 @@ plays = 0.0
 weight = 1.0
 added = true
 
-[connections]
-traband = 3
+[links.traband]
+strength = 4
+how = "scene"
