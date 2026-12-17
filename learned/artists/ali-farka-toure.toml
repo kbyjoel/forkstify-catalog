@@ -5,3 +5,6 @@ added = true
 [tops."Ai Du - with Ry Cooder"]
 liked = true
 albums = ["Talking Timbuktu"]
+
+[declined]
+romeo-elvis = "2026-12-17"
