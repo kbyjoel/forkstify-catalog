@@ -1,4 +1,4 @@
-plays = 14.977254820739873
+plays = 16.977254820739873
 last = "2026-12-18"
 weight = 1.0
 added = true
@@ -25,6 +25,10 @@ last = "2026-12-18"
 plays = 1.9962091367899788
 last = "2026-12-18"
 
+[tops.Lucie]
+plays = 1.0
+last = "2026-12-18"
+
 [tops."Na sirem mori"]
 plays = 1.9962091367899788
 last = "2026-12-18"
@@ -42,6 +46,10 @@ plays = 1.9962091367899788
 last = "2026-12-18"
 
 [tops."Sedm statecnych trpasliku"]
+plays = 1.0
+last = "2026-12-18"
+
+[tops."Trosecnik / Pani domaci"]
 plays = 1.0
 last = "2026-12-18"
 
