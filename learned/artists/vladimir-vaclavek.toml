@@ -11,6 +11,9 @@ last = "2026-09-11"
 plays = 1.0
 last = "2026-09-11"
 
+[albums."Písně nepísně"]
+liked = true
+
 [links.andrea-laszlo-de-simone]
 strength = 3
 
