@@ -1,4 +1,4 @@
-plays = 10.977254820739873
+plays = 12.977254820739873
 last = "2026-12-18"
 weight = 1.0
 added = true
@@ -35,6 +35,10 @@ last = "2026-12-18"
 plays = 1.9962091367899788
 last = "2026-12-18"
 
+[tops."Sedm statecnych trpasliku"]
+plays = 1.0
+last = "2026-12-18"
+
 [tops."Vlaštovky"]
 plays = 1.0
 last = "2026-12-17"
@@ -44,6 +48,10 @@ albums = ["Přítel člověka"]
 [tops."Zlodej A Dezertér"]
 plays = 1.0
 last = "2026-12-17"
+
+[tops."…a lod pluje"]
+plays = 1.0
+last = "2026-12-18"
 
 [albums."Hyjé!"]
 liked = true
