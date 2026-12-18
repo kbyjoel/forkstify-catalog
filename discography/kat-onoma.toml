@@ -1,0 +1,175 @@
+format = 1
+
+[[release]]
+mbid = "cfe06d3d-02a4-34ca-90fa-e2be59e40bd8"
+title = "Cupid"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Cupid", mbid = "c94f5e99-fb80-486d-ad27-65a7e276775c" },
+  { n = 2, title = "The Ditty of the Drowned Father", mbid = "74f8bc5e-6ce2-4771-91a8-7e69560c1cc1" },
+  { n = 3, title = "Take a Message to Mary", mbid = "e434d11e-98f2-4a20-bab2-16f5a986db8a" },
+  { n = 4, title = "From Pompei", mbid = "f3ed3885-b605-469e-9696-c9cf8f80c3d3" },
+  { n = 5, title = "Wild Thing", mbid = "87c5a41c-59b9-4b9b-b22c-918a09512ef7" },
+  { n = 6, title = "Aphrodite's Lizard", mbid = "c0a023fd-bfba-4753-9520-d0d1db95e0da" },
+  { n = 7, title = "Electric Cant", mbid = "50a0ee35-4f76-4251-b4eb-dd6ec86f752b" },
+  { n = 8, title = "Full Moon, Full Jail", mbid = "2afc3063-ae66-4c88-be4c-b95af6d9917b" },
+  { n = 9, title = "Liar", mbid = "6071c4c0-d5a1-4761-a218-78e839017145" },
+  { n = 10, title = "Cupid", mbid = "60fc0500-91e5-450d-9a31-b4a4385b8629" },
+  { n = 11, title = "Beggar's Law", mbid = "99e91e2c-8cf3-4bf3-91e9-2191bc1401d4" },
+  { n = 12, title = "Mary P.", mbid = "6c9cb571-a18f-48d9-a1b8-d396541fb8ed" },
+  { n = 13, title = "A Nice Mess", mbid = "71cc4d56-bfe9-41b2-9d4d-08cc3f45e9a3" },
+  { n = 14, title = "Sam Song", mbid = "e8d56e2d-8f3f-467c-881a-58af1d56f39f" },
+]
+
+[[release]]
+mbid = "62d971fc-6403-3130-9d20-c2ac7f24c445"
+title = "Stock Phrases"
+type = "album"
+date = "1990-01"
+tracks = [
+  { n = 1, title = "The Animals", mbid = "33b817d5-f14f-4686-bb40-99d6ee919298" },
+  { n = 2, title = "Private Eye", mbid = "cf3f8b96-3b67-480f-9bf3-5fd029188d09" },
+  { n = 3, title = "Lady M.", mbid = "0fe1e96f-48ad-479b-824e-5fbf83ffc1ab" },
+  { n = 4, title = "Lifeguard's Ditty", mbid = "a12c2a3f-686a-4eb8-a7bc-8a3dea47315d" },
+  { n = 5, title = "A Wind That Hungers", mbid = "84858069-50c8-4e44-a6de-d46b3a842405" },
+  { n = 6, title = "The Landscape", mbid = "7751cd1f-d0d3-407c-a95b-9a1d85209e62" },
+  { n = 7, title = "Four Color Game", mbid = "fbf86a5f-0b1d-4ba2-9f32-1f30c7dbc5bc" },
+  { n = 8, title = "Ashbox", mbid = "2c00db61-a73d-469c-8ec6-b5150cf2c703" },
+  { n = 9, title = "Worst Friend", mbid = "0c62c6f6-b105-4fd2-b0ac-de0471978525" },
+  { n = 10, title = "Come on Everybody", mbid = "cb8526b2-b044-4eae-9c21-10c488720859" },
+  { n = 11, title = "Be Bop a Lula", mbid = "9fc7d657-723f-4d23-940b-b7895ded59a3" },
+  { n = 12, title = "Cupid", mbid = "24516556-067d-41d1-988a-574588aab3fa" },
+]
+
+[[release]]
+mbid = "4b14e7c7-a167-48ff-bb51-f330d0498872"
+title = "The radio Remixes"
+type = "ep"
+date = "1992"
+tracks = [
+  { n = 1, title = "New York Mix", mbid = "bf438fcf-26c5-404c-91f8-50ee96ddc87c" },
+  { n = 2, title = "European Mix", mbid = "1c7b5053-95ac-49b5-aad9-54d2936145b2" },
+  { n = 3, title = "Hard Mix", mbid = "e1fa5125-14a5-4317-a60e-e7a1dd45e4b5" },
+  { n = 4, title = "Flowerhouse Mix", mbid = "56563bbb-f1fa-453f-8eef-b1837f6253d8" },
+]
+
+[[release]]
+mbid = "947e7463-8dea-39f4-9acc-010dddf9ec95"
+title = "Billy the Kid"
+type = "album"
+date = "1992-02-21"
+tracks = [
+  { n = 1, title = "The Radio", mbid = "2ec94107-2d98-4408-be30-acb7a39b558a" },
+  { n = 2, title = "Le Désert", mbid = "b9cf1a18-594c-4f9f-94d8-542664dd49d7" },
+  { n = 3, title = "The Gun", mbid = "e17f98be-a581-4ef8-9915-d72d5349dee6" },
+  { n = 4, title = "Will You Dance?", mbid = "a937c0ab-54c5-4a04-a4ac-530f298c51b9" },
+  { n = 5, title = "Riverrun", mbid = "e361ea62-158c-4a64-a36f-920ae9364066" },
+  { n = 6, title = "The Trap", mbid = "df7c77b3-a020-4743-97a0-72ebabfb34af" },
+  { n = 7, title = "Lady of Guadaloupe", mbid = "72eaee56-5a6e-492f-95f7-2b0229b82637" },
+  { n = 8, title = "Memo", mbid = "35ce14fd-a93e-439c-b89d-eec689f2af6d" },
+  { n = 9, title = "B. the K.", mbid = "fbbf556d-6512-4bae-b692-044bfc63f829" },
+  { n = 10, title = "Night Way", mbid = "acf4fdfe-9671-415a-a408-509e371bcbaf" },
+  { n = 11, title = "The Poplars", mbid = "401305f9-a188-4089-b9a7-01fe488a550a" },
+]
+
+[[release]]
+mbid = "9c4b36a7-e88a-3f78-a4ca-b329b0f793a6"
+title = "Post-Scriptum to Billy the Kid"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Le désert (radio edit)", mbid = "9ee83b75-4097-4743-90a3-25bbd162b482" },
+  { n = 2, title = "The Pain", mbid = "5e9409f6-640d-4b3c-bac3-ba5cdce8a635" },
+  { n = 3, title = "The Heart", mbid = "04e9ff4f-0f1a-4c56-bf99-e9a250609c7d" },
+  { n = 4, title = "The Radio (acoustic version)", mbid = "0eee602c-d783-4885-887c-c0b6b3c1cb43" },
+]
+
+[[release]]
+mbid = "4ccd44e9-bfb4-40f7-bb9a-709093f1ce48"
+title = "Idiotic"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "Idiotic", mbid = "a006f6f0-1950-4082-958e-6a4eac4091a9" },
+  { n = 2, title = "Bingo", mbid = "1134653e-b1e1-4cf9-bb4b-ba7b6791ca84" },
+  { n = 3, title = "Radioactivity (Live)", mbid = "dda57dc9-174c-4d16-b8ba-26a93c47d9bb" },
+]
+
+[[release]]
+mbid = "48ed0179-faa5-41f4-83ec-227cf4c60c77"
+title = "La Chambre"
+type = "single"
+date = "1995"
+tracks = [
+  { n = 1, title = "La Chambre (Radio Edit)", mbid = "7989e92b-5f79-491c-bde3-7fec581824fc" },
+  { n = 2, title = "Bingo", mbid = "1134653e-b1e1-4cf9-bb4b-ba7b6791ca84" },
+]
+
+[[release]]
+mbid = "728ed0ad-209b-4d93-93cc-bc034b3394d9"
+title = "La Chambre & Radioactive Tunes"
+type = "ep"
+date = "1995"
+tracks = [
+  { n = 1, title = "La Chambre", mbid = "97448a3a-8ade-4faf-bb58-641c699399d5" },
+  { n = 2, title = "Artificial Life (Alternate Version)", mbid = "c48b8c71-414a-489a-a82e-9eba6d5700f1" },
+  { n = 3, title = "Radioactivity", mbid = "ef619f5a-63b9-451d-b35d-eead8da516c8" },
+  { n = 4, title = "Love Is All Around", mbid = "564fddca-3c8f-442e-929d-98e0bbd54816" },
+]
+
+[[release]]
+mbid = "dcc178b7-2e71-3bee-a7b3-1b07ec808025"
+title = "Far From the Pictures"
+type = "album"
+date = "1995-05-18"
+spotify = "18y2FlCKmTBTzIDZ4Fai8C"
+tracks = [
+  { n = 1, title = "Artificial Life", mbid = "5d644abb-d308-4edf-ab8a-c055ec48b185" },
+  { n = 2, title = "Idiotic", mbid = "a006f6f0-1950-4082-958e-6a4eac4091a9" },
+  { n = 3, title = "Video Chuck", mbid = "282456cf-972e-4514-9a2c-3fe58ca24d15" },
+  { n = 4, title = "La Chambre", mbid = "97448a3a-8ade-4faf-bb58-641c699399d5" },
+  { n = 5, title = "Bingo", mbid = "1134653e-b1e1-4cf9-bb4b-ba7b6791ca84" },
+  { n = 6, title = "A Sad Tale", mbid = "061010a6-9b62-4097-a634-79fbff7033b8" },
+  { n = 7, title = "Reality Show", mbid = "21c87770-737b-4768-83e9-a5b55a4f2b4b" },
+  { n = 8, title = "No Poem", mbid = "d4048886-a512-4d23-9b4a-371ec45700d1" },
+  { n = 9, title = "Love Loop", mbid = "29c062ea-45cf-4a8b-9abd-ba5164f5ba50" },
+  { n = 10, title = "Le Déluge (d'après moi)", mbid = "4c238aca-aae8-456c-90c2-19c5a1af2a99" },
+  { n = 11, title = "Blue Velvet", mbid = "99facb94-47c3-4f02-82cb-05ee1de70857" },
+  { n = 12, title = "John and Mary", mbid = "f5fadb77-4eeb-41ee-ade3-b50ad4d2c2b7" },
+  { n = 13, title = "Missing Shadow Blues", mbid = "baec1c46-948c-4ac8-a567-4dbe25a68f3c" },
+  { n = 14, title = "A Birthday", mbid = "f83ab7e0-d1ba-4b93-babf-353192f48ea2" },
+]
+
+[[release]]
+mbid = "9a2bbd91-3cd1-3cfb-b900-3adb57c32587"
+title = "Kat Onoma"
+type = "album"
+date = "2001-03-06"
+tracks = [
+  { n = 1, title = "Intro", mbid = "da7f5a0f-9c43-4fb9-be2c-e47479d8fcf6" },
+  { n = 2, title = "Que sera votre vie ?", mbid = "a1fd2921-ef49-4762-a673-e162ec201739" },
+  { n = 3, title = "Be Bop De Beep", mbid = "1f7a1713-e12e-4a45-80c2-57c03e4ab46a" },
+  { n = 4, title = "Family dingo", mbid = "45ad7b64-f5ab-4805-9d34-5dfcaa384f01" },
+  { n = 5, title = "Magic", mbid = "3cb67a8a-4e3a-4644-9979-40552206175a" },
+  { n = 6, title = "Parade", mbid = "fd886450-3dbd-4d74-bd97-780fa9b7cb21" },
+  { n = 7, title = "Soirs de Sam", mbid = "c5caed94-7fe4-4aa4-ba48-1703b329acde" },
+  { n = 8, title = "Ghosts Drip", mbid = "60a034ba-f6e4-4196-8787-62e796b4031f" },
+  { n = 9, title = "Old Trouble", mbid = "2b878ed7-697d-4f3c-a08e-aa565732b1bd" },
+  { n = 10, title = "Ballade mexicaine", mbid = "5dacafe5-85a3-4e55-a2cc-0286c64b8c3a" },
+  { n = 11, title = "Tragic Muse", mbid = "57c8e4c5-12f1-43e7-a689-5e973d6c86aa" },
+  { n = 12, title = "La Scie électrique", mbid = "398bdc40-95d7-4d65-a1c4-c4c8b66edd2f" },
+  { n = 13, title = "Change Blues", mbid = "641930e5-ea76-491c-9c07-826e066cd310" },
+  { n = 14, title = "Comme un bruit", mbid = "9c9dd319-9cad-43b9-93e0-a35b522ac56c" },
+]
+
+[[release]]
+mbid = "0b72764f-3b1e-4b3a-b27c-d482d0582d81"
+title = "John & Mary"
+type = "ep"
+date = "2004-07-04"
+tracks = [
+  { n = 1, title = "John & Mary (radio edit)", mbid = "31a44f79-06fb-45bf-8437-122142ca96cb" },
+  { n = 2, title = "John & Mary (remix by Doctor L)", mbid = "0477951c-3ec2-4a3e-abe1-1d51b4e48316" },
+  { n = 3, title = "John & Mary (alternate mix by Luc Tytgat)", mbid = "1085f79d-47b8-4551-b34f-cc301e3b8aaa" },
+]
