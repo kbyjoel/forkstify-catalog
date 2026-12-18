@@ -42,6 +42,23 @@ tracks = [
 ]
 
 [[release]]
+mbid = "0774ed49-3e95-46f0-814f-5d98aa650465"
+title = "Písně nepísně"
+type = "album"
+date = "2003-12-15"
+tracks = [
+  { n = 1, title = "Sen", mbid = "a7913879-ff17-467a-8480-ff437b8c3479" },
+  { n = 2, title = "V některých duších ...", mbid = "209ed334-698c-4092-8a02-b51da5718369" },
+  { n = 3, title = "Drakův let", mbid = "cd6250a7-bbef-4058-9afc-c28911cb7d99" },
+  { n = 4, title = "Blázen", mbid = "95df57b8-6092-4c95-a524-731676ed14c4" },
+  { n = 5, title = "Odlet vlaštovek", mbid = "e48f8c7f-cdb9-4b65-9b6f-915d3e7663e7" },
+  { n = 6, title = "Ptačí herci", mbid = "6d7daf7e-4e28-40c6-ab78-a1f2a498cd08" },
+  { n = 7, title = "Písnička", mbid = "e30e7d4f-141e-439f-97f7-66ac11467ca0" },
+  { n = 8, title = "Shinanai", mbid = "b7df87c6-08de-4341-9bb1-a75c96866e76" },
+  { n = 9, title = "Sedím si", mbid = "92bdc68b-e88e-4559-b482-e974e1062f48" },
+]
+
+[[release]]
 mbid = "587c6425-4248-4fd3-b77d-43e329ca721d"
 title = "Barvy Radugy"
 type = "album"
