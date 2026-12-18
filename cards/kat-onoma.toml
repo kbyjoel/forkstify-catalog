@@ -1,0 +1,24 @@
+format = 1
+name = "Kat Onoma"
+mbid = "a4a52553-0b6a-452f-a9ed-acadbf241065"
+spotify = "4dh1xzgDBJLM5ls3ptLaP5"
+begin = "1981"
+end = "2004"
+origin = "Strasbourg"
+
+tags = ["experimental-rock", "indie-rock", "rock", "fr", "80s"]
+
+tops = [
+  "La chambre",
+  "Cheval mouvement",
+  "Will you dance ?",
+  "Radioactivity",
+  "Lady of guadalupe",
+]
+
+links = [
+  { to = "rodolphe-burger", type = "audience" },
+  { to = "marianne-faithfull", type = "audience" },
+  { to = "arno", type = "similar" },
+  { to = "patti-smith", type = "similar" },
+]
