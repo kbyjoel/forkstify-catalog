@@ -1,0 +1,82 @@
+format = 1
+
+[[release]]
+mbid = "fe70a9c1-6f41-4616-ae03-ac68ca530f25"
+title = "usé marilou/amphétamine"
+type = "single"
+date = "2015-10-15"
+tracks = [
+  { n = 1, title = "marilou", mbid = "ae40f983-1e39-4e35-973b-463e115ee4e2" },
+  { n = 2, title = "amphétamine", mbid = "b85b957a-4586-4467-9914-e4ea6284ba01" },
+]
+
+[[release]]
+mbid = "6614b527-98ff-4699-963b-601d1958c8b2"
+title = "Chien d'la casse"
+type = "album"
+date = "2016-04-26"
+tracks = [
+  { n = 1, title = "Nuke-moi encore", mbid = "24c0bb01-ed02-4a80-8057-553d5f0c1c3a" },
+  { n = 2, title = "Respire", mbid = "9f57e1b8-bb7f-47c6-afec-2813ae7f8730" },
+  { n = 3, title = "Sous mes draps", mbid = "901aea47-a2c8-4810-bf30-f2b919c4203d" },
+  { n = 4, title = "Plusieurs collisions par minute", mbid = "a72d73a8-4115-4d64-ace2-c0c9a4314c73" },
+  { n = 5, title = "Amphétamine", mbid = "20fe85c5-ab35-4a83-b955-a151bd6b2ad2" },
+  { n = 6, title = "Infini", mbid = "6595f397-5cb6-4fbb-9fdb-f36de81545fd" },
+  { n = 7, title = "C'est si lisse", mbid = "3206ebf7-4e74-4879-8877-0979a079d7be" },
+]
+
+[[release]]
+mbid = "ba5d3d04-3a5a-46fe-affc-25df64324b76"
+title = "Live à la Cave 12"
+type = "album"
+date = "2018-01-08"
+tracks = [
+  { n = 1, title = "Amphétamine", mbid = "92e1924b-d4be-436f-b374-e3a60d373816" },
+  { n = 2, title = "Petite Boîte À Rythmes", mbid = "f68a090c-ec17-4f49-9f0f-7f586ca0fb7f" },
+  { n = 3, title = "Asylum", mbid = "06705673-0f07-4cf2-b637-959a7a078b84" },
+  { n = 4, title = "Marilou", mbid = "f8dd352f-5603-42af-a734-ee9ea330a3d9" },
+  { n = 5, title = "Amour noir", mbid = "0dbd4b6d-95ca-4d00-98c1-38eb6d9c3865" },
+  { n = 6, title = "Enfonce-toi Dans La Ville", mbid = "bdc4bc1b-fa29-456a-9ff4-514ca9a15245" },
+  { n = 7, title = "Surmatants", mbid = "d49b1433-ca9d-48b9-a649-9713f37327e4" },
+  { n = 8, title = "Respire", mbid = "c863f111-9bdb-499d-98b7-eb78e4e23d10" },
+]
+
+[[release]]
+mbid = "429940cd-2245-4077-a173-15ca0139f071"
+title = "SELFLIC"
+type = "album"
+date = "2018-06-26"
+tracks = [
+  { n = 1, title = "Dans sa corde", mbid = "d2822de4-a1e5-4505-a0e5-53a4470074eb" },
+  { n = 2, title = "Cardiaque", mbid = "46b70ee2-e0b5-4e7b-a9a7-a4db8e51a577" },
+  { n = 3, title = "Danser un slow avec un Flic", mbid = "2a05842c-d745-41a9-a076-902656740e0b" },
+  { n = 4, title = "Elle seule", mbid = "c3f86039-5187-4157-9bd7-2603a2ffa51f" },
+  { n = 5, title = "Dans un coin", mbid = "8e41b9b6-fc6d-4a0c-a80b-7b7e0db37272" },
+  { n = 6, title = "En 3 secondes", mbid = "6d040a05-fbc7-4292-8bd2-11888afd491f" },
+  { n = 7, title = "Insomnie le temps d'une nuit", mbid = "25316838-0462-479f-9a2b-96199c630ef5" },
+]
+
+[[release]]
+mbid = "b2740f63-f22b-4800-a8e2-d2a123ed0435"
+title = "ça cogne / Falso samurai"
+type = "single"
+date = "2019-03-06"
+tracks = [
+  { n = 1, title = "Falso samurai", mbid = "9639b186-4f85-46d1-a06d-eabd6eb4662c" },
+  { n = 2, title = "Ça cogne", mbid = "fd172816-a426-4d13-9d67-be40a51f84c8" },
+]
+
+[[release]]
+mbid = "0ab2fabc-1285-4402-a6d3-a29791abe3cf"
+title = "Couleur Brique"
+type = "album"
+date = "2022-09-16"
+tracks = [
+  { n = 1, title = "Ok Chef!", mbid = "d3df5619-c1bc-45d2-87fd-e3d37305edbe" },
+  { n = 2, title = "Crush", mbid = "a8d788a6-9320-4e48-a7d8-a3559b25d9c4" },
+  { n = 3, title = "Acétone en Automne", mbid = "d1be575c-845e-4620-9f0f-1f23c8387a98" },
+  { n = 4, title = "Souillé", mbid = "f8e101aa-c821-4709-b3a4-ee3ae2f075d2" },
+  { n = 5, title = "Tamponne moi", mbid = "75d5a10d-6371-4b41-b955-efa8878492f2" },
+  { n = 6, title = "Pour se revoir", mbid = "da28d8bf-1a30-4456-ba13-a1e5e4a5d71c" },
+  { n = 7, title = "Ch'teen movie", mbid = "776ff288-9c15-4c0e-93f0-72b11c577b91" },
+]
