@@ -2,6 +2,16 @@ plays = 0.0
 weight = 1.0
 added = true
 
+[links.beirut]
+strength = 3
+how = "similar"
+why = ["Balkan-tinged brass, accordion and ukulele carrying wistful indie-folk songs."]
+
+[links.calexico]
+strength = 3
+how = "similar"
+why = ["Cinematic folk where trumpets and border-town brass colour melancholic songs."]
+
 [links.traband]
 strength = 4
 how = "scene"

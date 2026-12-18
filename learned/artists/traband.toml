@@ -1,4 +1,4 @@
-plays = 16.977254820739873
+plays = 17.977254820739873
 last = "2026-12-18"
 weight = 1.0
 added = true
@@ -16,6 +16,10 @@ albums = ["Kolotoč"]
 [tops."Evangelium podle Jarouse"]
 liked = true
 albums = ["Kolotoč"]
+
+[tops."Historka z podsveti"]
+plays = 1.0
+last = "2026-12-18"
 
 [tops."Jaromil Hodnepil"]
 plays = 1.0
