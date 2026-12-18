@@ -11,5 +11,24 @@ last = "2026-09-11"
 plays = 1.0
 last = "2026-09-11"
 
-[connections]
-traband = 3
+[links.andrea-laszlo-de-simone]
+strength = 3
+
+[links.baba-zula]
+strength = 3
+
+[links.bertrand-belin]
+strength = 3
+how = "similar"
+why = ["Minimal, cyclical guitar figures carrying spare, enigmatic poetry in a hushed baritone."]
+
+[links.boo]
+strength = 3
+
+[links.leonard-cohen]
+strength = 3
+how = "similar"
+why = ["Low, meditative voices over sparse guitar, songs built like spiritual poems."]
+
+[links.traband]
+strength = 3
