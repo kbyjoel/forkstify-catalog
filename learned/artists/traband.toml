@@ -1,4 +1,4 @@
-plays = 8.977254820739873
+plays = 10.977254820739873
 last = "2026-12-18"
 weight = 1.0
 added = true
@@ -16,8 +16,8 @@ liked = true
 albums = ["Kolotoč"]
 
 [tops.Kolotoc]
-plays = 1.0
-last = "2026-12-17"
+plays = 1.9962091367899788
+last = "2026-12-18"
 
 [tops."Na sirem mori"]
 plays = 1.9962091367899788
@@ -32,8 +32,8 @@ plays = 1.0
 last = "2026-12-18"
 
 [tops."Ponorna reka"]
-plays = 1.0
-last = "2026-12-17"
+plays = 1.9962091367899788
+last = "2026-12-18"
 
 [tops."Vlaštovky"]
 plays = 1.0
