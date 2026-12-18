@@ -1,4 +1,4 @@
-plays = 5.0
+plays = 7.0
 last = "2026-12-18"
 weight = 1.0
 added = true
@@ -7,7 +7,15 @@ added = true
 plays = 1.0
 last = "2026-12-18"
 
+[tops."Blind & Toothless"]
+plays = 1.0
+last = "2026-12-18"
+
 [tops.Haima]
+plays = 1.0
+last = "2026-12-18"
+
+[tops."Living Dead"]
 plays = 1.0
 last = "2026-12-18"
 
@@ -24,6 +32,8 @@ plays = 1.0
 last = "2026-12-18"
 
 [albums."Brothers & Devils"]
+plays = 1.0
+last = "2026-12-18"
 liked = true
 
 [links.beirut]
