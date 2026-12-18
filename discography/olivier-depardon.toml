@@ -1,0 +1,80 @@
+format = 1
+
+[[release]]
+mbid = "0352593e-6fb1-49bf-9f58-d452b3d19ce3"
+title = "Un soleil dans la pluie"
+type = "album"
+date = "2012-02-27"
+tracks = [
+  { n = 1, title = "Naître un jour", mbid = "75230e0e-3618-49e1-b54f-032fe242f370" },
+  { n = 2, title = "Je suis", mbid = "6d599ad2-2f76-40ca-987d-8c1c205669b5" },
+  { n = 3, title = "De bonne heure", mbid = "753fa4ea-8e8c-4ea6-a8b3-0454dcd36724" },
+  { n = 4, title = "L’Objectif", mbid = "43022318-9d39-43bd-8997-fab7b1825460" },
+  { n = 5, title = "En mission", mbid = "358c8ac5-ae20-4b38-a988-27b8e596a18c" },
+  { n = 6, title = "Le vent si fort", mbid = "497f328c-6262-4b05-a8f9-a48de1a414f1" },
+  { n = 7, title = "El Pickin’o", mbid = "79459140-3bf2-4a27-a452-3c79a4b7d48a" },
+  { n = 8, title = "Dans tes yeux", mbid = "2f04c7f2-2890-4473-9d93-87a14b1d7d8f" },
+  { n = 9, title = "Ici - alors", mbid = "a696b238-a5ff-4334-8f43-b1feeca66510" },
+  { n = 10, title = "Un soleil dans la pluie", mbid = "0cb33fa7-a583-4898-b61a-a742c5fa1fd2" },
+  { n = 11, title = "Promesse d’orage", mbid = "8783ce53-eaba-4952-be98-604785014293" },
+]
+
+[[release]]
+mbid = "ceaea3be-e9ee-425c-b0bf-61fc2a2cc4ef"
+title = "Les Saisons du silence"
+type = "album"
+date = "2014-02-23"
+tracks = [
+  { n = 1, title = "Un inventaire", mbid = "63ad5d19-54c9-4f16-806b-4018d4bcfb01" },
+  { n = 2, title = "Une histoire", mbid = "06d78cf1-f0a2-4386-9865-868da5d83dec" },
+  { n = 3, title = "À jamais fait", mbid = "28a7f862-42af-4731-80a3-4e0b792980a0" },
+  { n = 4, title = "Impression soleil dedans", mbid = "65d3e658-8355-40ba-8e7a-271540186dd6" },
+  { n = 5, title = "Laisse agir", mbid = "31529003-4ff3-4bf4-8643-1783d9fe8638" },
+  { n = 6, title = "Sans un bruit", mbid = "b5e472e5-0b8a-4de1-a8eb-517c3053eb2b" },
+  { n = 7, title = "Attrape", mbid = "6f36b619-8838-466b-9a53-1edad4e0ca2f" },
+  { n = 8, title = "De la poussière", mbid = "48ddc81c-ac81-4a94-98bd-7f42322b71e9" },
+  { n = 9, title = "Les Synapses ovales", mbid = "73280b1b-821a-420d-9249-2e48a1d05de1" },
+  { n = 10, title = "Tout arrive", mbid = "12ec3232-5812-4dd1-b264-fa1fcb2011db" },
+]
+
+[[release]]
+mbid = "f288e38a-41eb-417e-8435-c2823c98fc4b"
+title = "Avec Du Noir Avec Du Blanc"
+type = "album"
+date = "2018-05"
+tracks = [
+  { n = 1, title = "Autopsie du foie", mbid = "87dec4ff-4b37-416f-968b-9de640ac6eb6" },
+  { n = 2, title = "La lame de la nuit", mbid = "b267ada0-db2c-45ac-96f4-b3b433191c51" },
+  { n = 3, title = "On le sait", mbid = "25740d11-2491-425a-bfa0-df185eddcd2b" },
+  { n = 4, title = "Avec du noir avec du blanc", mbid = "29373286-e1b5-4814-a7e5-15632bd22cc8" },
+  { n = 5, title = "Un mot", mbid = "d960534f-2009-4188-a9c3-244783f61265" },
+  { n = 6, title = "Rumeur", mbid = "6335cedd-de80-485d-979c-c5b289c6481c" },
+  { n = 7, title = "Horses", mbid = "ced06cb9-4dde-4ac2-aeb0-d70784e79e57" },
+  { n = 8, title = "Un retour en enfer", mbid = "20415d01-467d-4bde-b625-5351a7f88399" },
+  { n = 9, title = "Le bel effort", mbid = "92c8964e-0c40-4810-95fd-1fb3c411bbb1" },
+  { n = 10, title = "Animal au cou tordu", mbid = "4d0320d9-8a5b-4dda-bcae-7e1cd05e362b" },
+]
+
+[[release]]
+mbid = "aef36f85-4d17-4a59-bd14-a03dc71a976b"
+title = "Noir"
+type = "ep"
+date = "2022-05-13"
+tracks = [
+  { n = 1, title = "Binaire", mbid = "a7239a94-fbd7-4e21-8b5f-26cd8427cd03" },
+  { n = 2, title = "Mantra", mbid = "25208297-5f1f-4d18-a2a9-9b577989a9b0" },
+  { n = 3, title = "Tout le temps", mbid = "e2c08843-b17d-482c-911d-fb0ee50c1ed8" },
+  { n = 4, title = "La courbe", mbid = "f03557a6-2e47-450a-991b-1de5d64a40cd" },
+]
+
+[[release]]
+mbid = "3170c6d8-5acd-4948-8058-881c510aa209"
+title = "Blanc"
+type = "ep"
+date = "2023-03-24"
+tracks = [
+  { n = 1, title = "Futur fragile", mbid = "e3d06187-7e17-42bf-8fef-c01b636db504" },
+  { n = 2, title = "Du vent du vendu", mbid = "db86cc02-ea2f-4fa2-a687-9f5c34db5f6e" },
+  { n = 3, title = "La bonne distance", mbid = "9a99f72f-274c-486e-94e2-0b2e01be62ac" },
+  { n = 4, title = "Radio-fréquence", mbid = "58c3e9fd-59c7-4d0e-894d-4498d6f3f4ba" },
+]
