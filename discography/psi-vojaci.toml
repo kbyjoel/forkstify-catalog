@@ -1,0 +1,229 @@
+format = 1
+
+[[release]]
+mbid = "d9d011a9-ba28-30a5-a605-67f796411d43"
+title = "Leitmotiv"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Nebe je zatažený", mbid = "679677f1-4091-41f0-893e-6e816f6fcffe" },
+  { n = 2, title = "Hospoda", mbid = "a4a4d129-9b4c-4912-b7f8-b5701f635f95" },
+  { n = 3, title = "Chce se mi spát", mbid = "1b2222c1-1405-465d-ac50-a9295f54d2dc" },
+  { n = 4, title = "Protínání", mbid = "a653db89-1a4f-44ae-8cef-d791a2371972" },
+  { n = 5, title = "Dotkla", mbid = "fdabc58e-db15-4b72-b680-f56d3958bc56" },
+  { n = 6, title = "Kilián Nedory", mbid = "cceca5b8-c0d6-44c2-bd37-8dc2c9e9f090" },
+]
+
+[[release]]
+mbid = "836dd0aa-5c04-322b-8e6d-8de5f975656b"
+title = "Nalej čistého vína, pokrytče"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Russian mystic pop op. IV.", mbid = "e5317bfb-9882-42a2-aeee-a54f815e6d19" },
+  { n = 2, title = "Bílá a studená", mbid = "e990b129-caab-4308-9a46-ba7ba313b3af" },
+  { n = 3, title = "Poseru se štěstím", mbid = "26f5dd04-6993-47f2-bc6b-f83ac70f73d2" },
+  { n = 4, title = "Russian mystic pop op. II.", mbid = "e981435a-c790-454f-9d99-99b949939bbd" },
+  { n = 5, title = "Marilyn Monroe", mbid = "52bd7cc2-64f9-4eb2-8b13-1300e9e43660" },
+  { n = 6, title = "Strenž dizájr", mbid = "50732ba1-c965-416e-a34b-9c158a719b55" },
+  { n = 7, title = "V září už nikdy netanči", mbid = "712c6617-6ba5-4362-9590-8c482e5f6bf9" },
+  { n = 8, title = "Černý sedlo", mbid = "416da814-15ce-41bf-b561-205cc042d3a0" },
+  { n = 9, title = "Znám svýho známýho", mbid = "bfeacf9d-2a20-40f3-bc19-945ab8aa51b7" },
+]
+
+[[release]]
+mbid = "dc1b770a-3959-3e44-9c1f-9557c66210e0"
+title = "Baroko v Čechách"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Slunce se bojí noci a měsíc je smrt dne", mbid = "a3505f34-35df-47cc-a8e9-7586d915c011" },
+  { n = 2, title = "A tady začíná ten příběh", mbid = "aadaf6a6-e9eb-4985-ace2-e5e44ee7be68" },
+  { n = 3, title = "Slunce vystoupí jen občas", mbid = "d939e594-61db-4569-97dd-a31cd391b41b" },
+  { n = 4, title = "Pane! Jak hluboká je moje touha!", mbid = "2fa27b2e-21b0-4999-8746-b37c5d50e760" },
+  { n = 5, title = "Dnes mé srdce skuté mrazem konečně pochopilo", mbid = "01386bf8-2f4e-48f1-82a1-9a75eb18e6a5" },
+  { n = 6, title = "Znamení od tebe", mbid = "d246162a-57bd-4edb-8dda-dba5ee1cf4c2" },
+  { n = 7, title = "Pes mne často provází", mbid = "05d58740-c2ba-4ec6-a0fc-2bda9ae405af" },
+  { n = 8, title = "A vystavuješ mne nové kruté zkoušce", mbid = "e10aab7c-f728-48cc-98da-1b556a2f163f" },
+  { n = 9, title = "Požár se převalil", mbid = "2d9edf47-adce-4954-a3e0-b9fd0d30c8ee" },
+  { n = 10, title = "Probuzení přišlo jako odveta mému neklidu", mbid = "3ee14142-ef87-43f9-8b94-436e0f72d283" },
+  { n = 11, title = "Dnes jsem nevydržel a povolil svému hladu", mbid = "1f74102c-49d1-49bf-aba1-4195017c753c" },
+  { n = 12, title = "Pokračuji v cestě", mbid = "32eef76a-8db1-4ff5-9a47-38573530b4b5" },
+  { n = 13, title = "Ale co jsi udělal lesu", mbid = "d30f0e86-0576-45c0-99af-62c051499243" },
+  { n = 14, title = "Pane! Vidím jako bych hmatal světlo", mbid = "d19fc6db-8345-4362-8982-d8aea451f5da" },
+  { n = 15, title = "Ležím na zádech a nemohu se pohnout", mbid = "961d4d2f-2eaf-4186-92ca-5a30b23813b7" },
+  { n = 16, title = "Zase přešla zima", mbid = "8821cfe3-8d33-4c6d-91f3-00f43bf316e7" },
+  { n = 17, title = "Smrtí se nekončí", mbid = "667617a9-b616-4f66-87f7-7ada0d4518f6" },
+  { n = 18, title = "Pastýři", mbid = "4ab761aa-73cc-433b-9f7f-c13263d9d71e" },
+  { n = 19, title = "Nádherná noc", mbid = "5c44879a-ed83-41c2-84ab-9fa0afc98078" },
+  { n = 20, title = "Transport", mbid = "101b85d2-4679-4c50-86f8-3aafaca31953" },
+  { n = 21, title = "Dopis Arturovi", mbid = "640d97af-041a-4968-b764-9e99f1d17d4e" },
+  { n = 22, title = "Vzestup", mbid = "784d38f7-c0b5-4b2e-a7e2-2a8326f70b01" },
+  { n = 23, title = "P.S.", mbid = "f418caea-e348-49c6-8340-a4582ac7fd2d" },
+]
+
+[[release]]
+mbid = "fe204478-84a0-4cb7-8904-36c0b0ce3455"
+title = "Sestra"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Vlčí sen, Do města, Jiný příběh", mbid = "ec267aa4-1cec-4aac-8878-f89f4b474ae0" },
+  { n = 2, title = "Ohnivá voda", mbid = "ab99ce84-8f88-4708-b017-32f581ab7fb8" },
+  { n = 3, title = "Cestou", mbid = "d8668dbe-3852-4bc6-b232-aec4d5291d7f" },
+  { n = 4, title = "Ráno, pořád", mbid = "8ec39bcd-9ae9-45ca-ba02-60b715a34f5f" },
+  { n = 5, title = "Kdykoli", mbid = "608ef853-805f-42df-8096-d478b71d8610" },
+  { n = 6, title = "„Teď jděte v pokoji“", mbid = "9f10ad61-272a-4d70-8f7d-ad51fd99141a" },
+  { n = 7, title = "Starý slova", mbid = "fb7ee42c-8872-4de1-9d63-833e499069dc" },
+  { n = 8, title = "Je tam", mbid = "a7ab49cf-ad8b-445c-b30b-d7a8346f73f7" },
+  { n = 9, title = "Já, to mně a B. a obrana", mbid = "e9ca1105-4cd5-48af-8d34-c32e620f280d" },
+]
+
+[[release]]
+mbid = "e919bbda-78ab-3bac-a85f-c18c8f468315"
+title = "Brutální lyrika"
+type = "album"
+date = "1995-04-08"
+tracks = [
+  { n = 1, title = "Zatím", mbid = "30f941e4-634a-417f-b60e-0d02c91a9fa9" },
+  { n = 2, title = "Houpačka", mbid = "0cdece4c-3fd0-4f5c-9a1e-4ed2ea22ede0" },
+  { n = 3, title = "Kruhy", mbid = "34eb9446-e852-4b17-9b52-b343856eaef3" },
+  { n = 4, title = "Brutal Lyric", mbid = "8f732dc5-de91-4216-ae78-f60362e27384" },
+  { n = 5, title = "Ten", mbid = "1fe6056a-057f-4077-99ad-726dc530a35d" },
+  { n = 6, title = "Xtej příběh", mbid = "3875e932-4c49-4e60-8441-0491574b70d0" },
+  { n = 7, title = "Prší 3", mbid = "ba3b16f0-4025-45cd-9a42-54daa68ac5a4" },
+  { n = 8, title = "Ploužák", mbid = "f10e76f9-162e-4c0a-8625-55a6c28c4394" },
+  { n = 9, title = "Nebudu", mbid = "049e5792-450a-4784-818d-afe26eb1a1b4" },
+  { n = 10, title = "Tak akorát dlouhá (Sen v realitě), Vol. 1", mbid = "42816e08-7197-4853-ad7c-e4bb805d44e2" },
+  { n = 11, title = "Tak akorát dlouhá (Sen v realitě), Vol. 2", mbid = "9bb2d67f-1b91-40b8-9cf0-804f5675a3d7" },
+]
+
+[[release]]
+mbid = "ed6feafd-548c-3ec2-a90a-d5f330d8075d"
+title = "Hořící holubi"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Kněz předběhl tramvaj - ještě nic neví", mbid = "3bbae29d-031b-4448-923c-0264d54312ff" },
+  { n = 2, title = "Vše uprostřed: Veverka na stromě první vidí, Krajina a hořící holubi, Město a nic, Údiv veverky a rozmluva se stromem, Slova Ducha, Píseň hořícího holuba, Veverka odchází, Slova Ducha, Město a šepoty, Muž vchází do města, Muž prochází městem, Muž vidí, Muž se otáčí a vidí ženu, Muž jde k ní", mbid = "8137fdd4-1975-4617-a3ea-9124f675edb7" },
+  { n = 3, title = "Kněz se křižuje a tramvaj stojí", mbid = "769f06dc-281f-4c27-8a39-3cb6dde6cf75" },
+]
+
+[[release]]
+mbid = "1b154ad3-ffd1-3a86-a1d6-9120d683dd8f"
+title = "Mučivé vzpomínky"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "V koupelně je vana", mbid = "0187c1ce-c23f-470d-a407-58842b6b0847" },
+  { n = 2, title = "Šeptáme si na rohu", mbid = "fff3c9d6-5a7f-429b-8e37-eaa9fd945631" },
+  { n = 3, title = "Při poruše", mbid = "da9a4bac-9888-4c86-a34e-572a5e3a56d1" },
+  { n = 4, title = "Psycho killer", mbid = "df18d797-083a-40f1-97c7-2237dbd2dd72" },
+  { n = 5, title = "Love song", mbid = "6d957cc3-30de-4c2f-be88-9c03bb0152f2" },
+  { n = 6, title = "Žiletky", mbid = "68f8d454-09e3-4460-8fe4-f1bdc1141e7d" },
+  { n = 7, title = "Jdeš, chodíš...", mbid = "5d5edcda-35eb-4611-a4b1-75a1e7cdf99d" },
+  { n = 8, title = "Nejvyšší vrcholek", mbid = "657680de-fd33-49d4-9569-fc0250699597" },
+  { n = 9, title = "Stinka", mbid = "2f871137-6aa3-4d98-9f01-ea4b35322f5f" },
+  { n = 10, title = "Vzestup", mbid = "ca5ec98b-3d4d-426a-97c2-c025fbd21721" },
+  { n = 11, title = "Kurýři", mbid = "696d0441-9364-48ee-b3ad-3e122016d3a7" },
+  { n = 12, title = "Skok přes Nerudu", mbid = "cbba28e1-966a-4829-acb8-e98cd4c8c5d9" },
+  { n = 13, title = "Co to je?", mbid = "cc717769-091b-4dee-b91c-2a5705b1a414" },
+  { n = 14, title = "Mučivé vzpomínky", mbid = "3575b4ce-008e-4a55-8c94-e441922bdbff" },
+]
+
+[[release]]
+mbid = "a34ff321-cc99-33a3-a3b3-a0fadb56b3ad"
+title = "Myši v poli a jiné příběhy"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Krasobruslař", mbid = "5ba4066a-6382-4410-aa59-b2d7ee06ccde" },
+  { n = 2, title = "Tak akorát", mbid = "5abe825f-97bc-4dca-aa18-d867e9230f4f" },
+  { n = 3, title = "A mluvil hlas", mbid = "a1692296-34d9-4d09-9b06-a43ff148a323" },
+  { n = 4, title = "Sedmiboká", mbid = "2b3db6d3-2553-4443-a2df-d6619c4d18fa" },
+  { n = 5, title = "Pank - Zamyšlení", mbid = "267aa1aa-6f9b-4245-a17d-4a92696e3ad9" },
+  { n = 6, title = "Heja! Heja!", mbid = "a9b4e552-89c6-4812-a284-109143dc8260" },
+  { n = 7, title = "Prší", mbid = "82455c5e-e329-4c4f-a13f-36e815b69eb7" },
+  { n = 8, title = "Myši v poli", mbid = "c3203cdf-ab8c-49f1-85eb-e635ba012a7c" },
+  { n = 9, title = "Malá zimní hudba: Allegro", mbid = "330a1234-c2d9-4daf-a960-bac8bd672cf9" },
+  { n = 10, title = "Malá zimní hudba: Andante", mbid = "95371dd5-3cfc-439d-a73c-7fda163d6c6c" },
+  { n = 11, title = "Malá zimní hudba: Finale. Presto", mbid = "c917d8c1-b071-4d38-a57d-882ba515e09c" },
+  { n = 12, title = "Představy", mbid = "7715c455-4c94-481d-a127-eb0d757e2aa7" },
+  { n = 13, title = "Sou pastýři", mbid = "93c79dd5-c694-41aa-a21f-bcf579c6614a" },
+]
+
+[[release]]
+mbid = "2b32b9e7-d044-36c5-8e22-31de3fc463da"
+title = "U sousedů vyje pes"
+type = "album"
+date = "2001-09"
+tracks = [
+  { n = 1, title = "Znaj se sví známí", mbid = "a9ab4517-5dce-45b9-b89a-eb78fd3b5fc6" },
+  { n = 2, title = "2.2.", mbid = "f5aa1b40-aaff-4bf9-a112-b4e19eab16f7" },
+  { n = 3, title = "O příměří", mbid = "70f460a2-99fc-4a1c-be8a-4b244697caf4" },
+  { n = 4, title = "O cestě", mbid = "5eb6f8a3-0d09-48a2-b96a-dab39ebce32e" },
+  { n = 5, title = "Ty taky / Malá Smuteční hudba", mbid = "83d23089-5a9c-4488-81af-3f175996ef8f" },
+  { n = 6, title = "I Adagio - Moderato – Adagio", mbid = "6b323672-c402-4ece-9425-0f944938c7d2" },
+  { n = 7, title = "II Largo", mbid = "23fcd6d5-5f3d-4dae-b30c-1b156d268cea" },
+  { n = 8, title = "U sousedů vyje pes", mbid = "98ae7d24-c363-4dd6-ba59-62c3d2eee77e" },
+  { n = 9, title = "O holubech a hře", mbid = "7a071e83-9ba6-4855-a19f-2913e0803b29" },
+  { n = 10, title = "O rybníku, břehu a prstenu", mbid = "d48869ae-3e84-4d02-8f1b-98d365310f1d" },
+  { n = 11, title = "O noci", mbid = "9f3d85dc-79fb-4517-8118-de065374655d" },
+  { n = 12, title = "Ráno snu", mbid = "92c9be53-4685-4325-9f75-27bae4291ddc" },
+]
+
+[[release]]
+mbid = "2d3d7c07-f79c-3459-8e71-552957335d3f"
+title = "Slečna Kristýna"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Na statku, pokoj slečny Kristýny", mbid = "b39e2847-f3d2-4200-9533-fae554572323" },
+  { n = 2, title = "Večeře na statku", mbid = "6759481d-e622-4002-9910-bd63ee4872e5" },
+  { n = 3, title = "První strach", mbid = "6fa2160d-4665-41a8-9173-748f6fad815a" },
+  { n = 4, title = "Setkání v salónu", mbid = "833c8ab1-29bb-4b05-838b-c2fe154d3d69" },
+  { n = 5, title = "U obrazu", mbid = "807eef99-e50f-4cbe-bb77-9da07808cb9a" },
+  { n = 6, title = "Odchod ze salónu", mbid = "e96e12de-75e9-466c-9788-eaf6c4a5eb0f" },
+  { n = 7, title = "Zase strach", mbid = "d5a087c3-2459-495f-ab06-cd67a9b24399" },
+  { n = 8, title = "Zase strach - variace", mbid = "079704ac-e7d9-4a06-8e54-2707b6f7722a" },
+  { n = 9, title = "Ženy v domě", mbid = "bafaf9ac-f614-4990-a34b-75222409a15a" },
+  { n = 10, title = "Ten dům je blázinec", mbid = "8f274de1-e1a1-4b5c-8f66-67caa4ba9540" },
+  { n = 11, title = "První vrchol", mbid = "b5432069-d579-4345-99e0-65b769721633" },
+  { n = 12, title = "Nemoc", mbid = "631dab7b-b94c-4a0f-a713-0ec6414d7e33" },
+  { n = 13, title = "Prsten", mbid = "8b602568-8429-46b8-82f3-dbd7dccef98d" },
+  { n = 14, title = "O slečně Kristýně se Siminou", mbid = "5915f1e2-c2e3-49bc-b241-2984fed18c27" },
+  { n = 15, title = "Příjezd doktora", mbid = "62cbaf3a-e42e-4f46-b29e-a111659f5a97" },
+  { n = 16, title = "Sanda jde za slečnou Kristýnou", mbid = "11d36047-9dd1-4f65-8345-31c11b660644" },
+  { n = 17, title = "Záchrana", mbid = "b99cb460-743e-4a9d-b58f-db78905c2fd9" },
+  { n = 18, title = "Další šílený sen", mbid = "8dccd520-92ff-47b0-a3dd-a886bf2381ab" },
+  { n = 19, title = "Simina je Kristýna?", mbid = "62badfaa-1077-4975-b257-8efb2aca2b7e" },
+  { n = 20, title = "Simina je Kristýna? - variace", mbid = "3d8459f9-d803-4820-8d21-e38203e3d6b5" },
+  { n = 21, title = "Není úniku", mbid = "75793c98-f63d-4744-aa81-49c3a8f15f7b" },
+  { n = 22, title = "Kristýna potřetí", mbid = "2747675f-52de-490f-9b09-288749271363" },
+  { n = 23, title = "Nazarie a Simina", mbid = "489043a3-8f9c-40b7-ac11-cea1df7acdb1" },
+  { n = 24, title = "Sanda v okně", mbid = "e904980a-f764-4b37-9ed7-00f3b0b35eb1" },
+  { n = 25, title = "Srdce", mbid = "633431c7-b461-432b-82d1-a00b42f109b4" },
+  { n = 26, title = "Úplně sám", mbid = "aae4c427-d7e6-4a6e-be9d-1a7e0d3f5659" },
+  { n = 27, title = "Činel", mbid = "49a0ca7f-b3f2-48dc-a4c9-fea54202cb2f" },
+]
+
+[[release]]
+mbid = "5573cc05-82f8-4386-802f-565511fad0d6"
+title = "Těžko říct"
+type = "album"
+date = "2003"
+tracks = [
+  { n = 1, title = "Napsal jsem píseň", mbid = "fbd713d6-5bf4-44cf-bbab-c1d55cd24dfe" },
+  { n = 2, title = "Možná moc čaje", mbid = "20aca837-b9d4-4c05-931b-e752ea8cffb6" },
+  { n = 3, title = "Holičky", mbid = "c39ff8dc-0d1b-4870-9f02-57eb025c3fb0" },
+  { n = 4, title = "Tón", mbid = "1b0bbb6f-9def-4fbb-9200-3c531b7f5eed" },
+  { n = 5, title = "Kabátky děravý", mbid = "85925d23-68c6-4806-9ac7-a80a787e15b5" },
+  { n = 6, title = "Kozlík na louce", mbid = "a42695a7-70c8-4c43-9617-2dcee324a2e1" },
+  { n = 7, title = "Musantet", mbid = "0a791a0d-1533-4ffc-95c2-238cb46eb254" },
+  { n = 8, title = "Tón", mbid = "1aa7277c-af81-473b-b866-abd70c5f6cd5" },
+  { n = 9, title = "Těžko říct", mbid = "ff23f248-acef-4bff-9fe4-ef65cdb83dc5" },
+  { n = 10, title = "Prší 5", mbid = "d785746f-4086-4a96-8784-001b1d3d4c30" },
+  { n = 11, title = "Tón", mbid = "ec656a73-4b47-4063-8a37-42a1e7cf726c" },
+  { n = 12, title = "On šíp", mbid = "2edbb97e-92fb-416f-8311-30d485dd4009" },
+  { n = 13, title = "Ježura", mbid = "5499bbc6-49c8-4b79-89a7-b84f89b47e72" },
+]
