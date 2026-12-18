@@ -1,0 +1,171 @@
+format = 1
+
+[[release]]
+mbid = "9ef942dd-fb61-380d-8e22-350049889e07"
+title = "Pigment"
+type = "ep"
+date = "1991"
+tracks = [
+  { n = 1, title = "What’s", mbid = "2527b614-6118-412c-b47f-c1cfac8a2971" },
+  { n = 2, title = "Square Wave", mbid = "72a5513d-2725-4cda-af41-0af82428bcce" },
+  { n = 3, title = "Who’s", mbid = "f575303a-c063-400e-8dbd-308557b3a473" },
+  { n = 4, title = "Honeyrain", mbid = "49e2bb2a-f825-4f97-8619-c4c02b02e3d9" },
+]
+
+[[release]]
+mbid = "e2cbcd78-23d6-3acb-a0bb-9ee69c6cdd68"
+title = "Susurrate"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Pistaccio Places", mbid = "5832114e-680c-472b-9e75-9ebfa4a3a03c" },
+  { n = 2, title = "Swoony", mbid = "8191dc1c-4a67-4a2a-850b-ab38a9025984" },
+  { n = 3, title = "To Alison", mbid = "f23ce88e-de18-4145-a988-3b8f988bd98c" },
+  { n = 4, title = "Ice Cream Star", mbid = "302ba77a-d793-43e9-ac22-ddff5b137d8e" },
+  { n = 5, title = "Sweetabyss", mbid = "a8c73bb5-3ad6-4873-9401-777397cc01f2" },
+  { n = 6, title = "Thorn in Y’r Grip", mbid = "429fed10-6b22-4e67-b12a-8f84d3131456" },
+  { n = 7, title = "Seven", mbid = "0d7e82d1-ac78-4357-84c9-e67f4f1bb0fc" },
+  { n = 8, title = "Absinth", mbid = "b5487e14-f59b-4fca-a8e7-74773dba2d6b" },
+]
+
+[[release]]
+mbid = "40902377-b02c-3d94-8e3c-654c79867736"
+title = "... Fluidtrance Centauri..."
+type = "ep"
+date = "1993-06-28"
+tracks = [
+  { n = 1, title = "Fluidum", mbid = "ea6e310f-5424-468c-a308-193690e371f6" },
+  { n = 2, title = "Alpha Centauri", mbid = "dce21dcf-a4f9-434d-8062-d47d2fb76ae2" },
+  { n = 3, title = "Trance (Between the Stars)", mbid = "656d45f9-4a1a-44c9-93f0-72e50ea719f9" },
+]
+
+[[release]]
+mbid = "31f4d833-ec7e-3e5b-852f-bd888d85bd74"
+title = "Astralavista"
+type = "ep"
+date = "1994"
+tracks = [
+  { n = 1, title = "Sooper Kosmos (Love Stepping in mix)", mbid = "5a166801-7455-46bb-bea1-0a7640763db2" },
+  { n = 2, title = "Surfing on Steam (Chet Desmond Melde Dich mix)", mbid = "5227c8b4-8e08-4bba-9c73-12227482de77" },
+  { n = 3, title = "Vacuum Blow (Mirror FX mix)", mbid = "57f473ac-8825-4128-9bcb-496845ccbde8" },
+  { n = 4, title = "Surfing on Steam (Band Du Lunar mix)", mbid = "c4301230-f787-4e4e-8463-797e11fd1e83" },
+]
+
+[[release]]
+mbid = "38541968-1455-3ecc-bb3f-ca49c08999cd"
+title = "Free-D (Original Soundtrack)"
+type = "album"
+date = "1994"
+tracks = [
+  { n = 1, title = "Vacuum Blow", mbid = "77f4a30d-139a-4b47-9f5b-1993fe4c352a" },
+  { n = 2, title = "Surfing on Stream: Deep Inside the Sun / Endless Experience", mbid = "34c192cb-15f8-46f7-adb1-d71683524323" },
+  { n = 3, title = "Trance (Between the Stars) (Beyond the Brain remix)", mbid = "993338d9-aafe-4d64-b740-8a1b69851df0" },
+  { n = 4, title = "Her Eyes Have It", mbid = "6f54902d-de4d-456d-8ed3-cefe3d99f562" },
+  { n = 5, title = "Sooper Kosmos", mbid = "62269049-0335-4586-abe5-d5ce11f4b29e" },
+  { n = 6, title = "Interstellar Overdose", mbid = "3a4714c5-1f08-4545-9f9d-5f26f39967c9" },
+  { n = 7, title = "Trance II (Between the Stars) (Meadow in Terry's Chair remix)", mbid = "c4105df8-2cac-4237-8a88-90c75cf0a196" },
+]
+
+[[release]]
+mbid = "7390f57b-e055-323c-9188-11bb3ab9a557"
+title = "In Dust 3"
+type = "album"
+date = "1999-05-31"
+tracks = [
+  { n = 1, title = "Just a Fade", mbid = "25c6d7cd-75f9-4048-a3bd-0c4473e00705" },
+  { n = 2, title = "Neon", mbid = "408f34f7-614e-411f-bad9-3757b4307e44" },
+  { n = 3, title = "Winter #22", mbid = "8c8dfd62-6ad6-4b63-bb25-0ac35af46fe9" },
+  { n = 4, title = "Danger", mbid = "8d509961-d9bc-4d6f-9dcc-262ff6d4e71d" },
+  { n = 5, title = "Dumb It", mbid = "1330abe1-f05c-43f8-9f55-6f679eeed8e4" },
+  { n = 6, title = "Go!!!", mbid = "bda0f179-a2fe-49c1-a65a-bee613850cd2" },
+  { n = 7, title = "Noises of Silence", mbid = "bcd4de74-45ea-4043-a4e7-67ff92f208b2" },
+  { n = 8, title = "Ikarie XB1", mbid = "14cf7923-af73-43fc-9215-562ec6c5151b" },
+  { n = 9, title = "Hunted by Demons", mbid = "1fc3a011-e3d2-448d-a535-ebc3a2b001eb" },
+  { n = 10, title = "1+1=11", mbid = "02efb76e-1412-4d23-b3be-436f9a6640c0" },
+]
+
+[[release]]
+mbid = "ac585801-6e7f-3466-9269-f54edc463c7d"
+title = "Dumb It Rmx's"
+type = "album"
+date = "2000-01"
+tracks = [
+  { n = 1, title = "Dumb It (Dumb Band Dumber Mix - B.P.M.Brothers)", mbid = "ded013ec-b3bd-4404-bbe6-19c63ced1137" },
+  { n = 2, title = "Dumb It (Dumb Dum Mix - The Tchendos)", mbid = "6283793b-14c2-4c9f-93b1-8024d37cc0c7" },
+  { n = 3, title = "Dumb It (Dumb Entertainer Mix - DJ Touchwood)", mbid = "501ff0be-ff65-47d7-a557-455bbbb21865" },
+  { n = 4, title = "Dumb It (Breezy Mix - Double L)", mbid = "8b15c9fc-2e1b-4b8d-8273-0b13933eceb5" },
+  { n = 5, title = "Dumb It (Run For Rest Run Mix - Lazy Jimmy)", mbid = "559b0075-b4d2-4430-a40d-a307f28d725c" },
+  { n = 6, title = "Dumb It (Brazilian Schizo Mix - Carlos de Paolo)", mbid = "8c9396c9-40b9-4b4a-bc52-390f3ee4d2cf" },
+  { n = 7, title = "Dumb It (Die Bumte Tschwacht Mix - DJ Drash)", mbid = "4fdb7ab2-472a-4750-8d7b-5d15a30158de" },
+  { n = 8, title = "Dumb It (Default Mix - Servis)", mbid = "78bcd4b2-6949-46ba-86ad-8d6063f4820f" },
+  { n = 9, title = "Neon (Parre's Mix - Silencer)", mbid = "7b0ca630-56f9-4cce-9fe5-13f8e55dd66d" },
+]
+
+[[release]]
+mbid = "a6b7ca4a-9064-3f80-a1dd-86d34b99fb89"
+title = "Slowthinking"
+type = "album"
+date = "2002-10-07"
+tracks = [
+  { n = 1, title = "Synchro", mbid = "9fd4669c-b3e3-4909-b7b6-61f6d43e5e45" },
+  { n = 2, title = "Local Distortion", mbid = "fd5eda3c-4eca-4a75-a4b4-429fed8c1ebc" },
+  { n = 3, title = "I’m (Not Really) Optimistic", mbid = "64fc839a-76ac-4579-9c99-57aae9586a3f" },
+  { n = 4, title = "Miss Underloops I.", mbid = "099268d4-468b-4a20-8fb5-46ee9dc7cfe6" },
+  { n = 5, title = "Bass 2", mbid = "8457958c-8536-4db2-a329-098d93cd35cf" },
+  { n = 6, title = "Good at Frost", mbid = "3084f91d-3c99-42bc-81ae-2812931dc804" },
+  { n = 7, title = "plain.com", mbid = "a8c85f6c-ae93-40d2-aa62-28060c20be48" },
+  { n = 8, title = "Than I’d Have Less Time for Myself", mbid = "9b508b0b-ce33-49de-af04-cf16312781b4" },
+  { n = 9, title = "Miss Underloops II.", mbid = "84cd7507-c8c8-41cc-8cc0-861f05484969" },
+  { n = 10, title = "Happy R", mbid = "82d35a1c-f765-4148-bd45-e6b13bc2fe6b" },
+  { n = 11, title = "www.eost.pluto", mbid = "58aa132b-a8b6-4a50-ba6d-4263950f5f22" },
+  { n = 12, title = "Sensor", mbid = "c79edd78-262f-4255-a86a-e3d6e4c0ca41" },
+  { n = 13, title = "Miss Underloops III.", mbid = "c45a24ee-47d5-4779-8ee5-835a3bb03a72" },
+]
+
+[[release]]
+mbid = "539fc3f8-0d63-4bfb-ab3a-306bae5badd8"
+title = "Local Distortion"
+type = "ep"
+date = "2003"
+tracks = [
+  { n = 1, title = "Local Distortion (original mix)", mbid = "2f1e8193-060f-483c-91cf-dcc5cd493fa8" },
+  { n = 2, title = "Local Distortion (Garcon! rmx)", mbid = "20e1338a-175f-4aae-9072-76d49177f270" },
+  { n = 3, title = "Miss Underloops IV.", mbid = "c53ecf89-6e02-402c-8129-aa0f5bb09d59" },
+  { n = 4, title = "Local Distortion (Not Spectacular, but Oh, So Effective rmx)", mbid = "7f0631fb-a3e4-4fd9-bccc-2f1dff939852" },
+  { n = 5, title = "Local Distortion (Local Band rmx)", mbid = "f0cb4a6a-9155-45b6-99f5-00324fe2655f" },
+  { n = 6, title = "Miss Underloops V.", mbid = "fee40009-8e64-46fc-8cf0-cb144e9b79c3" },
+  { n = 7, title = "Local Distortion (Global Distortion rmx)", mbid = "a7b93ce6-667d-4778-9a89-85c87476fd50" },
+  { n = 8, title = "Looking for Bassline", mbid = "d031bbf3-c6f9-4482-af7f-25bee3b98310" },
+]
+
+[[release]]
+mbid = "62b6ca55-5d50-322b-ba2a-7a3821e49a15"
+title = "IT"
+type = "ep"
+date = "2005"
+tracks = [
+  { n = 1, title = "Do Kids Play Synth?", mbid = "038d3a99-bd48-46d8-921e-c25ed7540906" },
+  { n = 2, title = "V.R.!", mbid = "efe485f7-4d70-4717-aef3-95eb3b798e17" },
+  { n = 3, title = "Perfect Needle", mbid = "cc32ff7b-d235-4118-b987-3dabd91364fb" },
+  { n = 4, title = "Happy R (live)", mbid = "bf4c463e-dc44-4bdd-979f-6ea3e34392d8" },
+  { n = 5, title = "R.V.?", mbid = "f6259bdf-aa76-45b4-875a-e947b2dc34af" },
+]
+
+[[release]]
+mbid = "e3c259f7-bb1d-3fb6-8de4-84621accb58d"
+title = "Watching Black"
+type = "album"
+date = "2006-12-08"
+tracks = [
+  { n = 1, title = "To Work on My Sleep Schedule", mbid = "e93b92f4-2d71-4757-b27f-c0898ef3e884" },
+  { n = 2, title = "V.R.!", mbid = "e5f478c7-edc0-41a6-9800-acfbcca0dcc3" },
+  { n = 3, title = "Wrong Time, Wrong Place", mbid = "b8564fef-f426-4e0e-b6bd-5dd50fc4daba" },
+  { n = 4, title = "Gun and the Stars", mbid = "5714d5bc-d288-44b6-9d59-a1d3da4bade3" },
+  { n = 5, title = "Watching Black White Looking", mbid = "adfa3400-95e2-48f9-adbd-36c7658873f1" },
+  { n = 6, title = "I'm the Exploding", mbid = "43c5a8b9-b853-45ad-9b90-f54032e67cf3" },
+  { n = 7, title = "Thrash About", mbid = "04d7f468-e013-425b-850c-a904a7a493b3" },
+  { n = 8, title = "O.K. (Even If It Doesn't Sound Like)", mbid = "b86e9683-c7d0-424a-9802-fa87e688fb2a" },
+  { n = 9, title = "Immortality", mbid = "ecfe190e-3bb6-4aa5-bdb1-623847e8e5ee" },
+  { n = 10, title = "Hit by a Cyclist", mbid = "81517d75-6760-4c1c-87e6-2ba513dd7e52" },
+  { n = 11, title = "Barbwire", mbid = "746b81ec-0a4b-4779-8b6f-21261a40251a" },
+]
