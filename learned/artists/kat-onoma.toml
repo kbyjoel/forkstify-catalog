@@ -1,9 +1,13 @@
-plays = 2.0
+plays = 3.0
 last = "2026-12-19"
 weight = 1.0
 added = true
 added_on = "2026-12-18"
 starts = 1
+
+[tops.Radioactivity]
+plays = 1.0
+last = "2026-12-19"
 
 [tops."The animals"]
 plays = 1.0
