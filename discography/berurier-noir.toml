@@ -1,0 +1,256 @@
+format = 1
+
+[[release]]
+mbid = "ac89faa6-1506-3520-b8bc-d90e8aeadb13"
+title = "Nada / Gloco"
+type = "ep"
+date = "1983"
+tracks = [
+  { n = 1, title = "La mort au choix", mbid = "46243025-67cc-437b-8056-34bfb7418adb" },
+  { n = 2, title = "Nada", mbid = "99d012ee-a0f6-45b9-b7c1-7d2a3bbd4b3b" },
+  { n = 3, title = "Bûcherons", mbid = "fe812017-6479-4ea8-9967-ba58e3f092de" },
+  { n = 4, title = "Amputé", mbid = "b6406be9-13a6-4f02-a187-f49229700519" },
+  { n = 5, title = "Une petite fille", mbid = "87cf1fa5-752a-4b8d-afe8-844ae7b0dede" },
+  { n = 6, title = "La viande hurle", mbid = "7fe324b1-0446-4330-a4c3-a971de705353" },
+  { n = 7, title = "Les justes", mbid = "5297fcad-2fc6-4e03-b3b1-e133919bbc56" },
+  { n = 8, title = "Gloco", mbid = "c425e523-8ada-4976-bf43-b557c28efd2b" },
+]
+
+[[release]]
+mbid = "2cf03bec-6a6b-36ce-9531-91470f220ed6"
+title = "Macadam Massacre"
+type = "album"
+date = "1984-02"
+spotify = "4kiK1TVA4vwZ7moGmWYODo"
+tracks = [
+  { n = 1, title = "Macadam Massacre", mbid = "67c210e4-8c30-4422-a6e2-a6436b28cba2" },
+  { n = 2, title = "Baston", mbid = "92f55617-19b5-46cf-a8c4-5c834f4f9d2c" },
+  { n = 3, title = "Elsa je t'aime", mbid = "ab0fd2d0-d037-4fe8-aaea-48b2dcf49012" },
+  { n = 4, title = "Chromosome Y", mbid = "ade7ea1e-b252-4c15-a7bb-9a70a71a4be9" },
+  { n = 5, title = "La Nuit noire", mbid = "64e76415-9204-4662-a3ef-3f93e7a10938" },
+  { n = 6, title = "Johnny reviens d'la guerre", mbid = "22a92de9-95d5-4465-a79d-37d37d461bc3" },
+  { n = 7, title = "Frères d'armes", mbid = "2722ff9f-66aa-4d99-bbd5-821623bad4f9" },
+  { n = 8, title = "J'ai peur", mbid = "a1f533b8-2208-4329-aa70-60663bb9acd8" },
+  { n = 9, title = "Manifeste", mbid = "fd981c9c-657d-4a04-aa75-92cfe488504a" },
+  { n = 10, title = "Noir les horreurs", mbid = "410688fa-2c0e-481b-b179-de0aa2acc0d9" },
+]
+
+[[release]]
+mbid = "19c15acd-8572-386b-a123-c9f7bb0b761e"
+title = "Nada"
+type = "ep"
+date = "1985"
+spotify = "5OY6sQJYqn0RGA2vVpgnrn"
+tracks = [
+  { n = 1, title = "La mort au choix", mbid = "46243025-67cc-437b-8056-34bfb7418adb" },
+  { n = 2, title = "Nada 1", mbid = "2350f783-6071-4341-bace-4633e9299779" },
+  { n = 3, title = "Bûcherons", mbid = "fe812017-6479-4ea8-9967-ba58e3f092de" },
+  { n = 4, title = "Nada 2", mbid = "460c0ee0-4d5b-446b-8be8-5a90cc8927c4" },
+  { n = 5, title = "Amputé", mbid = "b6406be9-13a6-4f02-a187-f49229700519" },
+  { n = 6, title = "Nada 3", mbid = "41930586-d52c-4eb1-b67c-1739889bfc0d" },
+]
+
+[[release]]
+mbid = "14f82819-8188-3d42-8a53-2add58561ad9"
+title = "Concerto pour détraqués !"
+type = "album"
+date = "1985-03"
+spotify = "0HBH1uSRVgccYmNOdzV6NL"
+tracks = [
+  { n = 1, title = "Petit agité", mbid = "669cdde0-5bb5-49be-9646-af8bc08282f7" },
+  { n = 2, title = "Vivre libre ou mourir", mbid = "6ea29339-8ea2-4ce5-8aa3-e8acf7f78295" },
+  { n = 3, title = "Conte cruel de la jeunesse", mbid = "6355e5c3-4283-4e90-8a1b-b565c5d0ea4d" },
+  { n = 4, title = "Le Renard", mbid = "316b883c-d2eb-4f7f-bb4d-d25744558ae9" },
+  { n = 5, title = "Les Rebelles", mbid = "f13b38cd-942a-4f26-92ff-d58fff43f98b" },
+  { n = 6, title = "Porcherie", mbid = "6eb3746c-bde9-492c-b1ba-969ba2e7d7cc" },
+  { n = 7, title = "Commando Pernod", mbid = "dd4fb394-8f45-4e21-a378-ac6280e85cb8" },
+  { n = 8, title = "Les Éléphants", mbid = "bbb5e633-6799-422d-b05a-86770d63c50e" },
+  { n = 9, title = "Fils de…", mbid = "e77a63ee-5c52-403d-9a18-4c98d0c8aea3" },
+  { n = 10, title = "Hélène et le sang", mbid = "fafb2804-41ba-43ef-995a-22dbdea970f0" },
+  { n = 11, title = "Il tua son petit frère", mbid = "d7cbe0cd-6c09-4c6c-bf87-b4ae6b8f350e" },
+]
+
+[[release]]
+mbid = "426ed101-9001-3068-8b50-21d4a381d0b1"
+title = "Joyeux merdier"
+type = "ep"
+date = "1985-12"
+spotify = "7xhejBzGsCS6rxPJ2w2CPl"
+tracks = [
+  { n = 1, title = "La mère Noël", mbid = "dd2bb4f3-4467-4db7-a088-e2cd107bd592" },
+  { n = 2, title = "J'aime pas la soupe", mbid = "72a00246-e507-41d5-9453-eb9bb450ce1b" },
+  { n = 3, title = "Vive le feu", mbid = "1792f744-ae9e-464c-8a2d-36b56176080e" },
+  { n = 4, title = "Salut à toi", mbid = "8b6bd3a3-a597-4f55-b89f-2d5933efdf8c" },
+]
+
+[[release]]
+mbid = "9691b36b-cf4b-33a7-a63d-0a97c87859d8"
+title = "L'Empereur Tomato Ketchup"
+type = "single"
+date = "1986-12"
+tracks = [
+  { n = 1, title = "L'Empereur Tomato Ketchup", mbid = "ff25ef8b-02b1-42f1-8344-17aab924e5d7" },
+  { n = 2, title = "Pavillon 36", mbid = "49c6937f-53e9-4cdb-9bd0-57697cc66a88" },
+]
+
+[[release]]
+mbid = "ca70cb05-5f37-4d71-bbee-603abc502576"
+title = "Nada 84"
+type = "ep"
+date = "1987"
+spotify = "2a5KAKgYLwMBQOJYirXViO"
+tracks = [
+  { n = 1, title = "Nada 84", mbid = "b1f74113-39ff-43f4-b1ed-d4b5f1d50f8c" },
+  { n = 2, title = "Les Béruriers sont les rois", mbid = "bd747f62-6a14-424c-bce5-50560c452ab0" },
+  { n = 3, title = "Les Bûcherons", mbid = "6dd34e6c-bd87-42be-8b7b-4a73d1e644fa" },
+  { n = 4, title = "Lobotomie", mbid = "429faf4d-307d-4eb9-9ce5-714ff8ab6ccb" },
+]
+
+[[release]]
+mbid = "6d042997-fa63-3136-924f-26d80ee34d40"
+title = "Abracadaboum !"
+type = "album"
+date = "1987-06"
+spotify = "50sEg6JQSpaYK9Uvzj1bGA"
+tracks = [
+  { n = 1, title = "Nuit apache", mbid = "e13d601b-9d70-4157-8f18-8c1386042ff3" },
+  { n = 2, title = "Ibrahim", mbid = "bf37866d-3fe2-46fb-936e-1e949a3d5464" },
+  { n = 3, title = "Vie de singe", mbid = "184736d4-5f25-4668-978a-ce37631b0a69" },
+  { n = 4, title = "Tzigane, tzigane", mbid = "9e9f6632-7a13-47ea-91df-23d81b8b69c3" },
+  { n = 5, title = "L’Empereur Tomato-Ketchup", mbid = "ff25ef8b-02b1-42f1-8344-17aab924e5d7" },
+  { n = 6, title = "Casse-tête chinois / Joli printemps", mbid = "0f643c1d-dfc2-44e8-838b-cdace4d6c898" },
+  { n = 7, title = "Jim-la-Jungle", mbid = "bdfa5427-6467-41cb-b5c8-8cbb7ffefe8d" },
+  { n = 8, title = "S.O.S", mbid = "2a287355-c3bb-4ced-92d0-22bc4e0d487b" },
+  { n = 9, title = "Descendons dans la rue", mbid = "d3b7bda9-c3ca-4cfe-b765-f2239417839f" },
+  { n = 10, title = "Et hop + Macadam circus", mbid = "ec06aa66-b39a-4fad-b3a8-12b1d7fa531f" },
+]
+
+[[release]]
+mbid = "3a08224b-3ee8-36aa-be19-5072a87a9c7f"
+title = "Bérurier Noir / Haine Brigade"
+type = "ep"
+date = "1988"
+tracks = [
+  { n = 1, title = "Makhnovtchina", mbid = "0990ae0e-23a2-4b7e-8795-d5e070508a96" },
+  { n = 2, title = "Charlestown", mbid = "dce6651b-8dad-4468-8596-ffe537121401" },
+  { n = 3, title = "Nox Lopi", mbid = "7972a7e4-de2e-4d87-9166-a157668d33fa" },
+]
+
+[[release]]
+mbid = "405fed0f-207d-42d0-8620-39a2d2a71d3d"
+title = "Ils veulent nous tuer"
+type = "ep"
+date = "1988"
+spotify = "0U1KejphlLxo8a5jzoTo3C"
+tracks = [
+  { n = 1, title = "On a faim", mbid = "f576f257-03be-4fdc-9cec-817e2d2dbd01" },
+  { n = 2, title = "Et hop !", mbid = "df2d53b1-1e70-4428-b770-de67d0ab2517" },
+  { n = 3, title = "Nuit apache", mbid = "e9aaf7f6-98e2-467a-bc25-2dac5f158f26" },
+  { n = 4, title = "Sur les toits", mbid = "a996e147-85b2-4003-bc18-7b0c178285e5" },
+  { n = 5, title = "Mineurs en danger", mbid = "4fe80ce6-086e-4988-bc64-1731fb7ed836" },
+  { n = 6, title = "La Marche funèbre de la jeunesse suicidaire", mbid = "f83b48f1-fbc7-48b8-8a42-7634f690d738" },
+]
+
+[[release]]
+mbid = "cd6b4dd7-b95f-4b0e-b995-4d83e0cb4bdc"
+title = "Vietnam Laos Cambodge"
+type = "single"
+date = "1988-03"
+tracks = [
+  { n = 1, title = "Vietnam Laos Cambodge", mbid = "c46d5847-cc5c-4725-ad42-77f754fedf7d" },
+  { n = 2, title = "Comme un bouddha", mbid = "376dc4f5-43fd-4ee0-953d-8785387ac69d" },
+]
+
+[[release]]
+mbid = "329536a8-62e7-3f8c-93ef-41ba74771745"
+title = "Souvent fauché, toujours marteau"
+type = "album"
+date = "1989"
+spotify = "4G8Ub5KZYDymPEFsBHARxC"
+tracks = [
+  { n = 1, title = "Scarabée", mbid = "3412a803-ca40-4650-8694-c70a1327b3a0" },
+  { n = 2, title = "Deux clowns", mbid = "6513adb2-558e-4b4e-bee9-d1e5fa5a22df" },
+  { n = 3, title = "Camouflage", mbid = "a6dfd4eb-8ca8-44d0-a557-9cda1f622333" },
+  { n = 4, title = "Soleil noir", mbid = "39642f7e-960a-4d7a-abfa-72ce318071a9" },
+  { n = 5, title = "Carnet de route", mbid = "57209f6c-98b9-4664-a907-fa297e21eaee" },
+  { n = 6, title = "J’suis zinzin", mbid = "fc8ee91a-9bf7-4e74-beaf-dc9d93c3ada9" },
+  { n = 7, title = "Ainsi squattent‐ils", mbid = "0ff6b709-5813-492b-ad2a-feb1bc72cac7" },
+  { n = 8, title = "Quésako", mbid = "ea25fac7-4bec-485c-b6fa-ca27bfc0b995" },
+  { n = 9, title = "Protesta", mbid = "e296c2c1-1618-4a4e-8b3d-834287f932b8" },
+  { n = 10, title = "Djebel", mbid = "d0c34bc1-6ab3-4dc7-b773-5dca93f979a5" },
+  { n = 11, title = "La Danseuse de l’Orient", mbid = "7a596fb5-05ab-44f9-8ef6-b144c910753b" },
+  { n = 12, title = "Clockwork Béru", mbid = "866cdc52-e719-412b-9fc8-69e338fe27c3" },
+]
+
+[[release]]
+mbid = "38f8af8c-fd07-3777-a168-bc03e0300a5d"
+title = "Invisible"
+type = "album"
+date = "2006-12"
+spotify = "7MeCmi4pC6GJvmezpXe9m2"
+tracks = [
+  { n = 1, title = "Le Cerf, le druide et le loup", mbid = "ba2bfe1f-10ac-43cf-a74e-f0fbcc383513" },
+  { n = 2, title = "Coup d'état de la jeunesse", mbid = "543eed41-4879-411d-b643-8073547ad777" },
+  { n = 3, title = "Dans un rêve flamboyant", mbid = "fb77b980-bb61-415e-b0f2-9528964ca59c" },
+  { n = 4, title = "Love in Laos", mbid = "d7e2258b-5d64-4a75-956c-66fd1efc0e00" },
+  { n = 5, title = "Empire State Bulldog", mbid = "520cb34f-4e83-4c0f-ac43-06378313fd9c" },
+  { n = 6, title = "L'Enfant bleu", mbid = "76d16d22-27c2-4496-a712-7b22c57e2f2f" },
+  { n = 7, title = "La Pluie", mbid = "76e8ff86-9b2c-47d0-98b0-50767f379ed6" },
+  { n = 8, title = "On en a marre", mbid = "38c54039-2c9b-4b8f-932b-990d5926a1d1" },
+  { n = 9, title = "La Fille du delta", mbid = "e82c7867-15ec-45ef-9291-b94e26c41cae" },
+  { n = 10, title = "Liberté", mbid = "9061e679-a857-4e03-9b5e-22c571a920ae" },
+  { n = 11, title = "La Piste inconnue", mbid = "da55ce28-f530-4086-82a2-0ab3a061930a" },
+  { n = 12, title = "Quelque part", mbid = "5bdcb0f3-88db-4581-967b-15cc98f8f741" },
+]
+
+[[release]]
+mbid = "81bf21f3-08cd-4b27-b088-ab18bcc0c766"
+title = "Mourir à Paris"
+type = "single"
+date = "2015-11-27"
+spotify = "12Jjnnglv2u2MUIZkBUcI0"
+tracks = [
+  { n = 1, title = "Mourir à Paris", mbid = "062694fc-df2b-4627-95cd-c4f8370660c2" },
+]
+
+[[release]]
+mbid = "15cafc72-2aa6-4410-8993-2334cb8ee373"
+title = "Dérive Mongole #01"
+type = "single"
+date = "2017-03-03"
+spotify = "0Hc3ZsIz65gFxCzpFzXGKr"
+tracks = [
+  { n = 1, title = "Au pays des routes contraires", mbid = "818b7027-cba0-43c0-aa9b-38d8b9c26b8e" },
+]
+
+[[release]]
+mbid = "2e91e1f6-5419-413a-8797-5315bf06dae0"
+title = "Dérive Mongole #02"
+type = "single"
+date = "2017-06-06"
+spotify = "1baxbL4lHtaDGZUozEF6Xl"
+tracks = [
+  { n = 1, title = "Le Cerf, le druide et le loup", mbid = "a5730adf-df77-41ca-aa0a-a11b9bd2db7b" },
+]
+
+[[release]]
+mbid = "f442200c-fff0-41c8-b3e8-9d47167964cd"
+title = "Dérive Mongole #03"
+type = "single"
+date = "2017-11-15"
+spotify = "7xbEqxPI5qCaQHDzZTQtcB"
+tracks = [
+  { n = 1, title = "Chat", mbid = "92de82b3-d1be-4160-9431-dd88916a7450" },
+  { n = 2, title = "La Piste Inconnue", mbid = "ba02c20a-1f80-4fe6-aab8-256fd3136f61" },
+]
+
+[[release]]
+mbid = "d221651e-a576-4c91-a4be-b41f5fb799e4"
+title = "Macadam Massacre"
+type = "ep"
+date = "2026-02-17"
+tracks = [
+  { n = 1, title = "Macadam Massacre", mbid = "415777cc-968f-4e2c-9323-abe19d182d2a" },
+  { n = 2, title = "La Mort au choix (Live Rising Free 08.10.1983)", mbid = "b717e793-3118-4e26-80ba-56ad602e991b" },
+  { n = 3, title = "Bûch'rons (Live Art Béton 01.06.1983)", mbid = "308d656b-1208-4ca6-8167-7c9c518751cd" },
+]
