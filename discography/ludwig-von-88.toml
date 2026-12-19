@@ -1,0 +1,550 @@
+format = 1
+
+[[release]]
+mbid = "adf9a753-d4d0-3db8-b959-5dfbbe0e3ea7"
+title = "Live ?"
+type = "single"
+date = "1985-03"
+tracks = [
+  { n = 1, title = "Un quai de gare", mbid = "38d6cbe1-de81-4b11-a661-b035e0bbe738" },
+  { n = 2, title = "Bilbao", mbid = "5c263e05-e885-430e-af13-e5b79abeb13f" },
+]
+
+[[release]]
+mbid = "9ffebe74-2b70-391f-91d3-180871bc3288"
+title = "Houla la !"
+type = "album"
+date = "1986-03"
+spotify = "44YFTyTdprf5rpG2UQJW7B"
+tracks = [
+  { n = 1, title = "Houla la !", mbid = "598f66ef-cd55-4f75-a0a1-6528b8f4637b" },
+  { n = 2, title = "Pololop (Les iroquois à cheveux verts)", mbid = "4cfd182a-06c3-46a0-8fb0-dd3151482713" },
+  { n = 3, title = "Lapin Billy s'en va t'en guerre", mbid = "645227f9-05eb-4937-a291-324d80017f7f" },
+  { n = 4, title = "Assez !", mbid = "a63e2ad4-e855-4738-9bc2-326ec653f421" },
+  { n = 5, title = "HLM", mbid = "2df7646a-9951-4647-8b87-cb1e1f94697b" },
+  { n = 6, title = "Sur la vie d'mon père", mbid = "a394ffff-9ffc-4cdc-a0fc-fc26cfcdee25" },
+  { n = 7, title = "Marche", mbid = "a09615ed-a8f7-480b-b4a5-6ca14fe18078" },
+  { n = 8, title = "Sur les sentiers de la gloire", mbid = "24a80d19-87a9-4bd1-a5c1-d68f6119ad19" },
+  { n = 9, title = "On m'appelle", mbid = "83808b16-6309-4cd9-bec1-4c7287715f74" },
+  { n = 10, title = "Bilbao (Panoramix)", mbid = "8f4a1d54-8832-44d4-bd8d-1a1b01b675a6" },
+  { n = 11, title = "Le crapeau et la princesse", mbid = "069f7565-b919-4ad7-b5f6-ba49cf425e8d" },
+  { n = 12, title = "Libanais raides", mbid = "264f8609-d43f-409e-a80f-6dd596c38f54" },
+  { n = 13, title = "Bière & punk", mbid = "c7798f90-6244-4cd5-9afc-4c394693832c" },
+]
+
+[[release]]
+mbid = "b93867fa-1067-37f6-bb6c-d1a9d868042a"
+title = "Houlala 2, la mission"
+type = "album"
+date = "1987"
+spotify = "4nZFeQT4BtGdGcYCAbFcvN"
+tracks = [
+  { n = 1, title = "Intro", mbid = "d6618f40-d36e-4106-81ce-ae8a8df76299" },
+  { n = 2, title = "Houlala 2 La Mission", mbid = "cab21932-a2b4-4389-b4c4-c7f5035e2b03" },
+  { n = 3, title = "Louison Bobet Forever", mbid = "c3a1af1a-7142-483c-b4ef-4124a35f0aaa" },
+  { n = 4, title = "William Kramps Le Tueur De Bouchers", mbid = "e09d0edf-2d9f-4a64-ac30-fd3fb0503a56" },
+  { n = 5, title = "Le Manège Enchanté", mbid = "b096156a-7f72-447e-9038-85713374ab56" },
+  { n = 6, title = "Guerriers Balubas", mbid = "4a885440-892a-481d-b5e7-322c4e0d57de" },
+  { n = 7, title = "Marcel Est Amnésique", mbid = "1c5d4749-95bc-43b8-bbcc-ba651d05fa44" },
+  { n = 8, title = "Le Steack De La Mort", mbid = "8ab969e4-3a88-4f46-b487-b6ee6bed68ef" },
+  { n = 9, title = "Un Cri Inutile Sur Un Disque Inutile", mbid = "1ffa5e8e-44f3-4321-93c1-8b32b1c53b88" },
+  { n = 10, title = "Messire Quentin", mbid = "65b20576-156f-4d44-9a54-5cafe90c6dd4" },
+  { n = 11, title = "Les Allumés Krisna", mbid = "42453e35-9cab-43d5-9912-4c2c01d17fa0" },
+  { n = 12, title = "Tuez Les Tous", mbid = "800f3d53-3c1b-4b84-924e-127c7b40ce8c" },
+  { n = 13, title = "Fistfuck Playa Club", mbid = "79abe976-a21a-4c88-b556-46aae00ad228" },
+  { n = 14, title = "Si Jamais Les Oiseaux...", mbid = "ae76c10b-7dba-4f60-bb21-b974cd3331ab" },
+  { n = 15, title = "Mr. Pif Paf", mbid = "31d7b2d1-1a82-4afd-9727-4b8eb7963e3a" },
+  { n = 16, title = "Les Cowboys Et Les Indiens", mbid = "e81e55c6-25a2-480e-a42f-8b4c004b1303" },
+  { n = 17, title = "Les Blobs Attaquent La Plage", mbid = "b67ad9d4-256d-4eaf-a8b8-f6ad8ffcf8dd" },
+  { n = 18, title = "Les Fantastiques Aventures De Monsieur Mac Donald Au Pays Des Merveilles", mbid = "c2dff92b-d619-42cc-a9da-3ec8bf9cf63e" },
+  { n = 19, title = "Trente Millions D'Amis", mbid = "d29b95fe-ae2f-4b65-92d1-6703d640074d" },
+]
+
+[[release]]
+mbid = "eec0dacd-1b26-47a8-a341-daa0f41fb037"
+title = "Louison Bobet for Ever"
+type = "ep"
+date = "1987"
+tracks = [
+  { n = 1, title = "Louison Bobet for Ever", mbid = "02db1507-c3cf-483d-895d-1f1652c1049f" },
+  { n = 2, title = "Crêpe Suzette", mbid = "a33ebeaa-3bef-47a4-a743-a0a3973bf79e" },
+  { n = 3, title = "Bilbao (live)", mbid = "06742df4-61c0-49a2-a50e-99480d525c6b" },
+  { n = 4, title = "Lapin Billy (live)", mbid = "ad5c55e1-554d-4c03-9fcf-d208a4ddfb45" },
+  { n = 5, title = "Vengeur masqué (live)", mbid = "71d39ea5-e66e-45fe-bc9d-32317a4952ab" },
+]
+
+[[release]]
+mbid = "74ad27d8-2eab-464d-a850-22133d4295b3"
+title = "Les Trois P'tits Keupons"
+type = "single"
+date = "1987-02"
+tracks = [
+  { n = 1, title = "Les Trois P'tits Keupons", mbid = "c6dc3892-5c83-4dc5-9f38-5e8bc83f97e6" },
+  { n = 2, title = "Abri atomique", mbid = "1897d955-00de-4841-8b2f-722b3f0aaf5a" },
+]
+
+[[release]]
+mbid = "fd441e55-8c4d-3817-8d39-3d90235c045b"
+title = "Sprint"
+type = "ep"
+date = "1988-09"
+tracks = [
+  { n = 1, title = "Sprint", mbid = "ddd1357a-0201-4552-b66e-19018619128c" },
+  { n = 2, title = "Mon Cœur S'Envole", mbid = "57547c8a-ba79-4308-884f-62f0c9c229cb" },
+  { n = 3, title = "Seoul Bop (In Gold We Trust)", mbid = "471519bf-1304-49bc-b12c-3d745736b07b" },
+  { n = 4, title = "Faux Départ", mbid = "2551163b-e263-4070-ad6d-d4a33d9ce423" },
+  { n = 5, title = "Les Athlètes", mbid = "9f1e03b0-652c-4b43-b8f6-33238a085731" },
+  { n = 6, title = "110 M Haies", mbid = "aaf48903-5371-4b19-ace6-4d3233193511" },
+  { n = 7, title = "Mike Tyson", mbid = "d242b8e7-81ef-45d5-90e0-84c837446ded" },
+  { n = 8, title = "Saut En Longeur", mbid = "e4c0288f-9056-4ee9-a3ce-ae7ed0c64dea" },
+]
+
+[[release]]
+mbid = "ba1d049a-4b9d-30bd-a503-22ebd0bd62bc"
+title = "L.S.D. for Ethiopie (We Are the World)"
+type = "single"
+date = "1990-05"
+tracks = [
+  { n = 1, title = "L.S.D. for Ethiopie (We Are the World)", mbid = "929906c8-c957-47f8-b476-546af5795522" },
+  { n = 2, title = "Bourgogne", mbid = "1e01f2eb-4599-47f3-a662-5a7c447ef581" },
+  { n = 3, title = "Africa Vice", mbid = "25a8af43-7a0e-4e78-b6a0-af9edbac6db1" },
+  { n = 4, title = "Boum", mbid = "65141a1c-3a4f-4dc2-950a-bd548898ac7d" },
+]
+
+[[release]]
+mbid = "9fbe887a-4839-36d0-af91-a035cdd34137"
+title = "Ce jour heureux est plein d’allégresse"
+type = "album"
+date = "1990-12"
+spotify = "6qvzThNg4MbEqDdP5cryR7"
+tracks = [
+  { n = 1, title = "Sous le soleil des tropiques", mbid = "ef2e8388-e082-4077-8692-f1764a705350" },
+  { n = 2, title = "Ce jour heureux est plein d’allégresse", mbid = "03950d42-914c-4b5c-878d-56b07924b8c3" },
+  { n = 3, title = "Nous sommes des babas", mbid = "9ed7614e-6157-40ee-8485-16ac940a2b87" },
+  { n = 4, title = "Dans le jardin d’Allah", mbid = "c84c0c15-616a-4879-bbc2-fb170e8d4396" },
+  { n = 5, title = "Cassage de burnes", mbid = "47ca6baf-d5d4-4b8e-962d-330bf552342d" },
+  { n = 6, title = "Cs 137", mbid = "5ba606bd-7296-43a8-8144-2d633f5d3b82" },
+  { n = 7, title = "Intelligence", mbid = "baaa5204-997e-4bf2-b7a4-968376210a4d" },
+  { n = 8, title = "Krawa pecho", mbid = "2e51e956-b51b-444d-a8d9-8a52a9ea44a8" },
+  { n = 9, title = "Zambeze", mbid = "c8355506-5888-4f4a-a3b8-7bdd7ba70d4a" },
+  { n = 10, title = "New Orleans", mbid = "09bec86e-9907-4c65-9322-645a689fc930" },
+  { n = 11, title = "Vanessa und Florent", mbid = "6c57eed6-bed5-48f9-baed-04bfab3bdf99" },
+  { n = 12, title = "Poussière d’empire (Pousse de bambou)", mbid = "f4ba0682-ec8c-4783-9c3b-36767dd38d6d" },
+  { n = 13, title = "Paris brûle‐t’il", mbid = "9ff217f8-5207-4b9f-a696-e59066cebfa7" },
+  { n = 14, title = "Kaliman", mbid = "a2d2fab8-1a8b-4dc7-95d4-3e411be7cd12" },
+  { n = 15, title = "Intelligence (Boulez mix)", mbid = "e7c25d71-e6c7-4d15-ae11-c11eaeff368d" },
+  { n = 16, title = "Ce jour heureux est plein d’allégresse (scout mix)", mbid = "906442a7-7b01-43a0-8073-cfa118b30889" },
+  { n = 17, title = "Paris brûle‐t’il", mbid = "4e9b4799-3252-4191-a2a0-3f5e97e2089b" },
+  { n = 18, title = "Kaliman dub", mbid = "5286aaa5-01bd-4fb5-b6a0-59435413e2c6" },
+  { n = 19, title = "Vanessa und Florent (LSD mix)", mbid = "9902b755-fead-4a9d-b03b-151deca0c1b2" },
+]
+
+[[release]]
+mbid = "e8b50a88-0b25-3b8a-b8cf-190f49db6214"
+title = "New Orleans"
+type = "album"
+date = "1991-03"
+spotify = "1HRs74jxeuuuZrrFaHlh6t"
+tracks = [
+  { n = 1, title = "New Orleans", mbid = "71fba915-244b-4096-b9ca-c0c6ad5cd194" },
+  { n = 2, title = "Western", mbid = "70f0abba-ecdf-4bc6-913c-23ae75854c9d" },
+  { n = 3, title = "Got Mit Uns", mbid = "54ab3761-d81c-4da4-88b0-f235f31f83cf" },
+  { n = 4, title = "4560 Rp", mbid = "6721fc94-a525-4fce-830e-35a63cc23733" },
+  { n = 5, title = "Salman’s Not Dead", mbid = "47d1c134-5dc7-4d42-bf2a-be8021fdf318" },
+  { n = 6, title = "Cs 137 (Batman mix)", mbid = "687be27d-543b-407c-aa12-71f2b8761dd3" },
+  { n = 7, title = "Paris brûle‐t’il (dance mix)", mbid = "797ee9d0-d347-49ee-a6cd-a9ce4c44e4cd" },
+  { n = 8, title = "Kaliman (Jazz mix)", mbid = "d651e88c-d75b-4dc5-9102-9d9b543833c9" },
+  { n = 9, title = "Ce jour heureux est vraiment trop triste", mbid = "5825d8a7-26aa-4fe4-81ed-7fd3c496ce74" },
+  { n = 10, title = "Cassage de burnes", mbid = "197bcfb0-4015-43f5-959f-07ea7b18b5e0" },
+]
+
+[[release]]
+mbid = "28bc2df8-7d8a-3d8f-b8d7-aaa016030396"
+title = "Tout pour le trash"
+type = "album"
+date = "1992-11"
+spotify = "40z1u7XeLfibylz8I4RmxZ"
+tracks = [
+  { n = 1, title = "Introduction générale", mbid = "64fb6fe9-d481-45d8-99c1-98ae65a1d663" },
+  { n = 2, title = "In the Ghettos", mbid = "52f632be-5154-4f17-82c2-57e502b6f393" },
+  { n = 3, title = "Come on Boys", mbid = "d514611d-b97f-4140-a6e9-5c3f2eac6aa1" },
+  { n = 4, title = "What's Left", mbid = "1651a206-9565-496e-9d09-2850eba038ad" },
+  { n = 5, title = "Twist à Koweit City", mbid = "a2ae96a5-0441-466b-93f6-53d2255026c9" },
+  { n = 6, title = "Prime Time", mbid = "4266398c-977f-41ff-a0d9-343127b9a169" },
+  { n = 7, title = "Dix mille soleils", mbid = "ffd21088-fc19-42c7-a900-33e20b23622f" },
+  { n = 8, title = "Communiste", mbid = "814e1c8c-2985-4974-a059-5bda95a7eae1" },
+  { n = 9, title = "Club Med", mbid = "75141bb8-35a7-494a-8f6b-907695260c82" },
+  { n = 10, title = "Pourquoi", mbid = "5cd6ae81-3322-427b-870c-d281c14dd3d5" },
+  { n = 11, title = "Derm de Iench", mbid = "920d10a2-6d57-4b5e-98ae-6b21dba6b6b5" },
+  { n = 12, title = "O Tchang", mbid = "4a71b1eb-5588-4c46-8293-f7f0158d9a52" },
+  { n = 13, title = "Topolino", mbid = "3b9c8fe0-f194-479b-9221-16fb6b812531" },
+  { n = 14, title = "Goal di Pele", mbid = "dbefa91b-290d-49b8-9f70-8ee84cf76e60" },
+  { n = 15, title = "Bagdad sous les bombes", mbid = "329f4408-01c2-4ebb-81ed-7c9b3b06dd36" },
+  { n = 16, title = "Casanis", mbid = "013fbaa7-61a3-4eac-b784-2d5ae085cfdc" },
+  { n = 17, title = "A Tribute to Charlie Oleg", mbid = "1a1923a1-fbe8-4098-a139-abd9d8db92e1" },
+  { n = 18, title = "Je suis une légende", mbid = "64a9b67c-f49c-412c-88bb-150e6939c6c3" },
+  { n = 19, title = "Music Is So Nice", mbid = "679a9da5-f3e3-426c-8d9f-8cbc9f764a58" },
+  { n = 20, title = "Oh Lord", mbid = "935d620b-9092-450a-8246-f3f063780e10" },
+  { n = 21, title = "Freud", mbid = "bc5a1c40-cfa8-414b-a898-4e9c9372728f" },
+  { n = 22, title = "Cannabis", mbid = "acbb7c08-ec3e-4e8a-b9b6-fcfd5a1fa4f7" },
+  { n = 23, title = "TPF", mbid = "554e9308-df47-477a-bc42-afe75bca457c" },
+]
+
+[[release]]
+mbid = "b844ba5a-a9d0-3431-b4eb-fbaad326d3f5"
+title = "In the Ghettos"
+type = "ep"
+date = "1993"
+tracks = [
+  { n = 1, title = "In the Ghettos", mbid = "f7ac890a-e060-4ce6-819a-1ff662cd5d1d" },
+  { n = 2, title = "La Chance aux chansons", mbid = "af6f5bcb-886e-4acd-ba69-05f56090dc8e" },
+  { n = 3, title = "Nous", mbid = "f3d63e36-1856-4220-ae14-e96026b89a6c" },
+  { n = 4, title = "Twist à Koweit City", mbid = "932a0c0c-6ba7-42e8-9be0-e005ae2f3b11" },
+  { n = 5, title = "New Orleans", mbid = "6e0f17e9-ac9d-41c3-a4d9-7c58b075f673" },
+  { n = 6, title = "Cannabis", mbid = "cd9b7869-71a6-4c05-8311-8b6106406b7a" },
+  { n = 7, title = "Kaliman", mbid = "6d63d5f4-024e-4406-b4f3-306f5f1d576b" },
+  { n = 8, title = "End of the Trash", mbid = "7e58848c-4bff-4119-86de-b3ebee4a4130" },
+]
+
+[[release]]
+mbid = "be654373-580f-3e70-b96f-5e80cba518b1"
+title = "Tamèrantong"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Tamèrantong", mbid = "ea7776e8-b910-428b-9134-0e5c4054693b" },
+  { n = 2, title = 'Tamèrantong (version "dub")', mbid = "f83c75a6-9a80-4bd8-9b09-fa6ed34eb5df" },
+]
+
+[[release]]
+mbid = "21d8403f-a6da-3749-9055-b6bc9d971e4e"
+title = "17 plombs pour péter les tubes"
+type = "album"
+date = "1994-11"
+spotify = "1vTa5H68E7mYfvlD7kdTuT"
+tracks = [
+  { n = 1, title = "La Ganja", mbid = "374596de-11bc-4a79-bfc9-05b1fb125124" },
+  { n = 2, title = "Je suis un évadé", mbid = "19156631-eee9-45bd-abdd-0b9028412245" },
+  { n = 3, title = "Amoureux solitaires (Lonely Lovers)", mbid = "bdaa33bc-7428-40da-9f4c-49a38a46df78" },
+  { n = 4, title = "We Will Rock You", mbid = "ff5cb29d-a0d7-4826-964b-3fb1f42aa74c" },
+  { n = 5, title = "L’Amour à la plage", mbid = "8abcb095-ea0a-415f-a66a-fb7b789a2858" },
+  { n = 6, title = "Potemkine", mbid = "4eb889ff-bfb2-4953-baae-fbd0e688f6c6" },
+  { n = 7, title = "Come Together", mbid = "c71474f6-7697-416d-a9e1-8597dd0b073b" },
+  { n = 8, title = "Laissons entrer le soleil", mbid = "6a3a1469-960e-47c7-993e-06f69b4b6d2c" },
+  { n = 9, title = "Boum", mbid = "7e09ec05-ea2d-40a6-b3f6-b1198979fe37" },
+  { n = 10, title = "Boys (Summertime Love)", mbid = "3d3e8d04-c19a-4200-bd4d-d493baefe5de" },
+  { n = 11, title = "Havana Affair", mbid = "676711e2-a1dd-460b-a522-6e77c10c0c78" },
+  { n = 12, title = "Libertine", mbid = "b5445316-9269-44bc-9632-8c04996b2838" },
+  { n = 13, title = "Capri c’est fini", mbid = "83d2841a-1eea-4256-84ba-61b9f79ccc44" },
+  { n = 14, title = "Stairway to Heaven", mbid = "266cc87d-998c-4751-a858-7c8e65bd9d26" },
+  { n = 15, title = "L’Oiseau et l’Enfant", mbid = "aec48cb9-e634-4099-8de1-9ec06520f9fd" },
+  { n = 16, title = "Houlala", mbid = "bc6a65b5-3194-4be1-823f-96f9c95592e0" },
+  { n = 17, title = "Ne me quitte pas", mbid = "c470e13b-82ec-4302-9ab0-b42019596106" },
+]
+
+[[release]]
+mbid = "e8745d6a-d21b-3f0a-a95e-734d93591aa5"
+title = "Hiroshima"
+type = "ep"
+date = "1995-08"
+tracks = [
+  { n = 1, title = "Manhattan", mbid = "2cb162da-e2f7-4c35-95ea-668804d5d547" },
+  { n = 2, title = "Enola Gay", mbid = "5682682d-3f2a-49fd-99fe-2b315f80386c" },
+  { n = 3, title = "Hiroshima", mbid = "80c7dbe9-db9f-4092-8017-c3215a4c0025" },
+  { n = 4, title = "Little Boy", mbid = "5e854e1c-784d-44b9-980e-93299b2a923e" },
+  { n = 5, title = "Fire", mbid = "dc8b878b-ae05-422c-b56f-7d9fcb79a99c" },
+  { n = 6, title = "Hibakusha", mbid = "289302a1-eb8f-4fd7-b75e-0ae065104439" },
+]
+
+[[release]]
+mbid = "215841bd-4c59-36b3-afd6-5376a62d672c"
+title = "Le Crépuscule des fourbes"
+type = "ep"
+date = "1996"
+tracks = [
+  { n = 1, title = "Alain Prieur (Je veux être un oiseau)", mbid = "ba078e25-5c62-47ae-a2c6-0f9bd64520ae" },
+  { n = 2, title = "Bruce Lee (Pain dans la tronche mix)", mbid = "ad41475d-6736-4546-994b-6944a1d69ede" },
+  { n = 3, title = "Ludwig Von 88 soustrait Zhou Enlai aux atteintes de l’envie et de la discorde (1641–1642)", mbid = "7953ebcf-fcae-48d5-a482-fc1905deced1" },
+  { n = 4, title = "Adrienne", mbid = "0df7a566-ad5a-46e8-9cc8-cdf92175b420" },
+]
+
+[[release]]
+mbid = "9042c07f-716a-3f1c-bc3c-75f17c1f3f80"
+title = "Prophètes et nains de jardin"
+type = "album"
+date = "1996"
+spotify = "39secygSHlm4puPfxU3mUL"
+tracks = [
+  { n = 1, title = "Charly Oleg, l’éternel comeback", mbid = "6996b789-bbba-4ad6-895a-d2e341527ec6" },
+  { n = 2, title = "Maria Callas + Placido Domingo", mbid = "fcc17c0e-1f93-41ef-9e36-dfa6fc42540e" },
+  { n = 3, title = "Ceausescu", mbid = "aea6ee4c-37d9-4b45-bc4e-ede861c9fe90" },
+  { n = 4, title = "Ayrton Senna", mbid = "e266ede4-e9b9-4756-874c-c072eec4c986" },
+  { n = 5, title = "Paponade", mbid = "4d0c2c0c-54fa-4bb1-926e-9a17467652ff" },
+  { n = 6, title = "Haroun Tazieff", mbid = "89faa9d4-bc68-4f5c-8a91-8114d57eb26b" },
+  { n = 7, title = "Yet Another Charly Oleg", mbid = "575e7956-d558-49fc-8263-7337eb1797a5" },
+  { n = 8, title = "Harry Callahan (I Wanna Be a Poulet)", mbid = "8a759e02-b810-4242-b20c-841526d3ccbf" },
+  { n = 9, title = "John Got His Gun", mbid = "655d4ba8-417f-4fc9-96f7-18dbf2697406" },
+  { n = 10, title = "Eddie Van Halen", mbid = "bb40848a-7b10-4e6e-948c-a4e036d20369" },
+  { n = 11, title = "Beethoven", mbid = "dd488adc-1775-4115-870d-e2e01a3da3e8" },
+  { n = 12, title = "Value‐Added Charly Oleg", mbid = "ba58d00f-380d-4f51-9392-5d7aaf61e99e" },
+  { n = 13, title = "Arlette Laguiller", mbid = "694464b4-3463-4e0c-aad1-39600e1cfabe" },
+  { n = 14, title = "Pocahontas (chaque fois)", mbid = "d7787b53-3d33-4df1-9ac2-a81d6faa2ef0" },
+  { n = 15, title = "Rocky Balboa", mbid = "f54ea752-3bbb-4536-a434-4a7b03e681ab" },
+  { n = 16, title = "Jim Jones", mbid = "4c461537-6986-4d26-93dd-a7718a84322a" },
+  { n = 17, title = "Jacques Chirac (avec humanité et cœur)", mbid = "004c363a-3b72-4189-b565-3b0f16969085" },
+  { n = 18, title = "Jodie Foster", mbid = "dd7ef3bc-5786-46b2-a9bb-fb0de76178b5" },
+  { n = 19, title = "Sophie et Hans (die weisse rose)", mbid = "a304f522-34d4-4e80-a169-79891f33b9e2" },
+  { n = 20, title = "Ayrton Sega", mbid = "144127a9-4b23-4cea-8bff-ba946ab81d70" },
+  { n = 21, title = "Alain Prieur (Je veux être un oiseau)", mbid = "ba078e25-5c62-47ae-a2c6-0f9bd64520ae" },
+  { n = 22, title = "Last Charly Oleg Before Apocalypse", mbid = "3fd70539-8baf-4ba3-a9f9-a4cbc4d67e5c" },
+]
+
+[[release]]
+mbid = "14af8091-ca8f-3d17-89ee-35b9a2a00728"
+title = "La Sacrée Grôle"
+type = "album"
+date = "1997"
+tracks = [
+  { n = 1, title = "Épisode 1 : L’Oracle", mbid = "7759417c-4431-4bc6-a7ef-3e17f2101133" },
+  { n = 2, title = "Auriez‐vous les chocottes ?", mbid = "050e230a-2edd-4d88-aa30-8e495b10067f" },
+  { n = 3, title = "Épisode 2 : Dans le V.F.", mbid = "d9bbf8f7-451c-4c52-b4c6-fd304ef03770" },
+  { n = 4, title = "J’entends le loup", mbid = "5d273f31-c4f5-475f-9285-0fd8e7e8c4f8" },
+  { n = 5, title = "Épisode 3 : Les Croqueurs d’os", mbid = "b9c74c04-a5f1-4d85-8aab-284164e82ab4" },
+  { n = 6, title = "Viens donc que j’te bouffe", mbid = "9791a7d0-7fbe-403d-a937-2024ca4eb67e" },
+  { n = 7, title = "Épisode 4 : Méliflue et ses frères", mbid = "18bf7b51-c809-461b-83f1-1fc2b9c7cc4c" },
+  { n = 8, title = "M + D = AE", mbid = "795c7a27-3762-4b8f-a3fe-37eec6365cf5" },
+  { n = 9, title = "Épisode 5 : Vulsidor, le maître de la forêt", mbid = "e8625347-2344-4dda-b0c1-ff087fb131c0" },
+  { n = 10, title = "Les Drulles velus", mbid = "2874c706-66cd-471e-a283-552bf904a3eb" },
+  { n = 11, title = "Épisode 6 : Le Gardien du secret", mbid = "54a839f3-ae90-4c97-b32b-439ea5a78fdb" },
+  { n = 12, title = "Bravo !", mbid = "08d75389-990c-423b-a50b-84d3dbb41ecc" },
+  { n = 13, title = "Épilogue", mbid = "5de0d2ed-8e1e-4a29-815c-996209f6319b" },
+  { n = 14, title = "La Chanson du petit druide", mbid = "9b524eef-608e-46dc-81f6-e6784244601b" },
+]
+
+[[release]]
+mbid = "44981e44-ed5d-41be-8b36-0269d9f616c5"
+title = "Saint-Valentin 98"
+type = "ep"
+date = "1998-02"
+tracks = [
+  { n = 1, title = "Ik hou van u", mbid = "6ef2c805-3960-4789-aa13-215fec53001b" },
+  { n = 2, title = "Dat was een kus", mbid = "c39d8a0c-e13f-4174-be0e-cd06625ba654" },
+  { n = 3, title = "Pamela", mbid = "8fc46aab-07b1-4ca8-a99c-c2a3f33db203" },
+  { n = 4, title = "Jeanne d’Arc (remix)", mbid = "b3092893-1ac7-4667-a914-a96ff3dcae90" },
+  { n = 5, title = "Dans la forêt (live)", mbid = "dfee533d-d256-4da1-a357-472b7fea6b73" },
+  { n = 6, title = "L’Amour à mort", mbid = "fc88f106-0562-463f-8cfc-604994f04f43" },
+  { n = 7, title = "Anarchie (live)", mbid = "598f16e6-41e7-4abf-bd1b-7e9b5589b504" },
+]
+
+[[release]]
+mbid = "58c8b80a-0043-3a56-9839-d52452a9fa01"
+title = "La révolution n’est pas un dîner de gala"
+type = "album"
+date = "2001-07-09"
+spotify = "0W44Wu7Kg4MsOPZBMh7nNn"
+tracks = [
+  { n = 1, title = "Mao", mbid = "923fc0c2-ca11-4cd1-b600-a9a0e6ad8908" },
+  { n = 2, title = "Fracas", mbid = "eb4a4605-8f96-45f7-bfa2-ffc12efe33d2" },
+  { n = 3, title = "Prolétaire (Arlette 2, le retour)", mbid = "d1fe8110-fc8c-4fee-83a0-203dab12478c" },
+  { n = 4, title = "Thorfin le pourfendeur", mbid = "631dce58-902d-42d8-86ae-05dbc9c1583b" },
+  { n = 5, title = "Monde violent", mbid = "086b1666-6e07-4d5a-8fc0-3ccb1fe83a10" },
+  { n = 6, title = "Jeanne d’Arc", mbid = "a58a1b95-ea36-4435-952a-e4fdd3708ea3" },
+  { n = 7, title = "Sebastiano Furioso", mbid = "9d189581-7b2c-401d-9588-56e0ed211603" },
+  { n = 8, title = "77", mbid = "e7fdbf16-ca8e-4b5e-98f5-1b98b4793964" },
+  { n = 9, title = "El fuck off", mbid = "6f3d74fb-171f-41d6-a71b-6e311e921524" },
+  { n = 10, title = "Tango", mbid = "152c2e0b-8c4a-4a4d-93aa-fd9d54193429" },
+  { n = 11, title = "Yorkshire", mbid = "58b43f38-336b-46d1-9c20-8f690ff56984" },
+  { n = 12, title = "Kreutzfeldt Jacob", mbid = "58342dc7-6bc3-431d-9cae-4d3cda7f3baa" },
+  { n = 13, title = "Baby", mbid = "cd6e52d0-ee25-4ceb-936e-50f753d2cf18" },
+  { n = 14, title = "Baby Country", mbid = "31e15b3f-90a2-46cb-a17d-7e5fcb60e803" },
+  { n = 15, title = "Baby Reggae", mbid = "3953b939-125b-4cbf-a4d3-8bbf70db2e26" },
+  { n = 16, title = "Rémy", mbid = "516e7e76-a5be-4ebf-b06a-409cea921d88" },
+]
+
+[[release]]
+mbid = "36695bad-994f-4235-bc63-8c91630b9465"
+title = "Disco Pogo Nights"
+type = "ep"
+date = "2019-05-27"
+tracks = [
+  { n = 1, title = "Disco Pogo Nights", mbid = "b9a8acdc-8eeb-4bef-a030-5f8fa01d945d" },
+  { n = 2, title = "En avant dans le mur", mbid = "0ede59ec-99b6-46d0-b6a0-e16a97ac0880" },
+  { n = 3, title = "Jean-Pierre Ramone", mbid = "e032340f-eb11-45e8-9c10-4c474ba80598" },
+  { n = 4, title = "Karmalpagua", mbid = "d633885b-0a54-43df-8b0e-994e2e2a8e0e" },
+  { n = 5, title = "Hansel Gretel (mix autotune)", mbid = "76957700-99d8-41ec-b851-f0fd020c0e58" },
+]
+
+[[release]]
+mbid = "34648ec3-563d-47ca-a934-2413caba7655"
+title = "20 chansons optimistes pour en finir avec le futur"
+type = "album"
+date = "2019-10-11"
+spotify = "517KcduX6UYHwdRllYY7fQ"
+tracks = [
+  { n = 1, title = "Pour en finir avec le futur", mbid = "50bfacd9-6547-4c9a-99cc-425712b22b58" },
+  { n = 2, title = "Jean-Pierre Ramone", mbid = "b1e55c61-9d95-4264-9646-0ef53b1a3faf" },
+  { n = 3, title = "Christ cosmique", mbid = "7def504d-8b3d-4a2a-bdf7-586b4db528e3" },
+  { n = 4, title = "En avant dans le mur", mbid = "e9c7fa36-8faa-42f8-bdcf-384ce07445c3" },
+  { n = 5, title = "Salomé", mbid = "3672efdc-5dc4-4153-b529-6ca10f1e55b6" },
+  { n = 6, title = "J'ai gobé du lsd", mbid = "8920d16b-f724-46a8-ac1d-c3fc8240390f" },
+  { n = 7, title = "Au delà des barricades", mbid = "c6286e79-88c7-49f5-96c8-3483ff0019b4" },
+  { n = 8, title = "Atomik Monik et Nucléaire Jean-Pierre", mbid = "6918074a-0c53-4463-a326-53310bf117ee" },
+  { n = 9, title = "Günther ô Günther ! (La hache pour tous)", mbid = "8821f09d-5b26-4d1f-bc35-a29bc16b31de" },
+  { n = 10, title = "Valérie je t'aime", mbid = "7abdc3e5-0d06-4132-b975-32b285214865" },
+  { n = 11, title = "Disco Pogo Nights (Discomix)", mbid = "2d68816e-a678-424e-b852-0ad1e26b55f5" },
+  { n = 12, title = "Un beau matin, le ciel et l'enfer", mbid = "4166b422-644c-42b7-80dd-e1fb7f42ac83" },
+  { n = 13, title = "In the Days", mbid = "6915aa17-ec42-46bc-98a2-3ff1b1f380fe" },
+  { n = 14, title = "Pour que brillent les patries", mbid = "7448fb0e-d59f-4d54-b895-15c27f6ae8a9" },
+  { n = 15, title = "Vers le néant", mbid = "88f2af3d-74cf-4f4a-8374-7456ad492698" },
+  { n = 16, title = "AC/DC cherche un chanteur", mbid = "8bf4fb15-22aa-4bc8-8469-37df9955ff81" },
+  { n = 17, title = "Au bon vieux temps des crêtes", mbid = "40403822-ad55-443a-8fe9-3c9dc17c2e6e" },
+  { n = 18, title = "Dans les flots du styx", mbid = "ffb6c0d6-9c9f-46bc-a20e-308dab39d67f" },
+  { n = 19, title = "Étoile d'absinthe", mbid = "188a1b76-9b6c-4856-b005-ec6e67ffef53" },
+  { n = 20, title = "Hansel und Gretel", mbid = "8bf972fe-18ae-42a5-8ecf-b98794841000" },
+]
+
+[[release]]
+mbid = "459b59d4-59b1-4f34-bea6-9a3f6fbed75e"
+title = "Guerrier Balubas"
+type = "ep"
+date = "2020-11-23"
+tracks = [
+  { n = 1, title = "Guerriers Balubas", mbid = "2e61a1fb-a8ef-450c-9e65-906596338533" },
+  { n = 2, title = "Vengeur masqué", mbid = "33650232-5dd2-4a57-b01e-a03aa9e96d84" },
+  { n = 3, title = "Oui oui et la voiture jaune", mbid = "55b97dc6-9485-4484-9ebf-68d7858b59b5" },
+  { n = 4, title = "Je t'aime", mbid = "03d8a0fd-afd7-40e3-ba98-930bba5050df" },
+  { n = 5, title = "Spock Around the Clock", mbid = "0b0a51d1-0b33-4c9f-9935-3c74d8159741" },
+  { n = 6, title = "Le Chant des carpes", mbid = "b074fe8d-1c1b-4ce3-a5cb-7a5495534050" },
+]
+
+[[release]]
+mbid = "ffe3079d-39b5-4e5c-89d6-a0095e8c1457"
+title = "L’Hiver des crêtes"
+type = "album"
+date = "2023-02-12"
+tracks = [
+  { n = 1, title = "À poil", mbid = "1a02e47c-7ff2-4362-9e9a-62470ab026ba" },
+  { n = 2, title = "Gilbert contre l’univers", mbid = "6b712678-03c8-42fe-8486-91e9802df730" },
+  { n = 3, title = "Monte le son", mbid = "f75f0fe4-745e-4125-841e-f24a61cdbbed" },
+  { n = 4, title = "De rouille et de diamant", mbid = "63e9f97b-5865-4e91-af7b-f5f6380e3096" },
+  { n = 5, title = "Balek", mbid = "bb9cdeef-75c6-448b-9ec1-90369e8f05b2" },
+  { n = 6, title = "Terreplate", mbid = "7d84f8b9-8fcb-402c-b85b-620a3f7d1099" },
+  { n = 7, title = "L’amour est un crapaud qui pue", mbid = "64e328de-8202-4e1b-8abc-5ad1dd0e31c7" },
+  { n = 8, title = "Chuck Norris dans la prairie (Si señor)", mbid = "90a3f8a9-c6e8-4e6e-b339-00ea8b384aba" },
+  { n = 9, title = "Derrick à mes basques", mbid = "a3e9150b-62bd-4371-becc-e05d311ccbbe" },
+  { n = 10, title = "Cthulhu !", mbid = "c3c0f674-76ea-41d2-9974-ca906c8fb94c" },
+  { n = 11, title = "Je sens que ça me gonfle", mbid = "aa5ac094-53c7-4f2a-a4c7-65d0c7882439" },
+  { n = 12, title = "Les Beatles du cosmos", mbid = "2af247e0-1b1a-4d80-a6e9-c745434f85b5" },
+  { n = 13, title = "Métal noir", mbid = "779ba96a-4a04-43f0-8267-13bebb135964" },
+]
+
+[[release]]
+mbid = "3f185c45-5c1a-4e4e-bc77-39478a12ac0a"
+title = "Dans les rues de Paris"
+type = "single"
+date = "2023-04-21"
+spotify = "3tXgjDElm0UZh84SBdVWgT"
+tracks = [
+  { n = 1, title = "Dans les rues de Paris", mbid = "07200d0e-c81d-4362-b12b-792454c568f3" },
+]
+
+[[release]]
+mbid = "b87769cc-81c8-4541-9a59-9baea10468bc"
+title = "Le Printemps du pogo"
+type = "album"
+date = "2023-07-14"
+tracks = [
+  { n = 1, title = "Youplapunk", mbid = "2652c8a9-87ab-420f-913c-50bf3873847a" },
+  { n = 2, title = "Let It Burn", mbid = "3cc3e8b0-d6f8-4e8c-b3c3-2c437864201b" },
+  { n = 3, title = "Kaliman sauve le monde", mbid = "be4afe81-4f4e-408c-a490-830da4d15295" },
+  { n = 4, title = "Hola que tal ?", mbid = "bdf9de0a-3e94-4b62-9b13-b41bc5670b23" },
+  { n = 5, title = "Los Pollos Hermanos (I Wanna Be Frit)", mbid = "4def4419-2a6b-4776-86d9-61aa1daa81b4" },
+  { n = 6, title = "J’ai sauvé mon père", mbid = "59d803bf-a2d2-41af-ad8e-91576be572a8" },
+  { n = 7, title = "Yodel to Hell", mbid = "55da60e6-f75e-4bb6-9987-8661a684f334" },
+  { n = 8, title = "Dans les rues de Paris", mbid = "f83207f5-8cb3-447f-8de4-3d524102081d" },
+  { n = 9, title = "Job de merde", mbid = "c1405cb1-cc45-4f6f-abc9-756d2fdc304b" },
+  { n = 10, title = "Voisins voisines", mbid = "63b742ce-171e-4831-904f-fc158d09ebd3" },
+  { n = 11, title = "New Club", mbid = "2198af20-158a-407e-8c65-d0ed4dfcb98b" },
+  { n = 12, title = "Charlu 07 (L’espion qui venait des champs)", mbid = "c7cdcab3-bc8f-4c2f-aa86-04bc35afc05d" },
+  { n = 13, title = "Donjons et boulets", mbid = "4ee8b287-20da-4c3e-859b-cd93924af1a9" },
+]
+
+[[release]]
+mbid = "4305e2a3-e85c-4f63-8e98-502c89518c38"
+title = "Quand le vent soufflera dans nos voiles (Ohé matelots !)"
+type = "single"
+date = "2023-08-11"
+spotify = "4wx1fhVu8mRqoLjlauEfAm"
+tracks = [
+  { n = 1, title = "Quand le vent soufflera dans nos voiles (Ohé matelots !)", mbid = "4d35fc74-66bb-4f5a-b6b2-00f2054c16b7" },
+]
+
+[[release]]
+mbid = "0614cc16-338d-4fb9-a239-9f417bb2fb5e"
+title = "Make Love Not War"
+type = "single"
+date = "2023-08-18"
+spotify = "4PTDODXwWMbcAH8j4JkKRN"
+tracks = [
+  { n = 1, title = "Make Love Not War", mbid = "1c5ae650-215d-4467-bfb3-279093549777" },
+]
+
+[[release]]
+mbid = "f31e313c-69ae-41c7-b439-6c94399a42c2"
+title = "L’Été du No Future"
+type = "album"
+date = "2023-09-23"
+tracks = [
+  { n = 1, title = "Oui Oui est de retour", mbid = "9af22c77-3776-434d-a9b8-f8d3668f8a1f" },
+  { n = 2, title = "Destructeurs de mondes", mbid = "6c63f7ad-41ac-4032-8c1f-7513b8176925" },
+  { n = 3, title = "J'aime les fleurs", mbid = "50b9f6ac-91b4-400d-be78-0bfe3fd5e98f" },
+  { n = 4, title = "Mes amis sont tous morts", mbid = "a7ddb0f4-2d54-49ef-bacd-d655697ae2be" },
+  { n = 5, title = "Donde esta JiPé Ramone? (Flamenpogo)", mbid = "c9372bc3-67a6-4b49-a3b9-839a03d29936" },
+  { n = 6, title = "Claire Fontaine Carnage", mbid = "92cc64dc-84ee-47c6-baa1-abac1dd6ffc7" },
+  { n = 7, title = "Crève Salaud", mbid = "583e8055-f45d-415a-8e2a-d59cba97eb65" },
+  { n = 8, title = "Louise sur les barricades", mbid = "804d2999-a346-446d-802b-be15f4ad009c" },
+  { n = 9, title = "Make Love Not War", mbid = "05f403d3-5df8-4b75-808b-e67e27643180" },
+  { n = 10, title = "Policeman", mbid = "75dd0093-246f-4add-b3ee-af65aa78ea78" },
+  { n = 11, title = "Quand le vent soufflera dans nos voiles (Ohé matelots !)", mbid = "118fb5f5-2f52-42b1-9579-e8adf699561b" },
+  { n = 12, title = "Gomez (Morticia, Will You Marry Me)", mbid = "233d3ab1-c2bf-4d4d-b944-6a60d7c804f1" },
+  { n = 13, title = "Nous les filles de Fukushima", mbid = "61e15a05-e074-4a61-9a4d-6f67d0b20a32" },
+]
+
+[[release]]
+mbid = "a19d75aa-8194-459b-81f4-69565806d6d4"
+title = "L’Automne de l’anarchie"
+type = "album"
+date = "2023-11"
+tracks = [
+  { n = 1, title = "Jupiter Imperator", mbid = "d947518e-3899-4cb2-8189-90882c03be2a" },
+  { n = 2, title = "William Kramps 2, Le Retour", mbid = "92809f79-e231-432b-8652-6c3b23a33394" },
+  { n = 3, title = "Que Viva La Revolucion", mbid = "34fdb142-1bfb-4ebf-9ce4-f74e8e7373fd" },
+  { n = 4, title = "Le Jour Où Les Hippies", mbid = "5ab18ba4-9f59-48fb-a245-feaaae969bf7" },
+  { n = 5, title = "Nous, Les Hommes", mbid = "d74d944c-3491-4a2a-9aef-fb024f6db4f7" },
+  { n = 6, title = "Force Rouge, Force Verte", mbid = "46346811-88cf-4fbe-9734-4e28c44e598f" },
+  { n = 7, title = "La Cumbia Del Pogo", mbid = "2b0d7bb7-52a6-45f3-99f5-6ed34c5b6b8b" },
+  { n = 8, title = "Do The Godzilla", mbid = "0b8ecb91-0707-4ffb-acb1-5c4f9ad2b8b8" },
+  { n = 9, title = "Réveillez-Vous", mbid = "f8b72e7e-f331-4d7d-88cf-73c640d01308" },
+  { n = 10, title = "Sigmund Freud Au Pays Des Merveilles", mbid = "dfbb090d-d105-4f93-9cb9-724328529c88" },
+  { n = 11, title = "Sur La Route Du Paradis", mbid = "7a133752-feb0-41ea-a4a2-280a2f53837b" },
+  { n = 12, title = "Punks Rébous", mbid = "d8897a7f-eb37-47b5-af02-1ed5bf797857" },
+  { n = 13, title = "Cadavres", mbid = "3500d66e-7597-4a30-b99d-59afeaf96029" },
+  { n = 14, title = "Tout Le Monde, Il Aime Les Ludwig", mbid = "57dd12fc-212a-4524-9e60-8a454eb268f9" },
+]
+
+[[release]]
+mbid = "15b4b362-45fc-4cea-bacc-b1b1c09e61dd"
+title = "Les Quatre Saisons : Les Bonus"
+type = "album"
+date = "2025-04-04"
+tracks = [
+  { n = 1, title = "Punks des cavernes", mbid = "7963a5d1-276d-4bcb-b2c6-7bc06b42e4d3" },
+  { n = 2, title = "Casques rouges", mbid = "8f8c5173-d205-4ad7-8f12-14c39f609489" },
+  { n = 3, title = "Dans mon sofa", mbid = "c1b1260f-c5b6-4c45-bcd3-f877902578cf" },
+  { n = 4, title = "Punks rébous", mbid = "f63b3f12-a50f-4787-adf1-66f8d1903b56" },
+  { n = 5, title = "Bebop blaireaux swing", mbid = "eb14972c-46d1-4cf7-84fc-d4e203266515" },
+  { n = 6, title = "Classical Mosh Pit", mbid = "31b1fc93-e03c-46e8-96f0-e4deb32e8823" },
+  { n = 7, title = "De rouille et de diamants (remix)", mbid = "abd3df65-5e8f-4c89-ad53-7d35e2c05636" },
+  { n = 8, title = "Gilbert contre l’univers (remix)", mbid = "792b46fc-40a3-4546-8db0-fad3d0017af2" },
+  { n = 9, title = "Greta Attack", mbid = "708c0c76-cc30-49e3-8682-b5046edc7749" },
+]
