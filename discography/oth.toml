@@ -1,0 +1,78 @@
+format = 1
+
+[[release]]
+mbid = "f2adef39-ed38-4f04-9bbc-87d9680ef653"
+title = "Réussite"
+type = "album"
+date = "1984"
+tracks = [
+  { n = 1, title = "Euthanasie pour les rockers", mbid = "a82486bf-df00-4ace-8929-39778732f159" },
+  { n = 2, title = "Requiem pour un démon", mbid = "8cbe0ce6-e8d6-4207-86fb-1acc6c84e90c" },
+  { n = 3, title = "Les araignées ne dorment jamais", mbid = "6b18abe4-bc1d-436a-8a8c-80512d98e749" },
+  { n = 4, title = "La France dort", mbid = "954df4a1-ae45-43fd-9ee8-521635a1ccf7" },
+  { n = 5, title = "Le sexe prime", mbid = "d455127f-0666-4900-b4bb-520de039abfb" },
+  { n = 6, title = "La chair humaine ne vaut pas cher", mbid = "b6593723-2437-44f8-82b2-0473b7df2727" },
+  { n = 7, title = "Interdit aux chiens", mbid = "fb7e1ec5-c6fa-488e-b9f1-88dc755b0ee2" },
+  { n = 8, title = "Un seul problème", mbid = "570a1553-20a0-4645-bb8e-23b0f5573671" },
+  { n = 9, title = "S.S. super sordo", mbid = "fc26b70b-dc01-4be7-b4f2-4a2569a2408c" },
+  { n = 10, title = "Jusqu'à la fin de la nuit", mbid = "86ac483f-f861-4c7d-8675-554fd889e464" },
+  { n = 11, title = "On est tous des acculés", mbid = "7bb622dc-6c63-4c01-9678-66a70aaa46dd" },
+  { n = 12, title = "Les clowns électriques", mbid = "ab1d0641-e285-497d-b860-5142890f14c9" },
+]
+
+[[release]]
+mbid = "952ae0e6-5d3b-30e7-a5ef-37bc82206f6d"
+title = "Sur des charbons ardents"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Parce que ça nous plait", mbid = "166a1af9-62b2-4981-a904-5f583543edf2" },
+  { n = 2, title = "Blasphème", mbid = "47b3e5ac-9b5e-410c-8e08-8a29448d5ffd" },
+  { n = 3, title = "Le soleil du midi", mbid = "2a949af9-d27a-43d0-abed-f1b7b439fec1" },
+  { n = 4, title = "Des fraises et du sang", mbid = "81c0d57d-31f5-4932-9e6d-596cd8d3c5a5" },
+  { n = 5, title = "Totem", mbid = "3910aa50-8a0f-430f-8598-4412df3cf9cb" },
+  { n = 6, title = "Le rap des Rapetou", mbid = "0aff8909-837c-4446-95ef-1c3e77bb9772" },
+  { n = 7, title = "Sous tes reins", mbid = "576f73db-a214-4f9b-9d3a-8c8289b4a151" },
+  { n = 8, title = "Industrie bizness musique", mbid = "75e6a589-2e76-4d78-acef-ef6d749c4f4b" },
+  { n = 9, title = "L'âge d'or", mbid = "65adffde-8355-427a-9dd1-e8e858e7559b" },
+  { n = 10, title = "Quelle sacrée revanche", mbid = "e637a99a-b4f7-4eda-9e75-2a3536e0eea9" },
+  { n = 11, title = "Sur des charbons ardents", mbid = "0eef37a5-61bf-4950-8bc8-00f829bf6ade" },
+]
+
+[[release]]
+mbid = "6e453105-7f65-35bf-a152-f778660852d6"
+title = "Explorateur"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Issue de secours", mbid = "725b9dd0-a321-4edc-9b60-04209e59b2f5" },
+  { n = 2, title = "Passion et subversion", mbid = "316f74db-89a6-4aa5-add9-d63e9e6d6813" },
+  { n = 3, title = "Garçons sauvages", mbid = "d684da97-686e-4745-b478-bf601c3bb877" },
+  { n = 4, title = "François fils de joie", mbid = "9d1b8c34-688b-4379-afef-a68b7ff459ac" },
+  { n = 5, title = "Drôle de soirée", mbid = "e34b0917-b7a0-49af-802b-cc6023aed294" },
+  { n = 6, title = "Show-man", mbid = "1c0aaa32-27e4-40e3-83a5-fd85ed2fade1" },
+  { n = 7, title = "Température", mbid = "b627e068-4ef9-4aaa-b478-3bb7d36a8c62" },
+  { n = 8, title = "Romanceros", mbid = "5a246bf0-c838-4095-b720-ed6550cc3e4e" },
+  { n = 9, title = "Sale rêveur", mbid = "0e9eecec-a462-4c94-8f74-412430cd7f11" },
+  { n = 10, title = "Explorateur", mbid = "4f43cbdf-c5b8-4c17-b2fa-e93989451325" },
+]
+
+[[release]]
+mbid = "354bcecc-b6dc-3628-97dc-3831e7cf5890"
+title = "Sauvagerie"
+type = "album"
+tracks = [
+  { n = 1, title = "Morts de rire", mbid = "59da71fe-43ec-41fc-a05c-4f40038fc3c8" },
+  { n = 2, title = "Prince du néant", mbid = "c2d35451-2cf7-429f-9204-a20f2120a6da" },
+  { n = 3, title = "Rien à carre/cœur de chien", mbid = "7465c3ee-ef27-48c5-bd04-e61012d075bb" },
+  { n = 4, title = "Félins", mbid = "fd2ab207-01c6-4a34-81a4-3a361cfe1355" },
+  { n = 5, title = "Sauvagerie", mbid = "87a553d7-e7e6-446f-ac6a-cda242d78337" },
+  { n = 6, title = "Quand on n'a que la haine", mbid = "10a58eb4-0a50-4df3-82dd-0c3f21a058d0" },
+  { n = 7, title = "Deux jours", mbid = "9fa64cf1-734e-41d1-94e0-494d153ff041" },
+  { n = 8, title = "L'été 86", mbid = "b3f5f3d9-2857-44d3-b9d8-cbd494c62c24" },
+  { n = 9, title = "Le feu de l'action", mbid = "802aa34b-c78f-403b-935b-9e6377c983c4" },
+  { n = 10, title = "Animal fatal", mbid = "511ced86-8519-4ab7-836b-52742b39da6c" },
+  { n = 11, title = "L'école de la rue", mbid = "4498a7bf-3ce5-4389-8554-6872917056fa" },
+  { n = 12, title = "Le rap du rapetou", mbid = "71c4e7f9-6552-4843-9cdc-f72b3a2e74a4" },
+  { n = 13, title = "Le cri de ralliement", mbid = "e82ca7c0-bedf-4718-8dfd-55d16a96e190" },
+]
