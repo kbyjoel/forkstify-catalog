@@ -3,6 +3,10 @@ last = "2026-10-25"
 weight = 1.0
 added = true
 
+[tops."High Fever"]
+liked = true
+albums = ["Thrill Addict"]
+
 [tops."It's Gonna Be Great"]
 plays = 1.0
 last = "2026-10-25"
