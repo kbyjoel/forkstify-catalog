@@ -1,0 +1,171 @@
+format = 1
+
+[[release]]
+mbid = "158cedc4-1262-47b4-80da-88d91cf461cf"
+title = "On Est Gouverné Par Des Imbéciles"
+type = "ep"
+date = "1984-12"
+tracks = [
+  { n = 1, title = "La Bombe Et Moi", mbid = "c14e6c79-61c0-49d3-8b2f-205a51232264" },
+  { n = 2, title = "S.V.P. 08 38", mbid = "ff0b7fb9-f877-4407-b993-91e4939bb1c8" },
+  { n = 3, title = "Momo (La P'tite Balle Du Sam'di Soir)", mbid = "fd8f51c3-06d4-4024-ba48-5e01b0f1c895" },
+]
+
+[[release]]
+mbid = "57e94e18-aa56-49ea-99ea-b47ab1ec7224"
+title = "Gratuit : 2 Morceaux en moins !"
+type = "ep"
+date = "1986"
+tracks = [
+  { n = 1, title = "Docteur Bollock", mbid = "b85555b3-e95a-4c83-a07d-b9d028589970" },
+  { n = 2, title = "Stalag 27", mbid = "65ead77b-6c99-4e5a-beba-c76b65538ca0" },
+  { n = 3, title = "Berceau-Néo-Caveau", mbid = "da25e023-27f6-4204-9608-d4892602e4b0" },
+  { n = 4, title = 'Îlot "Amsterdam"', mbid = "fcdb40b5-f6c8-4440-bc79-9000b283c246" },
+  { n = 5, title = "Papa", mbid = "52e018b6-9bdf-4479-8ec3-aea05ee79d5c" },
+  { n = 6, title = "Cayenne", mbid = "ca1d72e3-cf2b-4b63-abb1-7aae40660dbb" },
+  { n = 7, title = "Kozak Surboum", mbid = "e3ac8463-7a3d-4943-9678-d88cb5f11be4" },
+  { n = 8, title = "La Bombe et moa", mbid = "58f6b3f0-17c2-4052-9d83-c9bff7d39bc4" },
+]
+
+[[release]]
+mbid = "c926504e-5752-3fb1-bf76-aed98f536dcd"
+title = "4 garçons dans le brouillard"
+type = "ep"
+date = "1987-04"
+tracks = [
+  { n = 1, title = "Joyeux Noël !", mbid = "6fb5a565-0103-4e06-ac35-6b0bd5fff238" },
+  { n = 2, title = "L'amour à 45 km/h", mbid = "73414b4b-2fd3-44c6-889a-74395a8f1143" },
+  { n = 3, title = "R.I.P. (Rock in Pace)", mbid = "cd5913cb-b165-47f7-8553-c66e2277283b" },
+  { n = 4, title = "Osmose 99", mbid = "3b8d880c-2ff8-4215-bb54-e57b90ee28a1" },
+]
+
+[[release]]
+mbid = "c2eb0330-2484-4e62-8634-e79c8685fe40"
+title = "Saturnin / L'Éboueur"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Saturnin", mbid = "7907944c-47ff-4148-b81c-52e469ec99be" },
+  { n = 2, title = "L'Éboueur", mbid = "fd27b2bf-bfa1-43f7-b8fd-356e6984e97d" },
+]
+
+[[release]]
+mbid = "98205cab-f4a1-430a-96e3-aff0800bfc6b"
+title = "Parabellum"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Le Bal des canailles", mbid = "06bcdd0d-a487-477e-91de-4e2df517a6d9" },
+  { n = 2, title = "R.M.I. chez les roumis", mbid = "41634845-4e9c-4e58-8c83-6321ca4c45b9" },
+  { n = 3, title = "La Bande", mbid = "e2a2085f-af9f-4e9d-a4ad-be0b7bc276e7" },
+  { n = 4, title = "Belleville", mbid = "77349093-5702-4613-b7a9-31e97c0c89ac" },
+  { n = 5, title = "La Belle", mbid = "0462c8fe-d4d5-4066-9d6f-d4ddfdcee069" },
+  { n = 6, title = "Quinto centenario (me cago en el)", mbid = "63c57d2b-8014-49b6-a579-3502a5f8aa05" },
+  { n = 7, title = "La Roue de la fortune", mbid = "433ae4fa-03c8-4656-bac9-fd1edbda5a07" },
+  { n = 8, title = "Les Hommes torpilles", mbid = "61fa5417-2127-4a11-b776-41a9dfa95d91" },
+  { n = 9, title = "Zig zag rock", mbid = "f524c20b-65a5-4bd9-96e9-1c31e4fd8071" },
+  { n = 10, title = "Casbah rodéo", mbid = "1301eb5b-4d44-4c62-85c0-984c2a3cad81" },
+  { n = 11, title = "C.C.C.P.", mbid = "73763bc9-a8c7-4a0f-8065-8ee50347538e" },
+  { n = 12, title = "Le Dernier Trocson", mbid = "d35a86e0-5d6f-4214-b86f-61c0aa89aa9d" },
+]
+
+[[release]]
+mbid = "5a0cacdc-c4c6-3f6e-82f2-3a1cc22fafd3"
+title = "B@rdel Inside"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Week-end d'enfer", mbid = "a42ddae2-7a2d-4e15-bcda-4f8f411c13fd" },
+  { n = 2, title = "La Crise de foi", mbid = "0f31dafe-5b2e-42db-9cc9-33148232f22e" },
+  { n = 3, title = "Les deux boules de cristal", mbid = "2985a79a-5a19-400d-9798-22db5d416fd7" },
+  { n = 4, title = "À Saint-Lazare", mbid = "e790d275-0b02-43f8-a53c-0a7771822c0c" },
+  { n = 5, title = "La Neige de l'été dernier", mbid = "4bfe6444-6971-4bdb-9d1b-66be711e3be4" },
+  { n = 6, title = "Les Ailes en béton", mbid = "5dbd6e4a-6c39-439c-b4b8-1bdfc2fc5c23" },
+  { n = 7, title = "Les P'tits Boulots", mbid = "c684ee10-f042-4323-8339-7fdc97b02e79" },
+  { n = 8, title = "Last e-mail à Élise", mbid = "ebbec87c-7195-4d3b-98a4-57c2a4d10cae" },
+  { n = 9, title = "Sept ans de malheur", mbid = "af6c47ad-a455-41ba-92bd-33f762f62d50" },
+  { n = 10, title = "Les Fantômes du pogo", mbid = "95f0f246-2977-459f-9cf4-534c3e36bd8a" },
+  { n = 11, title = "Les Cracks du stade", mbid = "5374c209-28a5-46ef-bf2d-6323a090de01" },
+  { n = 12, title = "Love Factory", mbid = "49754d16-9426-44c3-b744-3df0c562af34" },
+]
+
+[[release]]
+mbid = "0d2427b6-52a3-39e9-a49e-41a7518455de"
+title = "Bunker"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Pire qu'un gun", mbid = "68593b7a-86d3-4311-a8c0-e072d8470110" },
+  { n = 2, title = "L'Image sur l'écran", mbid = "5e788301-fa37-4d08-a1a9-fe3729d7b665" },
+  { n = 3, title = "Capsule à Freak", mbid = "acac92a6-82af-43ed-813c-e5261cee977f" },
+  { n = 4, title = "Transnational squale", mbid = "1edbc78b-d311-4c67-88d4-ea7040362aa0" },
+  { n = 5, title = "Pas de pitié", mbid = "5032d87a-e1e7-4409-a4b3-94d132ec4b19" },
+  { n = 6, title = "Ma gueule en photo", mbid = "26c1341d-3b3b-4052-91b1-85529578de0e" },
+  { n = 7, title = "Anarchie 2002", mbid = "2c5c81ed-aa63-4fad-a70f-9f4428e0ec1f" },
+  { n = 8, title = "J'ai décidé", mbid = "8286daa3-3f5f-435a-9e40-5a14c19eee09" },
+  { n = 9, title = "Rats Academy", mbid = "7aecaefb-aee2-4e70-986c-0bc85b3ffc37" },
+  { n = 10, title = "Centaure mécanique", mbid = "db460bd0-746e-4682-a17a-2388e2e0cd7c" },
+  { n = 11, title = "Les tensions durent", mbid = "7264f9ab-309f-49b6-a0fb-69973b7179f8" },
+]
+
+[[release]]
+mbid = "563793b9-4df0-3406-a908-9ca92b5fb7c6"
+title = "Panem, circenses & Rock'n'Roll"
+type = "album"
+date = "2005-04"
+tracks = [
+  { n = 1, title = "Latin Rock'n'Roll", mbid = "0395366d-a160-48e7-b042-baed73a6c186" },
+  { n = 2, title = "Comme un chien en laisse", mbid = "62250345-cb37-4613-968a-253f78c66453" },
+  { n = 3, title = "Une trace ailleurs", mbid = "dbf2c565-e187-4ecd-8c58-757de3c6f192" },
+  { n = 4, title = "Pogo Machine", mbid = "cb1ae23a-7fab-40c7-8490-f0161e5a31ed" },
+  { n = 5, title = "T'as vu le mec ?", mbid = "a246790e-b7d5-4c3c-8e95-873b2d5cd95a" },
+  { n = 6, title = "Qui sont les truands ?", mbid = "2d7272f8-f833-4cdf-907d-6325115b9b99" },
+  { n = 7, title = "Chaud les barons !", mbid = "b11fa3b3-87b4-419c-b58c-59aadbc476a6" },
+  { n = 8, title = "Schultz's Samba", mbid = "ec3112ef-ee07-45ec-8c4a-86696420e2f3" },
+  { n = 9, title = "À ta place", mbid = "0296b59c-c84d-4b1b-8388-15bdf541b7db" },
+  { n = 10, title = "C'est tout c'qu'on mérite (Houba ha !)", mbid = "859e7f5f-7a49-459e-9f04-2ba5936b2c46" },
+  { n = 11, title = "Le Club des sales rêveurs", mbid = "679c94be-edb1-4d5f-a880-3175c6233372" },
+  { n = 12, title = "J'y suis, j'y reste", mbid = "e95144d9-298a-4548-af86-7206c376c1df" },
+  { n = 13, title = "Panem, circenses & Rock'n'Roll", mbid = "29b33ddc-f133-4696-9c7a-a80340a1c0ca" },
+  { n = 14, title = "Holidays in the Sun", mbid = "3bd1e0ae-fdee-4139-9d95-716904404597" },
+]
+
+[[release]]
+mbid = "2b4c20a1-65dd-3713-9dc2-94100579463c"
+title = "Si vis pacem"
+type = "album"
+date = "2007-09-10"
+tracks = [
+  { n = 1, title = "Comme un héros", mbid = "2d77de44-bdf5-46c8-9f0d-fae9399f3701" },
+  { n = 2, title = "Tant qu'il y aura des watts", mbid = "ad6eedff-f262-4d67-abed-b53998727ed5" },
+  { n = 3, title = "Noir sur bleu", mbid = "7338c875-600a-4efd-bbbf-b4a7f49effc1" },
+  { n = 4, title = "Bang Bang", mbid = "46753157-9c07-43f7-9737-7b98f5703fef" },
+  { n = 5, title = "Le Boxon", mbid = "1a55c4ba-a035-4425-ad76-a3edd176a15b" },
+  { n = 6, title = "J'ai ramassé", mbid = "97f01bd9-5dc8-420d-98c9-1ba7927aa43f" },
+  { n = 7, title = "Mission démago", mbid = "e4ab296c-aad8-4685-8e7a-5a8153c01ebc" },
+  { n = 8, title = "C'est pas gagné !", mbid = "7b700112-3fc6-4df0-930b-15f065ac3cda" },
+  { n = 9, title = "Pourquoi tu t'inquiètes", mbid = "b9245a61-5d03-4856-969a-a78bf14df0ff" },
+  { n = 10, title = "Sale gueule", mbid = "9e08efe7-0ec5-4206-a34b-7d3d40d601cc" },
+  { n = 11, title = "Rock'n'Roll Class Affair", mbid = "bfd5ff03-dfca-4d0c-a64f-4d003a5cfe3e" },
+]
+
+[[release]]
+mbid = "f23cc549-6b14-4555-b089-b5b98227d1f1"
+title = "A voté"
+type = "album"
+date = "2012-04-23"
+tracks = [
+  { n = 1, title = "La Victoire !", mbid = "de62167a-32b0-4ef4-8f87-ad7afaf95c02" },
+  { n = 2, title = "Le Nouveau Président", mbid = "8f0c6e44-56be-422e-83df-e96424e913a6" },
+  { n = 3, title = "J'en ai rien à foutre", mbid = "e9bacb01-f2b8-47ed-8162-52b0ce3434e3" },
+  { n = 4, title = "Brasero", mbid = "b8cf2f7b-84c8-4a5f-b421-4a359739171b" },
+  { n = 5, title = "Putain de série B", mbid = "216a8f4a-3ce8-4588-ab46-d69a2b78d65b" },
+  { n = 6, title = "Mayday", mbid = "14014a4d-6992-4b27-9499-68e1a7f72182" },
+  { n = 7, title = "Schultz bricole...", mbid = "20ea7753-4d9d-493e-a8b6-5eab33180074" },
+  { n = 8, title = "C'est pas fait pour un mec comme toi", mbid = "354ff878-be01-4ed5-8c71-d86337658264" },
+  { n = 9, title = "Le 13ème Salopard", mbid = "3049555d-fab5-400b-ad34-f208eeb74e24" },
+  { n = 10, title = "Stand by Your Man", mbid = "5d622bb6-8fec-4383-b06e-881be62261d6" },
+  { n = 11, title = "Super brune", mbid = "7cb11064-fda0-4355-8223-66ac76e1d5fb" },
+  { n = 12, title = "Osmose 2012", mbid = "4be19b21-6dc9-4f6a-889b-ee34bf0970dc" },
+  { n = 13, title = "Punky Dandy", mbid = "911293a8-7550-49f2-816e-375e850cb961" },
+]
