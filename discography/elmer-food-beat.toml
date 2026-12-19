@@ -1,0 +1,222 @@
+format = 1
+
+[[release]]
+mbid = "33a5b61a-7d56-3e2e-a2c3-7cd5e7fa57f5"
+title = "30 cm"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Le plastique c'est fantastique", mbid = "73ca99b0-7142-4f2c-b282-1dae00efa611" },
+  { n = 2, title = "Caroline", mbid = "8a6c7d93-8c5b-4ee9-a17c-b5fccfe21726" },
+  { n = 3, title = "L'Infirmière", mbid = "5829950a-89ee-4ffd-bae4-c52326a5e1ce" },
+  { n = 4, title = "Couroucoucou roploplo", mbid = "8a44ad04-0f14-4126-a693-2bb4a955b5cc" },
+  { n = 5, title = "La Complainte du laboureur", mbid = "9843bebf-9644-4d98-aad1-0fb62f38876c" },
+  { n = 6, title = "Daniela", mbid = "410a222b-b319-4d05-9ac6-545ebc92b4c8" },
+  { n = 7, title = "Linda", mbid = "a2e95569-9339-42db-a2f3-c7ca42e4930e" },
+  { n = 8, title = "À l'intérieur", mbid = "c77172b1-6dee-48d7-9893-9d251ed29b99" },
+  { n = 9, title = "Toi mon frère, toi mon ami", mbid = "e21a7660-9916-4597-a9e5-2ed07ba5398a" },
+  { n = 10, title = "La Caissière de chez Leclerc", mbid = "b377edb7-af59-41b9-a869-143a59c5e6b6" },
+  { n = 11, title = "Brigitte (live)", mbid = "f66b7fc2-635e-47d3-bc80-c35763a3b846" },
+  { n = 12, title = "Est-ce que tu la sens ? (live)", mbid = "4e8cd27c-88ec-49ff-b775-3b15e9e9d5a9" },
+  { n = 13, title = "La Grosse Jocelyne (live)", mbid = "59d0d568-72c7-4233-8385-e3af1f672459" },
+]
+
+[[release]]
+mbid = "1809bb5c-f352-47cd-b8bd-2250330bc28b"
+title = "Daniela"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Daniela", mbid = "410a222b-b319-4d05-9ac6-545ebc92b4c8" },
+  { n = 2, title = "À l'intérieur", mbid = "c77172b1-6dee-48d7-9893-9d251ed29b99" },
+]
+
+[[release]]
+mbid = "1f85e944-4e41-35c9-b809-731574ed70bb"
+title = "Je vais encore dormir tout seul ce soir…"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Ridy Oh", mbid = "179d0cb0-56a6-48a3-8961-04bddf304f57" },
+  { n = 2, title = "Lucie", mbid = "fbb9a18f-acbd-498f-a7ab-7417386704de" },
+  { n = 3, title = "Véronique", mbid = "20b45c04-37ab-4508-a230-29b24c1c96da" },
+  { n = 4, title = "Yasmina", mbid = "a433afad-e8bb-47d8-a2a7-16f8f8c10019" },
+  { n = 5, title = "Si tu veux m’arrêter", mbid = "7c1cd824-75a0-45af-aea4-646aff56d88a" },
+  { n = 6, title = "Moi et Zarbie", mbid = "d0e1135b-9169-4cfb-a799-0e4ed1a95952" },
+  { n = 7, title = "Roland l’cradoss", mbid = "76cc8dfe-5427-4890-8c32-4fd753abe585" },
+  { n = 8, title = "Dans ta bouche", mbid = "212fc315-5978-43ca-925e-cf9f52ad0e62" },
+  { n = 9, title = "Manou dis nous tout", mbid = "8e345336-b7b2-4f61-b9f6-e59ede6db765" },
+  { n = 10, title = "Le Premier Poil", mbid = "110cc7e4-8a3a-4ca2-a55a-8d16e9e7f096" },
+  { n = 11, title = "Les traversées sont solitaires", mbid = "61b83a68-c7ed-412b-869b-e6db74c43500" },
+  { n = 12, title = "Je n’aime que ma guitare", mbid = "31160540-be6c-4d3b-a297-5e4f5b361762" },
+  { n = 13, title = "Je n’en peux plus", mbid = "8b8bf10b-30f1-46ae-b411-02fbc90e39c0" },
+  { n = 14, title = "Je vais encore dormir tout seul ce soir…", mbid = "b9e5e430-57fd-4bfe-ac01-7c439a53ab01" },
+]
+
+[[release]]
+mbid = "1de3e1e3-5001-4cd1-b59e-396f36dcda37"
+title = "Je vais encore dormir tout seul ce soir… (Et je vais encore le regretter)"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Je vais encore dormir tout seul ce soir... (Et je vais encore le regretter)", mbid = "b9e5e430-57fd-4bfe-ac01-7c439a53ab01" },
+  { n = 2, title = "Véronique", mbid = "20b45c04-37ab-4508-a230-29b24c1c96da" },
+]
+
+[[release]]
+mbid = "2e2c87ff-e5c5-4f52-bea2-c8119b104989"
+title = "Le plastique c'est fantastique"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Le plastique c'est fantastique", mbid = "73ca99b0-7142-4f2c-b282-1dae00efa611" },
+  { n = 2, title = "Caroline", mbid = "85a3cf0f-4ca2-4a4e-b299-fe44c6675ed5" },
+]
+
+[[release]]
+mbid = "4ecd6fdc-e39b-30c9-9c8c-6154ee9a2869"
+title = "La Vie n’est pas une opérette"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "J'ai un cerveau malade", mbid = "15b7de65-0c7d-4d86-9e7d-00ba861beb6d" },
+  { n = 2, title = "Marie à la mer", mbid = "33e6bc4c-bd96-45d0-91a8-e5f6425ea20e" },
+  { n = 3, title = "Hey docteur", mbid = "1290c1ba-519a-4a6c-bf58-8b09e52529a1" },
+  { n = 4, title = "Les fesses en l'air", mbid = "cc70fd7b-8cab-4b08-a27f-5434558f636c" },
+  { n = 5, title = "Hippy zazou", mbid = "bdb27bc3-1dfb-4867-92ec-dd647d11b756" },
+  { n = 6, title = "Ex-star d'aujourd'hui", mbid = "a3134b55-a171-40f9-b709-d0e16f7680f2" },
+  { n = 7, title = "Une semaine de réflexion", mbid = "006e0cc4-03e2-4631-9233-ecdd87ecdfbf" },
+  { n = 8, title = "Je vois plus loin que vous", mbid = "f457f2b1-1883-464d-9f7c-07fabada9059" },
+  { n = 9, title = "J'aime pas les gens", mbid = "c762ce22-eafb-4261-82fb-794416b3f43c" },
+  { n = 10, title = "San A", mbid = "adc339a3-f6d1-4241-9a3c-0d5161b0fc18" },
+  { n = 11, title = "Aidez-moi", mbid = "502a5da4-1bf7-4bcf-a639-74d62fdbd342" },
+  { n = 12, title = "Maître du monde", mbid = "47307507-3e36-4e74-8272-d70bfb68e7df" },
+  { n = 13, title = "Ma dame me préfère en silence", mbid = "9ca59c04-92f1-4022-86aa-049e8a495008" },
+]
+
+[[release]]
+mbid = "0017610d-082f-4845-8ab2-9d95243b6e40"
+title = "Les traversées sont solitaires"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Les traversées sont solitaires", mbid = "61b83a68-c7ed-412b-869b-e6db74c43500" },
+  { n = 2, title = "Yasmina", mbid = "a433afad-e8bb-47d8-a2a7-16f8f8c10019" },
+]
+
+[[release]]
+mbid = "aa0d565e-0968-44c1-b4dd-c13b4617c7f1"
+title = "Marie à la mer"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Marie à la mer", mbid = "33e6bc4c-bd96-45d0-91a8-e5f6425ea20e" },
+  { n = 2, title = "Tu seras un homme mon fils", mbid = "4e3b30ee-a2ce-4aef-bbc0-0d75d4faa817" },
+]
+
+[[release]]
+mbid = "79c86a08-2d7f-4b8f-b38e-c471ccccff7e"
+title = "Hey docteur"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Hey docteur", mbid = "1290c1ba-519a-4a6c-bf58-8b09e52529a1" },
+  { n = 2, title = "J'aime pas les gens", mbid = "c762ce22-eafb-4261-82fb-794416b3f43c" },
+]
+
+[[release]]
+mbid = "8a23d183-b729-4c65-b9ee-c5295e42b912"
+title = "25 cm"
+type = "ep"
+date = "2010-12"
+tracks = [
+  { n = 1, title = "Mes burnes comptent pas pour des prunes", mbid = "0024fad5-c208-4353-8105-1be3b4e1291b" },
+  { n = 2, title = "Les filles, c'est fait pour faire l'amour", mbid = "26504fb9-d8e4-4187-80fa-d659cf5f4363" },
+  { n = 3, title = "Les pyramides du slip", mbid = "9b48825f-74f7-4c21-8735-58a6eaa8cc37" },
+  { n = 4, title = "Ah voilà les filles", mbid = "3dd27e5c-3911-4608-8f44-0d10fe42d3ae" },
+  { n = 5, title = "Chanter des airs", mbid = "477ebae1-4cd7-47fd-99dc-1f47c043bf03" },
+  { n = 6, title = "Demande à Carla", mbid = "612d8205-d850-44ed-8184-610c42064a76" },
+]
+
+[[release]]
+mbid = "0a061daa-d2bd-46a2-b6b4-f0e5fda77941"
+title = "Les Rois du bord de mer"
+type = "album"
+date = "2013-11-11"
+tracks = [
+  { n = 1, title = "Electroménager", mbid = "f634b562-8e14-48be-b059-5de6659a80ae" },
+  { n = 2, title = "Frederic Dard dort", mbid = "dfe96209-6d04-4936-8c34-a756847e970d" },
+  { n = 3, title = "Pamela", mbid = "ec362643-659a-4e3e-8080-7d014ddec836" },
+  { n = 4, title = "Viens voir le docteur", mbid = "5d2a0592-087f-41da-9eec-39322aecae85" },
+  { n = 5, title = "Le Roi du bord de mer", mbid = "0fd67b99-cf02-47a9-b318-3c1f05024c52" },
+  { n = 6, title = "Entre ici j'en roule un", mbid = "8991bee9-c7f1-4027-9515-bf275f6914aa" },
+  { n = 7, title = "Reviens-moi", mbid = "910e1c24-5cce-4b0e-9ff0-a1f38f640d88" },
+  { n = 8, title = "On ne vit qu'une fois", mbid = "c1785c81-9b93-4215-9361-716763463887" },
+  { n = 9, title = "Mon cœur balance", mbid = "7cbed826-28b3-4b6b-b498-cff144a96d55" },
+  { n = 10, title = "Maintenant ou jamais", mbid = "d5825109-7494-42a9-adc1-6b6f1aeabfa6" },
+  { n = 11, title = "Un homme maintenant", mbid = "f15c281e-edf7-4122-a627-ba68f9a19652" },
+  { n = 12, title = "Frederic Dard dort encore", mbid = "99d00aaf-675f-4a61-9033-73232bad44c1" },
+]
+
+[[release]]
+mbid = "ccd82fe4-cc12-4a38-8b1b-4ce157483aed"
+title = "À poil les filles ! Car la vie est bien trop belle quand vous êtes…"
+type = "album"
+date = "2016-04-22"
+tracks = [
+  { n = 1, title = "À poil les filles !", mbid = "9f292efa-28db-4d5f-9cbd-91accb143f21" },
+  { n = 2, title = "Martine à la plage", mbid = "dae7c7a1-f863-452e-ab2b-e1a755b4b894" },
+  { n = 3, title = "Radio", mbid = "981c7c8e-1d5d-4dc9-84cd-6a415c1e83bf" },
+  { n = 4, title = "Patricia mon enfant", mbid = "dceeec8c-e0dd-49cc-aea9-44c64d34fe90" },
+  { n = 5, title = "Quand j'ai vu ses fesses", mbid = "9e0163b3-ab5a-4030-a976-bd66147fa797" },
+  { n = 6, title = "Fille à l'usine", mbid = "47d52d3c-eb0a-4e80-9857-e31859a4d811" },
+  { n = 7, title = "Les filles du soleil !", mbid = "bbe7b5a5-f005-431d-975b-25625007a62c" },
+  { n = 8, title = "L'avenir entre les mains", mbid = "0249e35a-251e-4559-a99b-2e1c16139c75" },
+  { n = 9, title = "C'est bien ma veine", mbid = "12b7d87f-b5d0-47d2-a1f3-716e216d6f2d" },
+  { n = 10, title = "Je suis Charlie (Nathalie et moi)", mbid = "d6bbde06-6ce8-454a-883d-e69cc5ccfaba" },
+  { n = 11, title = "J'aurai ta peau", mbid = "8972a7f9-55b0-4f00-b7e9-5d6abd3bbc3e" },
+  { n = 12, title = "La vie devant nous", mbid = "c0b1eff8-5911-4869-8545-0bc89fd397a6" },
+]
+
+[[release]]
+mbid = "d42e170a-5a8f-463e-8094-c919c5467eb5"
+title = "Back in Beat"
+type = "album"
+date = "2019-04-19"
+tracks = [
+  { n = 1, title = "Ça c’est rock", mbid = "eabf3233-2aa7-485c-91ff-b0d0409cddbf" },
+  { n = 2, title = "#Mytho", mbid = "d14bf114-8921-49f3-ae14-c502d190a3ed" },
+  { n = 3, title = "Lucille", mbid = "da9182e8-1e26-41e1-8f05-04dd6f35ac73" },
+  { n = 4, title = "Dans ce cas", mbid = "ae4fc143-7fb5-443a-897e-17a99e95d97b" },
+  { n = 5, title = "De toutes tailles", mbid = "e60eef78-6b31-4b20-a18b-e1acb213e041" },
+  { n = 6, title = "Quand la dame", mbid = "68c34df3-9db6-4045-9919-8c26edb99fd7" },
+  { n = 7, title = "Les Filles trop belles", mbid = "3ded6c01-afe1-4e52-86f2-9f4063486fd5" },
+  { n = 8, title = "On a du bol", mbid = "adc8f9bc-4cd3-42ed-9b25-ae6b6cd5639f" },
+  { n = 9, title = "Speed Dating", mbid = "7268c033-7690-488f-a1a0-becc902c694c" },
+  { n = 10, title = "Quand vient l’été", mbid = "22faf1aa-c784-4433-a471-d8d23d07c8dc" },
+  { n = 11, title = "Ma guitare", mbid = "48cbc9d8-d686-4f0e-998b-5daff34fdb7b" },
+  { n = 12, title = "Sidonie", mbid = "a6a36f5e-32d4-4e93-9756-6e2c9088f30e" },
+  { n = 13, title = "Poème", mbid = "52ba0a97-d1c4-4d44-8c0f-2d3c63e6fd0a" },
+]
+
+[[release]]
+mbid = "d50a226c-6c30-427a-ad0a-59b9633cce03"
+title = "Le Bruit Des Potes"
+type = "album"
+date = "2023-05-05"
+tracks = [
+  { n = 1, title = "Le bruit des potes", mbid = "433c32a0-c473-4d9a-84a1-c8641d2877a1" },
+  { n = 2, title = "Réchauffement climatique", mbid = "6d692c5e-45d2-4cdd-a3b1-882d4d78e021" },
+  { n = 3, title = "No future", mbid = "d18770c6-ec58-49bf-8b35-dcf020bc82ce" },
+  { n = 4, title = "Mon paradis", mbid = "6c6ceae8-905c-40aa-a21e-c3fcc80167da" },
+  { n = 5, title = "En vérité", mbid = "eae12c5c-7b07-4575-9483-ee2f5318501d" },
+  { n = 6, title = "Tombeur né", mbid = "13f001a5-10a7-44be-9b0a-aad8784f2a08" },
+  { n = 7, title = "Maryline", mbid = "92b43a4b-1b6a-4afb-8e73-cba48eaff1bc" },
+  { n = 8, title = "J'rêve la nuit", mbid = "11707fab-643d-4853-91fd-33a90017f63b" },
+  { n = 9, title = "Bling bling", mbid = "37d3f103-f19b-4b78-af01-d7defccd73ca" },
+  { n = 10, title = "La fille d'à côté", mbid = "42aa9666-a226-4b49-8169-c6bf2864ef35" },
+  { n = 11, title = "Tri sélectif", mbid = "703e01fa-4c44-493b-9c3f-e1612d7a75b5" },
+  { n = 12, title = "L'un sans C", mbid = "701d87cc-a6b4-4821-ac36-21b7a82b0946" },
+  { n = 13, title = "L'amour dure", mbid = "801252a4-965e-4ccf-95f3-929fc0b1d38e" },
+  { n = 14, title = "Sala", mbid = "d990db05-1c0f-4b57-81b5-696c246a0f2f" },
+]
