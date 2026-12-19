@@ -1,0 +1,409 @@
+format = 1
+
+[[release]]
+mbid = "0b43025a-43cd-4b09-9ac1-29ec851c9802"
+title = "Dracu Bop"
+type = "ep"
+date = "1985-02"
+tracks = [
+  { n = 1, title = "Dracu Bop", mbid = "048d9ece-2387-4226-8aa2-c724ef8274a7" },
+  { n = 2, title = "Ma Petite Amie", mbid = "36960fbf-5ae5-40e8-8009-ad4ce9b2844e" },
+  { n = 3, title = "B.M.", mbid = "2cef36ff-f18c-42b4-801f-4809d64d7df1" },
+  { n = 4, title = "Wampas", mbid = "5bea907c-09fe-42dc-99f2-f98261780993" },
+]
+
+[[release]]
+mbid = "7d58e165-7062-4ba0-b546-12d5e68cc08c"
+title = "Tutti Frutti"
+type = "album"
+date = "1986"
+tracks = [
+  { n = 1, title = "Shalala", mbid = "5c716102-23d1-48df-892b-325e8ec5503f" },
+  { n = 2, title = "Marie Lou", mbid = "1976750d-68ef-42eb-a3b8-65f0a8f39145" },
+  { n = 3, title = "Une bombe sur Washington", mbid = "41d5a7a0-44e2-4bf2-be10-77116316d8ef" },
+  { n = 4, title = "Héros", mbid = "4078206a-c7b9-41be-a02f-438c57c304ce" },
+  { n = 5, title = "Trous", mbid = "243ab836-b955-4d78-a76c-d5658a190560" },
+  { n = 6, title = "Ballroom Blitz", mbid = "2269d60a-b536-450e-84f3-4dccc90f564e" },
+  { n = 7, title = "Le ciel était si bleu", mbid = "b0a2e3db-8f89-407b-9887-07924f825b54" },
+]
+
+[[release]]
+mbid = "5aecd1a8-d207-3a04-9a44-938d2f54d6f7"
+title = "Chauds, sales et humides"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Le seigneur est une fleur", mbid = "f923b058-c038-4490-aaaa-aed2521f461f" },
+  { n = 2, title = "Bloc de glace", mbid = "61cf2648-0690-4a5d-a6d4-1afe17e15bd0" },
+  { n = 3, title = "Vautours", mbid = "762fe3d9-ae2e-45aa-96fa-98047863fac0" },
+  { n = 4, title = "Les psychos tournaient", mbid = "08623d0b-2c63-415a-afce-028a4d9a13cd" },
+  { n = 5, title = "Ver de terre", mbid = "1dca5827-f840-4c72-a9c1-b87ebbcad555" },
+  { n = 6, title = "Snuff", mbid = "e9fd0d4e-80f9-450f-9efb-63cdd3551916" },
+  { n = 7, title = "Dernier train pour Pontoise", mbid = "299bd43a-6b57-4049-90bf-9ea23f1afe85" },
+  { n = 8, title = "Yeah Yeah", mbid = "2d8fbe35-0f01-418f-b18b-9376f496c965" },
+  { n = 9, title = "J'ai quitté mon pays", mbid = "6d783757-1ff8-4a20-817f-d2aa49fd4121" },
+  { n = 10, title = "Quivoron", mbid = "79417397-abc8-4850-9ec2-0c38bb5d1d27" },
+  { n = 11, title = "Les Abeilles", mbid = "c2e3f708-381f-4268-b883-720bc977e788" },
+  { n = 12, title = "Je t'attends", mbid = "5877a7df-02c8-4d73-a12a-1afb2bef3054" },
+  { n = 13, title = "Le Slow", mbid = "fc82ac0a-c295-4bcc-a18a-6c7817172af5" },
+  { n = 14, title = "Surfin'Marilou", mbid = "3e8c700a-bf97-4732-9915-e25507e3d749" },
+  { n = 15, title = "Je suis un voyou", mbid = "efae123e-33c8-4e06-8898-5e7b946dec16" },
+  { n = 16, title = "Touche pipi", mbid = "f28a831f-a4be-4f5f-8197-144a506a8608" },
+]
+
+[[release]]
+mbid = "56c810fc-597e-441f-8c05-2c4da2830a07"
+title = "Touche pipi"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Touche pipi", mbid = "839797e6-7718-4ada-b5de-1abe6b352b71" },
+  { n = 2, title = "Voyou", mbid = "4333ca5c-cf79-4c76-91bc-19b3e955b4ac" },
+]
+
+[[release]]
+mbid = "e8c5ab86-f294-36fd-839b-1d8cf4f0bd43"
+title = "Les Wampas vous aiment"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Puta", mbid = "43ef43c3-7bff-4861-99d2-2f347ff7f396" },
+  { n = 2, title = "Eccl. 5:1", mbid = "8c105a2a-7570-4692-9331-c47c4df90cb0" },
+  { n = 3, title = "Surf'In Love", mbid = "65ed8785-02e8-499d-9bf6-1d81eb371aaf" },
+  { n = 4, title = "C'est facile de se moquer", mbid = "c7864891-4e0d-4ffb-af3a-b995b901e127" },
+  { n = 5, title = "Petite fille", mbid = "825e300a-f9a1-4d65-b64b-dad495b23496" },
+  { n = 6, title = "Le Costume violet", mbid = "4df90d1d-413a-4b71-8345-863defe724bb" },
+  { n = 7, title = "Tataratatata", mbid = "15bbd960-d3de-42fe-86f2-387d16a027e7" },
+  { n = 8, title = "Je n'suis pas fou", mbid = "39787675-a9e1-4880-80b4-128c9733083c" },
+  { n = 9, title = "Vie, mort et résurrection d'un papillon", mbid = "89153eed-0bb1-4fbb-aeec-76c8cbb45e51" },
+  { n = 10, title = "Ce soir c'est Noël", mbid = "51c92012-5e65-4672-bb85-d604a4b71f64" },
+  { n = 11, title = "Quand j'étais p'tit", mbid = "5580f7f8-104a-4169-9a2c-a9069ac6c259" },
+  { n = 12, title = "L'éternel", mbid = "b0d2d75e-da14-400f-a878-09032042b358" },
+  { n = 13, title = "Quelle joie le Rock 'n' Roll", mbid = "15818401-c605-4e19-ae0a-2680e094662c" },
+  { n = 14, title = "Wo How Wo Ho Wo (Pour toi)", mbid = "31817e69-a9c9-4183-a5fe-712380f19332" },
+]
+
+[[release]]
+mbid = "f1169b12-8e56-4ac5-a941-e20167a8fd2d"
+title = "Petite fille"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Petite fille", mbid = "b83e7a8f-7eaf-40d5-801f-f58366f1dde1" },
+  { n = 2, title = "La Pureté", mbid = "9047e456-370c-403b-8dec-db6e56f6d401" },
+]
+
+[[release]]
+mbid = "76a2e2a7-7f71-3eb8-b439-7f26cea2ce6d"
+title = "Simple et tendre"
+type = "album"
+date = "1993-01-25"
+tracks = [
+  { n = 1, title = "Les Baleines", mbid = "c43245d7-5be2-47f9-a796-4e4c1b7d902d" },
+  { n = 2, title = "La Pluie qui tombe", mbid = "b9447e8f-2e08-453a-bb64-4f70fc762553" },
+  { n = 3, title = "Les îles au soleil (los)", mbid = "84dd9a7c-f70c-4246-b4b8-e90d96a6c24b" },
+  { n = 4, title = "Allison", mbid = "9d9b88a1-3e3b-4502-b47e-887d5a740d34" },
+  { n = 5, title = "Grande sensation", mbid = "74ef8964-c0e6-46bd-ab74-7a4c31310d4d" },
+  { n = 6, title = "Wibration", mbid = "bdcf93c0-38c0-4751-a223-a5ab95564b09" },
+  { n = 7, title = "Comme un ange (qui pleure)", mbid = "d31cdeaa-42cb-404a-a9da-3a8d3124ccad" },
+  { n = 8, title = "Les bottes rouges", mbid = "8b56125b-68d8-42ef-8cf9-46fb4ac54616" },
+  { n = 9, title = "J'y crois", mbid = "2a33c07d-610e-4768-b427-03bdadaa8f22" },
+  { n = 10, title = "Euroslow", mbid = "d8cb78cb-af1e-4510-ab7f-b810292c9b5c" },
+  { n = 11, title = "Le ciel est un océan", mbid = "de46d5ef-b2b0-41e5-8e94-4d127ced96f4" },
+  { n = 12, title = "Les Anges", mbid = "32d9736d-50b3-4554-b510-5e2c625b5f6a" },
+]
+
+[[release]]
+mbid = "4266f2bd-452c-3951-af3f-4128ecbcc912"
+title = "C'est l'amour"
+type = "ep"
+date = "1996"
+tracks = [
+  { n = 1, title = "C'est l'amour", mbid = "f35e17e0-3162-41ec-a1eb-cf6e24fa7f73" },
+  { n = 2, title = "Je rêve de toi", mbid = "5d3994c5-73b7-482f-a10b-9ef175d75206" },
+  { n = 3, title = "Mad'moiselle Roberta", mbid = "775227f1-2d28-405f-895a-f988f4da844a" },
+  { n = 4, title = "Mazarin", mbid = "f095945c-5416-4116-a69a-427735960584" },
+]
+
+[[release]]
+mbid = "eff27ff8-8e14-3c76-b8d1-c30d8c70efee"
+title = "Trop précieux"
+type = "album"
+date = "1996-03-18"
+tracks = [
+  { n = 1, title = "Trop précieux", mbid = "b9fca483-bff4-47de-928d-c5bb5841e5db" },
+  { n = 2, title = "C’est l’amour", mbid = "4ce1aafd-ff79-4cb0-89c0-b27a3de89e0e" },
+  { n = 3, title = "Ne dis pas aux copains", mbid = "5785ef16-08b5-4756-9307-a5d56d52965f" },
+  { n = 4, title = "Le Soleil", mbid = "a3283ba5-24a1-4822-b884-c8479b74800a" },
+  { n = 5, title = "Paolo", mbid = "e4abdb14-aea7-4791-b27c-ab266e21c47a" },
+  { n = 6, title = "Il viendra", mbid = "58f52047-d539-4c0b-ab04-06767ac4f8aa" },
+  { n = 7, title = "Sur la langue", mbid = "d0e01b7c-3a25-4c01-9a48-611160337ca2" },
+  { n = 8, title = "Johnny Mac Donald", mbid = "85a7c74d-710f-4425-92e9-db8c558a9567" },
+  { n = 9, title = "Pas d’argent dans mon dos", mbid = "ffac4c9b-2f2f-44d7-8ed6-711d89c8427b" },
+  { n = 10, title = "Les Poissons", mbid = "555bd601-d8e9-455c-b6b9-a4cb2ba19914" },
+  { n = 11, title = "Mes amis / Oui, je vous aime", mbid = "91477561-24e3-4e4e-ac0f-b5118d7c9834" },
+  { n = 12, title = "1, 2, 3, 4, 5…", mbid = "c0a61b2f-4d73-4d3c-877f-fb1aa5eaa961" },
+  { n = 13, title = "Gisèle", mbid = "0298f360-8726-4d64-87c2-52f8d5ed1c23" },
+  { n = 14, title = "Marilyn", mbid = "fee3b91c-3f3c-41d3-aae6-6ddf23c91045" },
+  { n = 15, title = "C’est juste une petite voix", mbid = "a56e44d8-1757-4363-bdaf-2ff41691b0fc" },
+]
+
+[[release]]
+mbid = "627e28cd-3c78-476b-9b8b-d732cac71b64"
+title = "Ma mère me rend folle"
+type = "single"
+date = "1998"
+tracks = [
+  { n = 1, title = "Ma mère me rend folle (album mix)", mbid = "5c669eb3-8e52-43af-8f08-8ced6e942f5e" },
+  { n = 2, title = "I Will Love You", mbid = "8a3904fe-b75c-40a4-9712-e10282560d24" },
+  { n = 3, title = "Les Communistes", mbid = "0d54c065-278e-428e-86e7-53e94ce958bb" },
+  { n = 4, title = "Ma mère me rend folle (studio mix)", mbid = "5c23d58a-8122-4e00-9dd4-abb89a9366f3" },
+]
+
+[[release]]
+mbid = "8eb14f77-072a-3ba3-8466-eb718547f0e5"
+title = "Chicoutimi"
+type = "album"
+date = "1998-11-09"
+tracks = [
+  { n = 1, title = "Pompidou", mbid = "b76c5cca-7ec7-4c5d-8492-9318de798170" },
+  { n = 2, title = "Twist à Chicoutimi", mbid = "0bea57e7-5e1a-49fd-a688-ed7a5f2253c5" },
+  { n = 3, title = "Ma mère me rend folle", mbid = "5c669eb3-8e52-43af-8f08-8ced6e942f5e" },
+  { n = 4, title = "Bang! Bang! Bang!", mbid = "3eca52d5-a224-4679-b0cd-d64e6aa55a70" },
+  { n = 5, title = "For the rock", mbid = "97f06272-5a5d-412b-a53a-db7bdca8a57a" },
+  { n = 6, title = "14 ans", mbid = "ff37645f-f481-44d3-87bd-290350e68ce6" },
+  { n = 7, title = "Jean-Luc le Ténia", mbid = "9d618790-4ffe-44fa-ab75-2e5aea433489" },
+  { n = 8, title = "Jalabert", mbid = "48d814c7-17b5-4881-ac92-19e2b39f258b" },
+  { n = 9, title = "Peggy-Sue I", mbid = "616f8298-7c54-41be-8076-e2c63353139b" },
+  { n = 10, title = "Peggy-Sue II", mbid = "7e8542b1-fb68-49d9-a01d-beb0f080d6a9" },
+  { n = 11, title = "Joëlle", mbid = "cfb1f9fd-e9ce-4eb9-b1ea-89ac74a93c33" },
+  { n = 12, title = "Oï", mbid = "40083739-ed4e-46c5-8351-a4d1b3c9f048" },
+  { n = 13, title = "Castorama", mbid = "6103f0b7-b9ba-4add-90ed-ed7a40e08da0" },
+  { n = 14, title = "Les vieux Allemands", mbid = "518158ec-78f2-46f6-92e2-5de7eee0eaf6" },
+  { n = 15, title = "Lucie Anna", mbid = "57b28620-d8bb-4740-9543-d62acd2505af" },
+  { n = 16, title = "Je t'aimerai toujours", mbid = "af9a60f0-cd7f-4470-9303-d1b3270da5f8" },
+  { n = 17, title = "Trop souffert", mbid = "bcb09393-459b-4763-93b2-8de4a4dd7e88" },
+  { n = 18, title = "Toto", mbid = "ee0fdbc3-15c4-45c4-8996-129eeab03cfe" },
+]
+
+[[release]]
+mbid = "948269a1-4b39-339e-9437-9cd533520d5e"
+title = "Kiss…"
+type = "album"
+date = "2000-03-20"
+tracks = [
+  { n = 1, title = "Intro", mbid = "dd9a2a5d-6a61-4af0-99f0-ec264838a9bb" },
+  { n = 2, title = "J’ai rencontré Marilou", mbid = "d01022f1-1665-4a39-ac18-c7a263a242fe" },
+  { n = 3, title = "Les Boeings", mbid = "2f8deda9-c964-49f9-9d14-f52eca84fb70" },
+  { n = 4, title = "J’ai avalé une mouche", mbid = "81ca6c14-1a1e-407d-9508-30f0c0d1aacf" },
+  { n = 5, title = "Aubusson 99", mbid = "49fdea59-421d-4588-bf99-872085f50533" },
+  { n = 6, title = "The Sun Don’t Shine", mbid = "8fec22f8-94ab-4db3-aa35-bb406fd04884" },
+  { n = 7, title = "Barbe à papa", mbid = "c228e532-61fd-4333-8f6a-5524cb4962c8" },
+  { n = 8, title = "Tournesol", mbid = "41f277b1-a4c9-47c9-a688-357b0f51921c" },
+  { n = 9, title = "Denise (My Love)", mbid = "48682f9d-e5c8-4e1b-9695-b8ff8d27dc53" },
+  { n = 10, title = "Les Gens riches", mbid = "f30ae54d-ea0f-4573-a0e8-cafa9957f278" },
+  { n = 11, title = "DW", mbid = "88f67316-0b6b-443a-bca5-1d74c55693e0" },
+  { n = 12, title = "Rising", mbid = "82ea1009-cf47-475e-b82a-fe8caa60718b" },
+  { n = 13, title = "Dauga a raison", mbid = "76328430-d00f-4a68-8860-febaf4595c9c" },
+  { n = 14, title = "Je pleurerai quand même", mbid = "d9e3afd2-ca5b-4533-80d8-c2e0cb101201" },
+  { n = 15, title = "Comme un punk en hiver", mbid = "546f6615-8d54-499b-9789-86e21bed0426" },
+  { n = 16, title = "Kiss", mbid = "b5c6c4c0-a548-4860-8700-6831c66140bf" },
+]
+
+[[release]]
+mbid = "820a72bf-87de-36b0-baf7-7c01e1660d53"
+title = "Never Trust a Guy Who After Having Been a Punk, Is Now Playing Electro"
+type = "album"
+date = "2003-02-25"
+tracks = [
+  { n = 1, title = "Le Télégramme de Brest", mbid = "10a0ea92-9d16-4f0e-9879-28946cf76dd7" },
+  { n = 2, title = "Manu Chao", mbid = "4f86c894-20d6-4ee8-ab0c-1f7f9bd81044" },
+  { n = 3, title = "Comme un Kenyan", mbid = "75fd4440-83a6-463a-90d8-7a4de2b70ddb" },
+  { n = 4, title = "Je t’ai donné ma vie", mbid = "c57b3cb3-cc3e-48ac-bc1e-7be55d7efed4" },
+  { n = 5, title = "Little Daewoo", mbid = "2ac35548-710d-4b4e-9114-be31eb5fbe08" },
+  { n = 6, title = "Toulouse", mbid = "50c31b5f-aee7-441c-848e-bed13dbcde28" },
+  { n = 7, title = "C.R.S", mbid = "bd16c38c-9ad6-46dd-a682-009f1ad555fa" },
+  { n = 8, title = "Vol à voile", mbid = "730c781c-18e7-423d-ae4e-bf4d08960660" },
+  { n = 9, title = "Le Vélo violet", mbid = "70bf4a6b-59eb-49b7-a3a6-3e9557c9ca3c" },
+  { n = 10, title = "Chocorêve", mbid = "40da8bfe-2fd7-41d5-9347-e0061d1f11d0" },
+  { n = 11, title = "Giscard complice", mbid = "7e43755c-ae97-4561-9211-a0e3057050a5" },
+  { n = 12, title = "Les Apprentis charcutiers", mbid = "05229e23-3d4c-4c21-88e5-3a79179790cb" },
+  { n = 13, title = "Country en Croatie", mbid = "2b938028-f1a0-452d-b243-47c4de0e556a" },
+  { n = 14, title = "L’Aquarium tactile", mbid = "44098727-5128-45b0-92ac-74fb04bc76e8" },
+  { n = 15, title = "Liste de droite", mbid = "50fa5870-9422-47fa-beef-fc7bbb93d32c" },
+]
+
+[[release]]
+mbid = "7feb365d-1a0e-391b-b5c8-278c82ff6610"
+title = "Manu Chao"
+type = "single"
+date = "2003-05-27"
+tracks = [
+  { n = 1, title = "Manu Chao", mbid = "4f86c894-20d6-4ee8-ab0c-1f7f9bd81044" },
+  { n = 2, title = "CGT", mbid = "3e1b5f72-58b1-42b2-b61e-a93500bb6de5" },
+]
+
+[[release]]
+mbid = "99640ee5-8b5a-4389-a150-30563b49d75d"
+title = "Chirac en prison"
+type = "single"
+date = "2006-02-13"
+tracks = [
+  { n = 1, title = "Chirac en prison", mbid = "f6cc142e-7185-4944-ada5-9c8bb4a179de" },
+  { n = 2, title = "Il y avait une vache", mbid = "e57d1830-f8da-479b-a963-c6d77ecc3137" },
+  { n = 3, title = "Manu Chao (Live 2003 à la cigale)", mbid = "14a440e4-980d-4e9b-9a16-311404294b30" },
+]
+
+[[release]]
+mbid = "09ab8e0a-5667-3f38-8807-bcd672f12cb2"
+title = "Rock 'n' Roll, Part 9"
+type = "album"
+date = "2006-03-06"
+tracks = [
+  { n = 1, title = "Christine", mbid = "bcac18d1-c9d9-4fd3-a918-3fac2da61984" },
+  { n = 2, title = "Chirac en prison", mbid = "f6cc142e-7185-4944-ada5-9c8bb4a179de" },
+  { n = 3, title = "Danser sur U2", mbid = "7691bb43-1652-499b-94a4-dd6b24c07eeb" },
+  { n = 4, title = "Quand j'étais psycho", mbid = "a35e4653-a197-421b-9fb2-23ae9662f73f" },
+  { n = 5, title = "St RéMI", mbid = "157b9097-c6ab-42bb-a73c-c366aded3c5a" },
+  { n = 6, title = "Rimini", mbid = "35d41adb-ff1a-4fbe-92c2-dac7a971dcc9" },
+  { n = 7, title = "Hélicoptère", mbid = "0947aa28-8fae-47a7-9dc8-78bbfa657d31" },
+  { n = 8, title = "Patrick", mbid = "28b26163-1234-47ad-9813-5ce81c87a5e3" },
+  { n = 9, title = "Tokyo Yaki", mbid = "543a26d9-544a-4bed-8207-5921415f071a" },
+  { n = 10, title = "Seul en Gaspésie", mbid = "1e07f4f0-3e2e-41ce-b07b-a7ba84d094e9" },
+  { n = 11, title = "Boogaloo", mbid = "08a6af6e-328d-492d-9872-dd3bfe637ac4" },
+  { n = 12, title = "Johnny", mbid = "f510abee-e292-4f7d-8a43-92113fa75e2e" },
+  { n = 13, title = "Edimbourg", mbid = "420e512d-eb71-49f3-b4ed-de69ce0457f4" },
+]
+
+[[release]]
+mbid = "6530c95c-1556-3b49-aa30-c9a9b574625e"
+title = "Les Wampas sont la preuve que Dieu existe"
+type = "album"
+date = "2009-01-19"
+tracks = [
+  { n = 1, title = "U.N.I.V.E.R.S.AL", mbid = "8dcb4720-fa6e-4988-9db0-9318a742648f" },
+  { n = 2, title = "Je me suis noyé", mbid = "b8150847-0093-4101-9bd8-279444c3d640" },
+  { n = 3, title = "Mon petit PD", mbid = "788895c2-97c2-4ff1-b058-3fdf26e89220" },
+  { n = 4, title = "I Hate Switzerland", mbid = "f042f7af-5644-41ea-a90d-3ecc6c69ef30" },
+  { n = 5, title = "La Plus Belle Chanson d'amour", mbid = "a61bcb89-ad0a-4078-a523-7e57bfac071e" },
+  { n = 6, title = "Elle est où ma loge ?", mbid = "22176098-e3b5-4951-b43f-eee238c5a84f" },
+  { n = 7, title = "Un dimanche à Strasbourg", mbid = "54667091-1ce3-41a2-91fb-bab8208ef023" },
+  { n = 8, title = "Persistance rétinienne", mbid = "d8f840d0-d7ea-419a-8b31-0e26d446df47" },
+  { n = 9, title = "Les Wampas sont la preuve que Dieu existe", mbid = "732aaa44-53dd-488f-bf3d-4211f7cf908b" },
+  { n = 10, title = "Il n'y a que les lâches qui freinent", mbid = "d36acee8-95c4-47a1-a913-055eda4469a6" },
+  { n = 11, title = "Georges Marchais", mbid = "99f41a84-0b1b-48b4-84e4-bb7135a28918" },
+  { n = 12, title = "Je n'aime que toi", mbid = "1b4d32cb-e1e6-4d3a-83e5-c0874fa64990" },
+  { n = 13, title = "Nevers était si bleu", mbid = "36f2536d-6a02-478c-8aee-41436cc0a55b" },
+  { n = 14, title = "J'écoutais les Cramps", mbid = "ad695458-a17e-4aeb-81f6-25f40fdd4433" },
+]
+
+[[release]]
+mbid = "715242bf-5398-4384-a287-6e6ec92ea5a8"
+title = "Les Wampas font la gueule"
+type = "album"
+date = "2014-10-13"
+tracks = [
+  { n = 1, title = "Les Ravers de Spezet", mbid = "be8c3e91-2f54-4e64-8c48-91290d7d9ef4" },
+  { n = 2, title = "Mars 78", mbid = "8fab03a9-1c8f-4f09-87b8-693996e2c525" },
+  { n = 3, title = "Je voudrais", mbid = "d839544d-95ba-487c-bd0e-47eb400f2d3c" },
+  { n = 4, title = "Toi et moi", mbid = "a5cb3494-6e99-4a28-8f33-b52c0d5428a8" },
+  { n = 5, title = "La Fille du train chenille", mbid = "5a3c9585-5d71-4cc0-8d48-85f8cae946b8" },
+  { n = 6, title = "Marfa", mbid = "f8bdf316-e7bd-42ab-ad2f-109dfa9c6788" },
+  { n = 7, title = "Julie London", mbid = "9d49050e-3418-4221-82f7-4deb7f021595" },
+  { n = 8, title = "Le Bug de l'an 2000", mbid = "ab249fee-8a8e-4a76-8a03-74665261bc57" },
+  { n = 9, title = "Les Lesbiennes bavaroises", mbid = "1455e76e-0731-419d-acdb-060638e73433" },
+  { n = 10, title = "Victoria", mbid = "b0d48e10-17ec-4dd4-af03-c7c18a2b5a1d" },
+  { n = 11, title = "Valérie", mbid = "4976464b-bb3f-4944-b557-d79f910b2eb8" },
+  { n = 12, title = "Le Fest-Noz d'Halloween", mbid = "6ef523ea-1e2a-49d6-a516-49f7caae41fb" },
+  { n = 13, title = "C'est pas moi qui suis trop vieux, votre musique c'est vraiment de la merde !", mbid = "2813b8f2-1c64-4a4c-93e1-13d79851cee7" },
+]
+
+[[release]]
+mbid = "104b6876-1acd-4b5d-8f7d-7e66d265899b"
+title = "Evangélisti"
+type = "album"
+date = "2017-02-03"
+tracks = [
+  { n = 1, title = "Patricia", mbid = "b49194d4-bb49-4bcf-b140-f38ccb02574a" },
+  { n = 2, title = "Justin", mbid = "bedfe398-2063-4928-b948-6a58b8f860b5" },
+  { n = 3, title = "Electrodoowop", mbid = "3d903820-33b6-4a62-aa51-0bfaefd2d918" },
+  { n = 4, title = "Les fesses des belges", mbid = "50d0c6c2-de6b-4276-bd9d-0edb786b6cb9" },
+  { n = 5, title = "Sans aucuns remords", mbid = "dab925e0-1325-459c-b7bb-ba3af262be8d" },
+  { n = 6, title = "Belle maman", mbid = "43f2c48b-6869-4857-8728-cb64bc84b493" },
+  { n = 7, title = "Même les plus grands ont des moments de faiblesse", mbid = "cd745227-9747-4526-8a98-f8a443fb0a19" },
+  { n = 8, title = "Casteljaloux", mbid = "ede1c322-f80b-4440-a315-3bc6a5481f87" },
+  { n = 9, title = "The Return of the Little Daewoo", mbid = "e6c2c086-b19d-440a-9979-72e6ac633edf" },
+  { n = 10, title = "Révolution", mbid = "ace2e11e-376d-425a-bc68-db532b74ff2f" },
+  { n = 11, title = "Traumatisé par le petit garçon roux", mbid = "0377dc1e-dfd4-4c18-ad67-2a41ed5aa56c" },
+  { n = 12, title = "Comme le dit Bob", mbid = "a77bc527-d9fe-4305-89bc-eeaff897f6a4" },
+  { n = 13, title = "Baby suce ma roue", mbid = "cfce3700-ea6e-4f25-bd37-80c9862099b3" },
+  { n = 14, title = "1003", mbid = "e7ce4acc-6ac5-4e37-960b-28fcf18e9ac2" },
+]
+
+[[release]]
+mbid = "98749d50-2e03-4e58-99bd-e46ca1c90695"
+title = "Sauvre le monde"
+type = "album"
+date = "2019-10-18"
+tracks = [
+  { n = 1, title = "Tu dévisses", mbid = "fd395eb6-5706-4d34-a4b3-ca6cfbac253b" },
+  { n = 2, title = "Sauver le monde", mbid = "3e4e4cb1-414b-45ba-959e-e52931d3d5ac" },
+  { n = 3, title = "Les chinois vont sur la lune", mbid = "5167da54-d69e-45e8-82fd-f8d52f1fb122" },
+  { n = 4, title = "Le dernier cormoran", mbid = "db4f8538-8259-48a2-93ad-be1557769e75" },
+  { n = 5, title = "Roy", mbid = "3c278583-30d3-467b-8d61-92033d133503" },
+  { n = 6, title = "Léonie", mbid = "75d885d3-39ba-41cb-978b-ef872b9a2d82" },
+  { n = 7, title = "Jenny", mbid = "a7840fda-475d-48c5-b024-d5960c7eae89" },
+  { n = 8, title = "C'est politique", mbid = "f9d5c348-bc72-4ba0-94d2-a3291d5665b5" },
+  { n = 9, title = "Comme une vomissure triangulaire", mbid = "0311bc3d-fbb1-48f9-b44d-bf0b452203b4" },
+  { n = 10, title = "The Secret Life of Sacha Distel", mbid = "bb9b9bc4-5b52-4657-8f54-4dba88f94301" },
+  { n = 11, title = "I Feel Alright", mbid = "4328f545-68f0-49e2-b009-d7d01912f453" },
+  { n = 12, title = "Pernety", mbid = "04380fd9-1de8-4bf1-ad8c-2b76def8ac5a" },
+  { n = 13, title = "L'autoroute des gros porcs", mbid = "c843964a-85ba-47c4-bf34-8f19914cb02c" },
+  { n = 14, title = "La NASA nous ment", mbid = "464c453f-64cf-4647-af19-28a7eea4de8d" },
+]
+
+[[release]]
+mbid = "5b5243f2-ed36-482c-aa8e-da97e9342688"
+title = "Tempête, tempête"
+type = "album"
+date = "2022-09-30"
+tracks = [
+  { n = 1, title = "L’Avocat", mbid = "d80be7df-5f3f-439e-95fd-acb9a75d6334" },
+  { n = 2, title = "Mike Love I Love You", mbid = "38a6a093-ee3b-479f-bf5c-895459af87ec" },
+  { n = 3, title = "Frontignan Blues", mbid = "c47aaf3d-9006-4b03-b714-39b856f08e05" },
+  { n = 4, title = "Le Grand Amour", mbid = "17071bf7-07f8-4b60-877f-b85c9c335efe" },
+  { n = 5, title = "Tempête, tempête", mbid = "d61e30ea-1e25-4058-b138-3652975fb6a5" },
+  { n = 6, title = "L’amour c’est comme le tour d’Italie", mbid = "33591e62-20fc-4bee-8bed-ab08de7c8045" },
+  { n = 7, title = "Tragédie", mbid = "e0fa6c14-30c2-44b3-b8dc-24f4f5bdc7e8" },
+  { n = 8, title = "Les Sabotiers", mbid = "0282a803-9a02-4f13-8ef4-65f82145b73d" },
+  { n = 9, title = "Je me suis fait violence", mbid = "45faa639-050d-4a74-85ab-c939a2bf0057" },
+  { n = 10, title = "Samson", mbid = "b2881d9c-b822-44e9-9c76-e80d42db2763" },
+  { n = 11, title = "Ringo de Balmaloh", mbid = "4b2991ce-3655-4638-afd7-52cc1d689d7f" },
+  { n = 12, title = "Les Vieux à guitare", mbid = "57231f01-9e5d-4a35-927c-446f6aee7990" },
+  { n = 13, title = "J’aurais moins mal", mbid = "8df50ae8-4e51-40b1-b0ff-5c21b59a628f" },
+  { n = 14, title = "Communiste", mbid = "9fc46989-7444-4903-8b76-4cf14b076679" },
+  { n = 15, title = "Julian", mbid = "3e7b04da-f746-4e29-839c-76235cd55f16" },
+]
+
+[[release]]
+mbid = "7a9318e1-96f8-454c-ab5a-afa7805fceb2"
+title = "Où va nous?"
+type = "album"
+date = "2026-02-06"
+tracks = [
+  { n = 1, title = "Où va nous ?", mbid = "e8b677f3-6242-42ea-ad73-59ae9d955ccc" },
+  { n = 2, title = "Les chansons sur toi", mbid = "11817550-4636-4e28-b571-801847c49ac6" },
+  { n = 3, title = "Pendu à Forbach", mbid = "ccb4969c-7b49-4b71-9dfe-f19f479d080f" },
+  { n = 4, title = "Kenavo my love", mbid = "2dd30dfd-7d86-4f15-9afb-3255a745923b" },
+  { n = 5, title = "Les coronados", mbid = "e748ef3b-b363-4779-83e0-f6a4032e4ee7" },
+  { n = 6, title = "J'ai les nerfs !", mbid = "f0e74cc7-6355-4295-8df4-d6bec2ae8912" },
+  { n = 7, title = "Ne cherchez pas dans les guitares", mbid = "61dac81c-2bc2-4391-b671-90e276936c39" },
+  { n = 8, title = "Anarchiste intermittent", mbid = "e55e7449-6c01-4c9c-b103-a2af041bf86e" },
+  { n = 9, title = "Punk ouvrier", mbid = "30c2c0d6-f5cc-433b-a0b7-5872ea30e796" },
+  { n = 10, title = "Pipi au lit", mbid = "f2d2c59a-4512-41ff-b314-64b61b1b58cf" },
+  { n = 11, title = "Gaëtane", mbid = "46100a3c-f490-4902-94fa-eb6c38fab9eb" },
+  { n = 12, title = "Mont Ventoux", mbid = "b57cd179-2b65-4e06-bb6c-9eb1366e6779" },
+  { n = 13, title = "Aline à reykjavik", mbid = "6f0c3138-e6ed-4fb9-9c94-4510b96a9835" },
+  { n = 14, title = "La peur", mbid = "b46fdc59-04b6-4693-a341-ffbc51f39617" },
+  { n = 15, title = "Jean-Luc", mbid = "7c217103-b587-4788-b0bc-e37dce7f9de0" },
+]
