@@ -1,0 +1,247 @@
+format = 1
+
+[[release]]
+mbid = "786ba796-00c8-4009-9342-a3d662a4ca47"
+title = "Elle glisse"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "Elle glisse", mbid = "b44e88f6-0070-4e76-81a3-711d0f401cd2" },
+  { n = 2, title = "J't'aime bien", mbid = "c66dc4ac-ee46-41e1-8fea-d8d4cb530dfd" },
+  { n = 3, title = "Il boit du café", mbid = "51f29a30-34b6-4396-bbe4-91d8c35a0cb5" },
+]
+
+[[release]]
+mbid = "86cbfe42-a0ee-355d-97c5-64a5b1f3dc5e"
+title = "Pigalle"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "J't'aime bien", mbid = "c66dc4ac-ee46-41e1-8fea-d8d4cb530dfd" },
+  { n = 2, title = "Il boit du café", mbid = "51f29a30-34b6-4396-bbe4-91d8c35a0cb5" },
+  { n = 3, title = "Homosexuel", mbid = "fb10ef01-80e4-4af0-80eb-a095b184c74b" },
+  { n = 4, title = "J'peux plus t'dire que j't'aime", mbid = "b547611e-a421-4fd6-94b8-5b085f95d9cc" },
+  { n = 5, title = "Aldebert", mbid = "0165f9c9-5ce4-46f1-a098-d6432028b0ab" },
+  { n = 6, title = "Elle glisse", mbid = "b44e88f6-0070-4e76-81a3-711d0f401cd2" },
+  { n = 7, title = "Couper le cordon", mbid = "364985e5-332a-4d4e-bc21-8620a07c27bc" },
+  { n = 8, title = "Franc-tireur", mbid = "2d01162f-f178-4206-8234-e65199a56dc5" },
+  { n = 9, title = "Fait divers", mbid = "d5d30bbe-1297-4fdd-a069-80a4a1bca208" },
+  { n = 10, title = "La Fille au teint rouge", mbid = "498150a9-7953-4a81-891d-5adb239806da" },
+  { n = 11, title = "Brève rencontre", mbid = "469f0b6a-0e3b-42ab-af4f-d71aecf4e575" },
+]
+
+[[release]]
+mbid = "c2eb0330-2484-4e62-8634-e79c8685fe40"
+title = "Saturnin / L'Éboueur"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Saturnin", mbid = "7907944c-47ff-4148-b81c-52e469ec99be" },
+  { n = 2, title = "L'Éboueur", mbid = "fd27b2bf-bfa1-43f7-b8fd-356e6984e97d" },
+]
+
+[[release]]
+mbid = "2060eb93-f51f-449c-b25f-d5ba9eafd4d4"
+title = "Angèle"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Angèle", mbid = "43e02821-c55c-4b4f-b336-5f78769fa156" },
+  { n = 2, title = "Chez Rascal and Ronan", mbid = "438a6ee0-c914-4012-b2c3-0120f9571506" },
+]
+
+[[release]]
+mbid = "b11593f0-627c-4b3d-b8f7-e3cc4e760b5f"
+title = "Pigalle"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Pigalle", mbid = "8ad96ec5-1482-4feb-ba53-f7fad1589d12" },
+  { n = 2, title = "La Goutte d’Or (instrumental)", mbid = "38c56fb9-75e6-4912-b616-144079a91309" },
+]
+
+[[release]]
+mbid = "5e0dcdf5-f1b2-326a-88fa-1a141c4083ce"
+title = "Regards affligés sur la morne et pitoyable existence de Benjamin Tremblay, personnage falot mais ô combien attachant"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Écris-moi", mbid = "9aeddd87-a42a-4d15-9df7-cb8a2500bdc8" },
+  { n = 2, title = "Marie la rouquine", mbid = "42e4db05-71f5-461f-a92b-01d2e23c5047" },
+  { n = 3, title = "Une nuit", mbid = "71c3c620-ba75-4f3d-9c3a-5176bd60c352" },
+  { n = 4, title = "Le Tourbillon", mbid = "5e993e3e-5a6d-4803-a5fe-f217147ad736" },
+  { n = 5, title = "Y'a l'aventure", mbid = "5c33c178-f54a-470f-b1ed-f89428ec75e3" },
+  { n = 6, title = "Premières fois", mbid = "f8361f98-3b64-43ea-ba88-9ba638017790" },
+  { n = 7, title = "Les Lettres de l'autoroute", mbid = "593f8f5a-0282-4cfa-a366-b5c93433b2f8" },
+  { n = 8, title = "Dans la salle du bar-tabac de la Rue de Martyrs", mbid = "d46871c3-3da4-4e53-8a02-a2a56d45dbaf" },
+  { n = 9, title = "Sophie de Nantes", mbid = "5b238ee6-8102-4332-a22a-2320e10dd2a4" },
+  { n = 10, title = "Éternel salaud", mbid = "4403ef7c-a068-4149-ab86-6289bebf3f03" },
+  { n = 11, title = "Chez Rascal et Ronan", mbid = "438a6ee0-c914-4012-b2c3-0120f9571506" },
+  { n = 12, title = "Dans la prisons", mbid = "ff2db497-2fd6-43da-977c-d6083d0635ea" },
+  { n = 13, title = "Angèle", mbid = "48edb912-1aa2-478e-9c3b-0c8dd0ab4b25" },
+  { n = 14, title = "En bas, en haut", mbid = "7bfb719f-f908-47d0-9e77-d21ac9da5209" },
+  { n = 15, title = "Le Chaland", mbid = "8c2da707-d2bc-47c3-9e24-abc8ddac0b36" },
+  { n = 16, title = "Un petit paradis", mbid = "c9960fb7-df01-47be-88ab-2063e3fc903b" },
+  { n = 17, title = "Paris le soir", mbid = "26e5600c-e9cc-4d56-b64f-319fdd9c0579" },
+  { n = 18, title = "Renaître", mbid = "e1bd3b6f-0fe4-4b13-8867-f2c7bbdd5dbd" },
+]
+
+[[release]]
+mbid = "7c9961ff-31f7-41c2-b837-79acadf4d148"
+title = "Dans la salle du bar-tabac de la rue des Martyrs"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Dans la salle du bar-tabac de la rue des Martyrs", mbid = "b44174df-b30c-48a5-8e38-f4656e6e8fc3" },
+  { n = 2, title = "Pigalle", mbid = "8ad96ec5-1482-4feb-ba53-f7fad1589d12" },
+  { n = 3, title = "Le Chaland", mbid = "f7224b96-f00f-4c02-a832-9f96eac717ab" },
+  { n = 4, title = "Une nuit", mbid = "f3cafde4-1aaa-4f4e-b06f-708453f96863" },
+]
+
+[[release]]
+mbid = "0e058951-538d-3b7f-8c4b-2159aea6a53d"
+title = "Rire et pleurer"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Rungis", mbid = "57e2b652-cfa3-4f52-9284-653ea7941c8b" },
+  { n = 2, title = "Le Fou au chien", mbid = "7eea0c79-17cc-4216-bf05-d0a62384c896" },
+  { n = 3, title = """Crime contre l'humanité (Le pape a dit : "Plastique tu ne mettras pas")""", mbid = "b6873cb9-4cd6-4cb5-8762-baddf960a977" },
+  { n = 4, title = "Derrière le mur", mbid = "97f8e157-ea06-4f5d-93fc-bbbb794196da" },
+  { n = 5, title = "Ne reviens !", mbid = "75254f15-a140-41cc-9383-90b7a5662f02" },
+  { n = 6, title = "La Petite Cyrrhose du port de Copenhague", mbid = "77bb7ef6-fcfe-4329-88f9-d2385ec39335" },
+  { n = 7, title = "Le Dernier Élephant", mbid = "4b29e1d4-92b2-4cd7-88dd-483b525338e1" },
+  { n = 8, title = "Un amour simple", mbid = "a6389ee3-ec9b-42c4-a185-72a291f4b875" },
+  { n = 9, title = "Paris 2034, vingtième jour d'insurrection", mbid = "e6e7a081-c016-4d4e-ba90-d305bd55af14" },
+  { n = 10, title = "Maîtresse au goût de terroir", mbid = "efd04042-be6e-49ba-889f-e00c58f640ea" },
+  { n = 11, title = "Et pourtant si", mbid = "b96351a2-b108-4c48-a4cb-1b2cae6792bb" },
+  { n = 12, title = "L'Amour forain", mbid = "69ced970-194b-44ad-a43b-eb2ab0c07486" },
+  { n = 13, title = "Vendredi 13", mbid = "eda6c413-74db-424e-bdd0-f921c0031be0" },
+  { n = 14, title = "Patate", mbid = "61d01845-cf86-4b70-8a3f-66376472c859" },
+  { n = 15, title = "On assassine Belleville", mbid = "809cebd4-ba01-480c-b998-7a740f395e33" },
+  { n = 16, title = "Les deux sœurs", mbid = "d218ee02-323e-4a6b-88fd-1c40333f909d" },
+  { n = 17, title = "Dis-moi si ça vaut le coup de rester", mbid = "5c7b2e89-cd75-4e24-bde8-e70174c69662" },
+]
+
+[[release]]
+mbid = "5a029556-6e15-3452-90ac-a44526edf16d"
+title = "Alors…"
+type = "album"
+date = "1997-10-20"
+tracks = [
+  { n = 1, title = "Geindre", mbid = "90a6b133-e321-4272-8f21-6217a4cd95bd" },
+  { n = 2, title = "Faut pas s’inquiéter [O’Carolan’s concerto]", mbid = "c0ad7354-8f81-43b3-ba31-279706d959c8" },
+  { n = 3, title = "Betty", mbid = "e2542013-7f11-45e0-b22c-007576647a89" },
+  { n = 4, title = "À quoi servent les prières", mbid = "ca171646-a71c-48a5-b451-51e7ac6319b9" },
+  { n = 5, title = "Parking", mbid = "c130541d-83f2-4e7a-bd41-f1bcbd3ef27d" },
+  { n = 6, title = "Joyeux anniversaire", mbid = "43c0c868-bb66-425e-8f9d-a568961e999f" },
+  { n = 7, title = "Qu’importent les spasmes", mbid = "943a4bbb-ad03-4cf8-beba-fc02309a1ae3" },
+  { n = 8, title = "Ronde", mbid = "45977762-0fb9-4bc1-95d8-3324874c26ec" },
+  { n = 9, title = "Si dormir faisait", mbid = "09cb7eae-c24e-44a0-8d63-3d827c21449d" },
+  { n = 10, title = "Allaient‐ils s’aimer ?", mbid = "647b61a0-44f0-478a-b51d-a0d67062b37c" },
+  { n = 11, title = "Il incesta", mbid = "b2102061-f7eb-4edb-81c8-01a69c864420" },
+  { n = 12, title = "Anguille", mbid = "388f7c14-9e6a-465e-b9b3-fdad7dc736a0" },
+  { n = 13, title = "Fond de cale", mbid = "45f87e20-07ff-470a-893b-adddbc8f4532" },
+  { n = 14, title = "Il y a dans les rues de la ville", mbid = "0ffba777-cc31-4066-931d-09b0516b41ae" },
+  { n = 15, title = "Il faudra bien t’asseoir", mbid = "37a92c8e-7fa1-4ab6-8cde-83533c2cea1f" },
+]
+
+[[release]]
+mbid = "c33478e3-3d41-4711-b1c0-b64d3db56041"
+title = "Neuf & occasion"
+type = "album"
+date = "2008-03-24"
+tracks = [
+  { n = 1, title = "Le Dézingueur", mbid = "d84ab5aa-eba2-4f51-a947-c681b366791a" },
+  { n = 2, title = "Madame Louise, elle est exquise", mbid = "d5133a5c-b514-4400-bc0d-1864b2e7baf7" },
+  { n = 3, title = "Sens comme le temps il est lourd", mbid = "5b6c9d28-8c0a-42aa-80a1-4f17d21666e6" },
+  { n = 4, title = "N’oublie pas", mbid = "25b1f748-5aad-43e5-b996-307bfc3fb5ee" },
+  { n = 5, title = "Dors, petit bled", mbid = "05136ac0-6dbd-4d54-a381-93cf26fc7984" },
+  { n = 6, title = "Rejouer juste une fois à la récré avec les potes", mbid = "2ce6f86c-c4e8-4173-b63a-fb9a631552b2" },
+  { n = 7, title = "Betty", mbid = "e2542013-7f11-45e0-b22c-007576647a89" },
+  { n = 8, title = "Il y a dans les rues de la ville", mbid = "0ffba777-cc31-4066-931d-09b0516b41ae" },
+  { n = 9, title = "L’Amour forain", mbid = "69ced970-194b-44ad-a43b-eb2ab0c07486" },
+  { n = 10, title = "La Patate", mbid = "61d01845-cf86-4b70-8a3f-66376472c859" },
+  { n = 11, title = "Vendredi 13", mbid = "eda6c413-74db-424e-bdd0-f921c0031be0" },
+  { n = 12, title = "La Goutte d’or", mbid = "58789f9c-bfc7-44df-bb1e-39f80e6edba4" },
+  { n = 13, title = "Rascal", mbid = "e4e9fa50-b5cf-420a-93bc-290123f5d23d" },
+  { n = 14, title = "Il boit du café", mbid = "e3f6715c-712a-4c9d-b307-d019e2277538" },
+  { n = 15, title = "Les Amants du vieux Pont", mbid = "deafd03e-cd08-4269-ae2d-ce598b824b5f" },
+  { n = 16, title = "Les Lettres de l’autoroute", mbid = "593f8f5a-0282-4cfa-a366-b5c93433b2f8" },
+  { n = 17, title = "Écris-moi", mbid = "9aeddd87-a42a-4d15-9df7-cb8a2500bdc8" },
+  { n = 18, title = "Dans la salle du bar-tabac de la rue des Martyrs", mbid = "d46871c3-3da4-4e53-8a02-a2a56d45dbaf" },
+  { n = 19, title = "En bas en haut", mbid = "7bfb719f-f908-47d0-9e77-d21ac9da5209" },
+  { n = 20, title = "Marie la rouquine", mbid = "42e4db05-71f5-461f-a92b-01d2e23c5047" },
+  { n = 21, title = "Le Chaland", mbid = "8c2da707-d2bc-47c3-9e24-abc8ddac0b36" },
+  { n = 22, title = "Éternel salaud", mbid = "4403ef7c-a068-4149-ab86-6289bebf3f03" },
+  { n = 23, title = "Elle glisse", mbid = "b44e88f6-0070-4e76-81a3-711d0f401cd2" },
+  { n = 24, title = "Brève rencontre", mbid = "469f0b6a-0e3b-42ab-af4f-d71aecf4e575" },
+]
+
+[[release]]
+mbid = "499c0f45-793b-4170-90b9-cf731a2676f5"
+title = "Des espoirs"
+type = "album"
+date = "2010-02-08"
+tracks = [
+  { n = 1, title = "Il te tape", mbid = "cc533f52-9554-47d9-8be2-ef4357b78fd5" },
+  { n = 2, title = "La Dernière Fois", mbid = "4f559d3f-54bb-456c-8380-78ffd7cbfbf2" },
+  { n = 3, title = "Si on m'avait dit", mbid = "7cd7eaa7-4829-46ba-ab8a-f69b53b40de9" },
+  { n = 4, title = "Qui voudrait parler d'elle ?", mbid = "fb09d18a-9ba7-48aa-9dfa-0706dc3891af" },
+  { n = 5, title = "Je bois ma vie", mbid = "36489ee4-4fa8-47cd-82d7-688920917e19" },
+  { n = 6, title = "Il y'a dans la cité sans nom", mbid = "c1f2786f-4c67-486a-a10b-d99ac3f369a2" },
+  { n = 7, title = "Chez Mme Eulalie", mbid = "9172d72e-add6-4bbf-8e2b-d07701400b97" },
+  { n = 8, title = "Ils se voyaient deux, trois fois par moi", mbid = "85ec8e81-2f46-495f-929c-4b30bcac3de0" },
+  { n = 9, title = "La Frontière", mbid = "834b53d6-d66a-4e44-bdf1-8573fceedbbb" },
+  { n = 10, title = "Ah, si j'avais su", mbid = "7354e6c1-bfb4-4878-94d9-9d87c28b6398" },
+  { n = 11, title = "Il l'attendait", mbid = "6785db1e-f11f-436e-aa80-f2d4d494a296" },
+  { n = 12, title = "Il faut que je m'en aille", mbid = "a3f4f873-071f-4a83-b7ad-7f3f58d54bd3" },
+  { n = 13, title = "Ophélie", mbid = "52a008d6-7114-4313-86a4-f984f247b859" },
+  { n = 14, title = "La Biche", mbid = "ff34aeb7-70fd-4fb0-9b74-dcaca27bae63" },
+]
+
+[[release]]
+mbid = "614c5d0a-08e2-4039-a48c-e2db0f213500"
+title = "T’inquiète…"
+type = "album"
+date = "2014-01-13"
+tracks = [
+  { n = 1, title = "Le Souvenir de son sourire", mbid = "88cd9a06-1b5d-4d6f-8f9c-4dc76ac2ce1b" },
+  { n = 2, title = "La tentation était telle", mbid = "fc5424d3-952d-4688-9e6e-8fd49bc837b7" },
+  { n = 3, title = "J’ai versé l’essence tout autour des granges", mbid = "69844fa1-52f2-4195-9627-746b1b5ceef6" },
+  { n = 4, title = "Faut pas que tu changes", mbid = "10d05373-861f-447d-99f6-f92014b17219" },
+  { n = 5, title = "L’Arrêt du bus 51", mbid = "72944965-796e-4460-bf96-5d3baecd68d9" },
+  { n = 6, title = "Mon toutou", mbid = "f54b3bcd-f684-4884-a597-130f71747da1" },
+  { n = 7, title = "Elle rêvait la tête en l’air", mbid = "db2c3220-cf0a-4092-a7ed-f3bd74c441c4" },
+  { n = 8, title = "Devant la machine à sous", mbid = "549ef8bb-74c4-4c31-8850-fe657c514aea" },
+  { n = 9, title = "Encore faudrait‐il", mbid = "f3dc647d-aac2-464d-8d1f-4d359f4fe797" },
+  { n = 10, title = "Ce soir c’est celui qui dit qui y est", mbid = "dff9a74d-108a-43bf-9e0f-9cfe34b34d21" },
+  { n = 11, title = "Chez monsieur Mohamed", mbid = "2ec14312-a7d7-4673-a3d1-a72ea259677e" },
+  { n = 12, title = "Partir", mbid = "8ebb4c20-3bbb-45c1-b90d-1fdb1278b31f" },
+  { n = 13, title = "La Baguette", mbid = "aba15f18-b18d-4698-8e25-7c454646cf00" },
+  { n = 14, title = "Ma petite sardine", mbid = "a04238e4-f93d-470b-886f-b87e2de101af" },
+  { n = 15, title = "Le Phare", mbid = "54a2cbf8-8daa-4e93-8dd9-2e070a4e9c71" },
+  { n = 16, title = "Ma moman je ne l’aime pas", mbid = "952e8307-3f14-4e4e-85ac-72ab61be6688" },
+]
+
+[[release]]
+mbid = "1c180619-9be7-483e-80f8-62a3ee42dd05"
+title = "Ballade en mélancolie"
+type = "album"
+date = "2018-02-02"
+tracks = [
+  { n = 1, title = "Je suis un guichet automatique d’autoroute", mbid = "76996856-9110-48de-8520-cf8fcb2b5bba" },
+  { n = 2, title = "Le Tatouage", mbid = "397fde60-ec6d-4cf5-9cc2-57af2dbea90c" },
+  { n = 3, title = "Et le soir à la veillée", mbid = "9f249e92-1bde-4b0c-bfa0-13ee631ae6a6" },
+  { n = 4, title = "Mélancolie", mbid = "dfe1950d-62a7-46bb-b62a-a566bb269313" },
+  { n = 5, title = "Les Bobos des Batignolles", mbid = "31a1ea48-39c0-4ed3-bc39-5122eba10478" },
+  { n = 6, title = "Trois jours de bagnole", mbid = "af53979f-0b3b-43bf-9571-7ef74d3e2afc" },
+  { n = 7, title = "Huguette", mbid = "d7fece65-73c7-4f4f-8fda-19d5d3da84c8" },
+  { n = 8, title = "Son sourire adolescent", mbid = "3ae31043-97ff-41a2-9ada-9c6f680b2465" },
+  { n = 9, title = "Tous les soirs à l’arrêt du car", mbid = "85a02d13-e31a-4cb7-a230-e9ecec143c17" },
+  { n = 10, title = "Son nid", mbid = "7aa35864-55a9-428f-80fc-77de0eced9fb" },
+  { n = 11, title = "On les appelait les sales gouinettes", mbid = "0dc31b13-d5b1-4991-a242-0c0fe93e0cb2" },
+  { n = 12, title = "Demain", mbid = "10fc5484-50e7-42dd-a49d-2ff613d286c2" },
+  { n = 13, title = "Le Manège", mbid = "95f2d373-d676-4b33-b9b2-4b03f24ca18c" },
+  { n = 14, title = "Dansons", mbid = "8b00b7a1-e242-4cbd-afa7-9107ac7c1a2f" },
+]
