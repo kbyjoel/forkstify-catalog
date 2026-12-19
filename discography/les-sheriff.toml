@@ -1,0 +1,193 @@
+format = 1
+
+[[release]]
+mbid = "990155e8-5871-3ba5-9f22-83ee2d802ef4"
+title = "Pan !"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "(Pas de chance) elle est borgne", mbid = "f8ffee8e-613f-4b80-a29a-693a56e40c8f" },
+  { n = 2, title = "Ne fais pas cette tête là", mbid = "55ec1696-36b9-4a64-b1cf-7409ff1cf4c4" },
+  { n = 3, title = "(C'est une) idée fixe (Oho ! Oh ! Oh !)", mbid = "a3ce849b-b44d-484b-be85-5982fe6da8c1" },
+  { n = 4, title = "(Hissez le) drapeau noir", mbid = "f8e65b38-0628-4bf2-a8bf-6de8095f179a" },
+  { n = 5, title = "Arrête de parler (pendant que tu dors)", mbid = "c2164325-c8d5-44be-aaf0-2ef5f1ce8d8c" },
+  { n = 6, title = "Panik (à Daytona Beach)", mbid = "2931a5bf-5af1-46be-8ae0-b39a3ff7bebe" },
+  { n = 7, title = "Les Deux Doigts (dans la prise)", mbid = "5f06b477-03d4-4d11-a759-6e147b19235e" },
+  { n = 8, title = "Aucune importance", mbid = "5a30d94e-6e45-4e93-a58c-8b3a82126f0b" },
+]
+
+[[release]]
+mbid = "bed2ead8-9da0-3124-b05b-c12b45cce18d"
+title = "Si vous n'achetez pas ce disque nous tuons ce chien"
+type = "ep"
+date = "1987"
+tracks = [
+  { n = 1, title = "Ne fais pas cette tête là", mbid = "f13febf4-8cf1-4097-a8e8-83738d30ea40" },
+  { n = 2, title = "On ne pense qu'à ça", mbid = "43380003-5f6f-4703-89b1-7be45764e90f" },
+  { n = 3, title = "Dam dam", mbid = "6cb8a062-afa9-4d4a-953b-945eeef388ff" },
+]
+
+[[release]]
+mbid = "b15c7e0d-ba2b-303f-9ff6-b38626baef0d"
+title = "3, 2, 1, zéro !"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Jouer avec le feu", mbid = "9baf42d3-e794-420e-827a-df4d6cdbd739" },
+  { n = 2, title = "Fanatique de télé", mbid = "15c67be1-1d27-4ab4-8840-e0bee8cf0aa1" },
+  { n = 3, title = "Le rock balance", mbid = "ca73f5ba-584d-43bf-9e77-74f04eb87155" },
+  { n = 4, title = "Pas de doute", mbid = "11779fe7-15a5-4814-858b-179ba340215b" },
+  { n = 5, title = "+ de bombes", mbid = "ab491d9a-3e16-414a-ae00-fad2d659d470" },
+  { n = 6, title = "Plus haut", mbid = "632f4f1a-a953-4c2f-8ba1-5fd24df78385" },
+  { n = 7, title = "Trop de tentation", mbid = "c52d6345-d752-4cae-8279-13319e26913f" },
+  { n = 8, title = "Dollars", mbid = "26e459a7-a975-41da-87ae-c39bd73922ce" },
+  { n = 9, title = "Jusqu'au bout", mbid = "5eb75c9b-8aaf-4073-9766-de15f8f8ba66" },
+  { n = 10, title = "Megator (le sheriff de l'espace)", mbid = "e6744489-416f-4bc4-877c-b97c13aa4607" },
+  { n = 11, title = "Mayonnaise à gogo", mbid = "54c61306-376e-4383-babb-428b0774ca38" },
+  { n = 12, title = "Rien à dire", mbid = "692f85ed-fd44-41c3-80e0-e3ca8e223c7c" },
+  { n = 13, title = "3, 2, 1... zéro", mbid = "660797e6-883c-42fc-a2d4-b273558d0940" },
+]
+
+[[release]]
+mbid = "2580ae82-45b7-3c75-8d12-6e360169688b"
+title = "À coups de batte de base ball"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Jouer avec le feu", mbid = "b14feb6e-fb99-437b-957c-6c35f3e97203" },
+  { n = 2, title = "À coups de batte de base ball", mbid = "a8c98437-cd08-446c-aa6a-ed2692bfbdaa" },
+]
+
+[[release]]
+mbid = "67d6aabd-29f0-3e9c-ac42-8eb62ca7c668"
+title = "Le grand, le maigre, le petit et le gros"
+type = "album"
+date = "1989"
+tracks = [
+  { n = 1, title = "Pendons les haut et court", mbid = "46d84e7a-fa8e-4d56-9542-25fb4436123c" },
+  { n = 2, title = "Je veux savoir pourquoi", mbid = "8fa70581-2ff1-42fd-a9a3-94dcb7f0ed8f" },
+  { n = 3, title = "Maintenant ou jamais", mbid = "5d17ed0e-519d-43c4-a9c8-576da578c4c1" },
+  { n = 4, title = "On s'en fout", mbid = "fa87654d-af61-429d-9d55-3f65760c9324" },
+  { n = 5, title = "Ça sert à rien", mbid = "1515ba9e-c341-4fbc-9fa4-1b0f018b380e" },
+  { n = 6, title = "De toutes les couleurs", mbid = "5cf175f7-de29-41d8-9b83-bcc637c45c11" },
+  { n = 7, title = "La Saga des Sheriff", mbid = "2849e625-c008-402d-816c-cf50aeaf0ca8" },
+]
+
+[[release]]
+mbid = "c4742058-4ebe-47a9-ac31-1d1641ab61c6"
+title = "Pourvu que ça dure"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Pourvu que ça dure", mbid = "b5e944e4-9d07-4a03-825d-7a4c17fee8cc" },
+  { n = 2, title = "Bongo Kid", mbid = "20419110-5618-4431-af00-6e519e84326d" },
+  { n = 3, title = "La Saga des Shériff", mbid = "2849e625-c008-402d-816c-cf50aeaf0ca8" },
+]
+
+[[release]]
+mbid = "4eb5f89f-3b7d-3373-bcd1-4100bd55e732"
+title = "Du goudron et des plumes"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Pile ou face", mbid = "e09fe3e6-bfbe-4837-9dcb-6bc7aa730da2" },
+  { n = 2, title = "Ne comptez pas sur moi", mbid = "9e536916-6768-4e31-a198-c2031173ed04" },
+  { n = 3, title = "Arrête d'aboyer", mbid = "255ffe6b-c7e8-4c8c-861f-14949f122514" },
+  { n = 4, title = "Ça fait mal", mbid = "374bf102-0847-45ae-a9e2-7bc1d3f23da4" },
+  { n = 5, title = "Mords pas", mbid = "7a048b47-16eb-4043-bbd4-620e6217599c" },
+  { n = 6, title = "Quand est-ce-qu'on mange", mbid = "083514fb-e3a5-45c9-b2a0-b195afdd5744" },
+  { n = 7, title = "Pour ma gueule", mbid = "07709879-3532-4d8d-b034-25dd78812b20" },
+  { n = 8, title = "Condamné à brûler", mbid = "0eda8e01-9489-46a0-8091-c045b69892d0" },
+  { n = 9, title = "À la poubelle", mbid = "e0c76ac1-34a9-4031-acba-24f4d325a195" },
+  { n = 10, title = "C'est trop tôt", mbid = "d3f2bdb0-45d0-492f-8acb-b615ee981d1d" },
+  { n = 11, title = "Attention à toi", mbid = "227d16f2-b621-4af1-97a2-5f6c4e580df4" },
+  { n = 12, title = "Tout le temps pareil", mbid = "10f30189-1b29-4e9a-a704-de629bf14112" },
+  { n = 13, title = "Pas le temps d'attendre", mbid = "994e7a83-0c11-470c-b982-b37f9d0f261c" },
+  { n = 14, title = "Non ! Non ! Non !", mbid = "629b568f-dc93-45ff-b071-28af60d2f738" },
+]
+
+[[release]]
+mbid = "931c67c4-9561-3ccb-b435-3ad0516babd0"
+title = "Soleil de plomb"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "À la chaleur des missiles", mbid = "bb2bb574-9b18-4fc4-b6e1-82e110e9b69c" },
+  { n = 2, title = "Je suis pas menteur", mbid = "af34a37f-4eb6-445a-b6eb-3553086cdb74" },
+  { n = 3, title = "C'est pas ce qu'il nous faut", mbid = "fc6fb991-72a7-4e81-909c-198275ba1e8e" },
+  { n = 4, title = "Pas besoin d'un dessin", mbid = "07d246b2-4416-48ab-b290-0bd13de946a2" },
+  { n = 5, title = "Ça prend pas avec moi", mbid = "7a1c6fc8-3a2c-422f-8aae-045a69940084" },
+  { n = 6, title = "Y'a comme un problème", mbid = "fcaaff6f-61cb-4814-adef-872375fe2f85" },
+  { n = 7, title = "État végétal", mbid = "c9ca7dec-b8f0-4886-aa60-de3b35be48f3" },
+  { n = 8, title = "N'insiste pas", mbid = "cacaeb71-717f-4502-b7b0-ea7deb285cee" },
+  { n = 9, title = "C'est pour bientôt", mbid = "8669b309-f977-4edc-8b99-3476ec4f0f31" },
+  { n = 10, title = "Gardez des munitions", mbid = "5a5a0645-dfea-4ce8-b132-76db010f2f0f" },
+  { n = 11, title = "Bon à rien", mbid = "e7557483-5bc9-408e-b944-c97df73a17d2" },
+  { n = 12, title = "Sortez les bulldozer", mbid = "50359c77-08c2-4c57-bc25-24fedb727c96" },
+]
+
+[[release]]
+mbid = "8c2795e7-f15d-3de7-bce5-747ecdd4d57b"
+title = "Allegro turbo"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Décollage immédiat", mbid = "8d40a068-4461-45c3-90a7-c33cf2be87f5" },
+  { n = 2, title = "À la porte", mbid = "ec53f215-1911-4290-ba45-9a37aa200c6c" },
+  { n = 3, title = "Allo la police", mbid = "0e809b9b-874c-414a-a940-8e1ff42271de" },
+  { n = 4, title = "Tic Tac", mbid = "d44efc26-93fc-4914-ad8f-76d5d744e6dd" },
+  { n = 5, title = "Les jeux sont faits", mbid = "63b513ab-9a95-4ee9-828b-8091fe1cabe5" },
+  { n = 6, title = "Sur tes gardes", mbid = "5e517902-1f74-4d15-989d-c6ee1bed34d5" },
+  { n = 7, title = "L'essayer c'est l'adopter", mbid = "4d164e5f-d830-4a1c-a10f-f82448e4c66a" },
+  { n = 8, title = "Allez au diable", mbid = "0b3454d8-f301-4b05-89e3-d312f85dae13" },
+  { n = 9, title = "Génération atomique", mbid = "edfe7059-9163-4c28-ab99-a5060b5d8cc9" },
+  { n = 10, title = "Tant de temps", mbid = "ccea7947-419a-4b90-8e14-8b7ab489f7f4" },
+  { n = 11, title = "Y'a quelqu'un ?", mbid = "27071532-9e7d-4453-a873-fb2930026c7b" },
+  { n = 12, title = "La Nuit dernière", mbid = "ffd23cf0-9d48-4c7b-be3f-caee207bdfd8" },
+  { n = 13, title = "Fermez les yeux", mbid = "b3fc310e-26c9-4350-9d51-16fdb6b01510" },
+  { n = 14, title = "Dans le brouillard", mbid = "6525af1f-e6bd-4a77-bee9-63e6210d16f6" },
+  { n = 15, title = "Marteaux piqueurs", mbid = "2b92a980-bc11-4aab-94b0-5b45217d003f" },
+  { n = 16, title = "En retard", mbid = "ddbe049e-86a8-410c-b408-a7308130b755" },
+]
+
+[[release]]
+mbid = "429899a1-7ada-3b74-b3d6-a4b53cfc8681"
+title = "Électrochoc"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "Je fonce dans le tas", mbid = "468d86f4-7a32-4f81-bf1b-b2687a54a124" },
+  { n = 2, title = "Que pasa ?", mbid = "6d80dc12-b553-44df-8673-42edc8358e51" },
+  { n = 3, title = "C'est pas Verdun", mbid = "3297cf0d-6589-4720-942d-4f23ee3e88ff" },
+  { n = 4, title = "Pour le meilleur et pour le pire", mbid = "e7f2e0c7-1931-40df-b3e2-6120f2d7e896" },
+  { n = 5, title = "Je crache mes poumons", mbid = "69d3b15e-f666-453c-8c7e-34dab6aef016" },
+  { n = 6, title = "Où sont les WC ?", mbid = "c76c3c6f-a490-42a6-a893-264cd93cdf20" },
+  { n = 7, title = "C'est pas marrant", mbid = "3fc6b8e9-5771-4711-b097-e8df140914c8" },
+  { n = 8, title = "Le Mur du son", mbid = "bb5650f7-2b31-4cee-9e80-bfeef45f6825" },
+  { n = 9, title = "Ça dépend de nous", mbid = "e3bba05f-faa9-45f0-9bed-78fabea091c2" },
+  { n = 10, title = "Le Goût du sang et des larmes", mbid = "880d9b3d-c890-46ae-be13-d2409e84664b" },
+  { n = 11, title = "Rien à faire", mbid = "be2f1dce-c37c-4256-b505-13b2753a15c7" },
+  { n = 12, title = "Envie de mordre", mbid = "225b415d-fd80-4685-b537-db6db9430b8f" },
+  { n = 13, title = "Dis moi ce que tu vois", mbid = "7e3d46d1-7c72-4786-a867-8e7d40a153eb" },
+  { n = 14, title = "Circulez, y'a rien à voir", mbid = "5552bca0-4944-4d85-9078-dc66ebc898f5" },
+]
+
+[[release]]
+mbid = "81bc73ff-2df5-485a-a8be-2f7daf35bba2"
+title = "Grand bombardement tardif"
+type = "album"
+date = "2021-12-10"
+tracks = [
+  { n = 1, title = "Requiem 5 Étoiles", mbid = "f752f025-0718-438b-a9a5-1ebde12e1724" },
+  { n = 2, title = "Grand Bombardement Tardif", mbid = "defb6e19-ad66-4083-b5df-44d0ec2d858e" },
+  { n = 3, title = "Ma Lumière", mbid = "8c03e939-b364-4fdf-b913-6a28cf9e06c7" },
+  { n = 4, title = "Soleil De Plomb", mbid = "3d710829-81ef-4018-993e-cd11ee0f39ea" },
+  { n = 5, title = "À Montpellier", mbid = "a1a81bf7-a8e2-4ada-9e61-7ce702681df2" },
+  { n = 6, title = "Loin Du Chaos", mbid = "833f3ec9-67e5-4239-8fbb-3026cd3ca993" },
+  { n = 7, title = "Du Rock'N'Roll Dans Ma Bagnole", mbid = "68fce5d1-a8f0-4628-bb30-46918b33792f" },
+  { n = 8, title = "Le Temps Est Élastique", mbid = "21651baa-eee0-409f-a668-6cecea385b7e" },
+  { n = 9, title = "Tailler Du Caillou", mbid = "0c67dad9-7a05-47d8-98ce-b6288deaa3cf" },
+  { n = 10, title = "Pas De Contact", mbid = "c0394440-52a2-4089-8f07-53df9866f1eb" },
+  { n = 11, title = "Enfants Du Passé", mbid = "4ec490ee-b9d0-44ba-96b1-22d8a3dff071" },
+  { n = 12, title = "Se Faire Une Raison", mbid = "0158174c-d7b8-4ec7-b1bd-4b64353064bc" },
+]
