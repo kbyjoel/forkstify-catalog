@@ -1,0 +1,94 @@
+format = 1
+
+[[release]]
+mbid = "6ec04f35-4ac5-3207-a7cd-857a76651d53"
+title = "Du grouve et des souris"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "Les Voisins du dessus", mbid = "f309a209-0154-468b-a737-d10e4ed958a7" },
+  { n = 2, title = "Les Langoustes", mbid = "05c8b763-d43a-45ae-aa0e-357fe3f34b82" },
+  { n = 3, title = "Shiliba et ses frères", mbid = "ef0f2be4-a258-4cdb-9528-1b887bfbaf98" },
+  { n = 4, title = "Les Renards 2", mbid = "43ecbe1d-af64-465e-8137-ac1ee173f3a9" },
+  { n = 5, title = "Show-Biz Party", mbid = "7c5efb30-4ccb-4d02-8de8-8776c2012c10" },
+  { n = 6, title = "Sur des rythmes endiablés", mbid = "a116021b-e620-4403-ba0a-60378edabf53" },
+  { n = 7, title = "Satellites", mbid = "e3df3692-56c7-456d-b93e-adbcb5ffaad4" },
+  { n = 8, title = "Les Grandes Familles", mbid = "518ed856-89bc-4463-9141-e0f0fe15d320" },
+  { n = 9, title = "Les Renards 1", mbid = "7dc40b05-2b40-4156-953a-8d728b5c1631" },
+  { n = 10, title = "Melon Hat", mbid = "cf0db5bf-152d-418d-9f75-cfa52e90e440" },
+  { n = 11, title = "Blue Sky Highway", mbid = "0de2a34c-47c5-4ea7-98d9-d26cf3fbd3aa" },
+  { n = 12, title = "Papier-peint de prols", mbid = "8ed378bb-d381-457d-949c-006312b89366" },
+  { n = 13, title = "Mannix", mbid = "e51b3fba-c475-4222-9358-44a1906368ef" },
+  { n = 14, title = "Ma femme est dans l'espace", mbid = "e46197b7-9b00-4698-9100-47ee6d0aead5" },
+  { n = 15, title = "Tchou-tchou train", mbid = "0b03982b-7f30-4904-bcfd-eddf3591d481" },
+  { n = 16, title = "Le mouton kabyle", mbid = "43c9a5d3-043d-468b-924c-2111739ac43a" },
+]
+
+[[release]]
+mbid = "a63b7de6-5bd3-31bb-a122-797ca561c23e"
+title = "Riches et célèbres"
+type = "album"
+date = "1989-05"
+tracks = [
+  { n = 1, title = "Riches et célèbres", mbid = "a566d32e-c040-4edc-845e-b4bc58618931" },
+  { n = 2, title = "Les Situations claires", mbid = "a9a89934-3ac4-4e8a-b21e-771e35ec0603" },
+  { n = 3, title = "Méfiez‐vous des savants", mbid = "98c736ea-2d95-4037-86c8-e07cb07ca7e1" },
+  { n = 4, title = "Le Comte Zaroff", mbid = "cc7b6fc9-75ca-433a-8f69-6f05d23d2645" },
+  { n = 5, title = "Abrutis", mbid = "5594fa0a-811b-4f8a-b1ec-3c8dc0f44ec7" },
+  { n = 6, title = "La Danse des ours", mbid = "b1b98705-4351-404a-a90a-24af5a36e0b6" },
+  { n = 7, title = "La basse l’a rendu fou", mbid = "04c98da7-5f65-44ee-9510-6ebada2f1a56" },
+  { n = 8, title = "Les Éléphants d’Inde", mbid = "51566195-4666-439b-9fbc-32edc7c9662c" },
+  { n = 9, title = "Fist Fuck Playa Club", mbid = "a329489f-f633-4fd2-94e7-3bb5d239c7dd" },
+  { n = 10, title = "Renards 3", mbid = "6f136436-9990-4d04-b264-288577f18a12" },
+  { n = 11, title = "Les Américains", mbid = "b4d2d4d0-cca1-452b-a224-3cdff55014b2" },
+  { n = 12, title = "Dégage !", mbid = "57b3540c-d775-4bb0-9ef5-470816833103" },
+]
+
+[[release]]
+mbid = "cf724584-298a-32c6-b0c6-ac37811a6358"
+title = "Pied orange"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Ma grand‐mère", mbid = "b8715965-c574-42eb-8c03-c46550e762c0" },
+  { n = 2, title = "Le nez à la place de la bouche", mbid = "f7195281-10ba-45d4-abc6-164a367d3a5e" },
+  { n = 3, title = "Renard gadget", mbid = "6a9227db-7f76-4dc4-9de5-09636608a3a2" },
+  { n = 4, title = "Des rats et des cochons", mbid = "47b27f3c-26ec-4952-bd43-4ead42fb5807" },
+  { n = 5, title = "Merveilles du monde", mbid = "21c7a7c0-84b5-4b57-b7c3-86abe2ac6e05" },
+  { n = 6, title = "Rice Cooker", mbid = "5864c9bf-cf6a-46f5-84bb-fb61526eb649" },
+  { n = 7, title = "Pieds orange", mbid = "09ca782b-1fa1-400d-b419-ad0060bab108" },
+  { n = 8, title = "Les porcs", mbid = "e1fd5057-5a30-4c0e-8991-f61716928223" },
+  { n = 9, title = "Break Dub in America", mbid = "8f219497-d00c-42fe-a5a7-98d78682680c" },
+  { n = 10, title = "Minie Moog", mbid = "b9218b0e-1fc8-495d-913b-4745caafb56b" },
+  { n = 11, title = "Ce matin", mbid = "3189b178-f6fe-4961-8af8-c998bbc71307" },
+  { n = 12, title = "Renards 4", mbid = "7c8d674c-50e3-47c5-90df-ffe33ef623ed" },
+]
+
+[[release]]
+mbid = "bd6f3c3c-51ef-3657-8625-e8abc89c41d4"
+title = "4"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Il est temps", mbid = "e77b176e-6636-4c92-b436-2e272162c373" },
+  { n = 2, title = "Les petites voitures", mbid = "49ab15ad-f5a2-4a3d-9300-1f8017d06941" },
+  { n = 3, title = "Muzor", mbid = "99b400c4-0403-4cbe-ad9b-04c1f43742c6" },
+  { n = 4, title = "Renard IV", mbid = "2a42b656-9ccd-4dc7-b6a3-48ba2a798b92" },
+  { n = 5, title = "Voyage au long cours", mbid = "6f5b7c8a-056b-4056-98df-c275d811b3c3" },
+  { n = 6, title = "Les idées faciles d'accès", mbid = "c5703a77-1002-48f8-9469-5d2ee3d6e74c" },
+  { n = 7, title = "Maman est une héroïne", mbid = "da620d8c-58f6-410d-93d7-a2b19237b978" },
+  { n = 8, title = "Un attentat", mbid = "04096eb8-e417-4341-844e-50da171168f2" },
+  { n = 9, title = "J'aime", mbid = "38bdd360-ed12-4828-bb6c-487770c0acba" },
+  { n = 10, title = "Les tambours", mbid = "b3061b6c-3706-4348-8fa8-939210185ab9" },
+  { n = 11, title = "Protégez les bébés", mbid = "c72286a6-1ed2-44bd-99db-f9eb0e345d88" },
+]
+
+[[release]]
+mbid = "081e1da6-7587-42a0-98ff-c9a4c8225e02"
+title = "Protégez les bébés"
+type = "ep"
+date = "1993"
+tracks = [
+  { n = 1, title = "Protégez les bébés (edit radio)", mbid = "6d6ffe28-01c4-43d3-b8c6-181354a1fa4b" },
+  { n = 2, title = "Baby Saï (Dance Hall mix)", mbid = "eb176b67-1ca6-440b-bb27-1df56a7d39ed" },
+]
