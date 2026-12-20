@@ -26,6 +26,8 @@ last = "2026-12-13"
 [tops."Folle folle folle"]
 plays = 1.0
 last = "2026-12-13"
+liked = true
+albums = ["Cap Waller"]
 
 [tops."Grand duc"]
 plays = 1.0
