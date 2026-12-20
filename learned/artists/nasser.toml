@@ -1,5 +1,5 @@
-plays = 6.586902412724855
-last = "2026-10-10"
+plays = 6.030002371980924
+last = "2026-12-20"
 weight = 1.0
 added = true
 
@@ -8,8 +8,8 @@ plays = 1.0
 last = "2026-09-16"
 
 [tops."Come On"]
-plays = 1.0
-last = "2026-09-27"
+plays = 1.726848214651505
+last = "2026-12-20"
 liked = true
 
 [tops.Listeners]
@@ -28,5 +28,5 @@ skipped = 1
 plays = 1.0
 last = "2026-09-16"
 
-[connections]
-lcd-soundsystem = 3
+[links.lcd-soundsystem]
+strength = 3
