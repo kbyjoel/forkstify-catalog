@@ -350,6 +350,6 @@ how = "scene"
 why = ["Czech songwriters of the early 2000s"]
 
 [applied]
-order = 3
+order = 2
 follow = true
 source = "reference"

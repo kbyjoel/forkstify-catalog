@@ -169,6 +169,6 @@ how = "scene"
 why = ["the loud French rock of the eighties"]
 
 [applied]
-order = 1
+order = 3
 follow = true
 source = "reference"
