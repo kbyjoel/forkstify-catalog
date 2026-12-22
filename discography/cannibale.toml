@@ -1,0 +1,70 @@
+format = 1
+
+[[release]]
+mbid = "711b57d6-115a-48b4-b7ce-e69887e6a4e9"
+title = "No Mercy for Love"
+type = "album"
+date = "2017-03-03"
+tracks = [
+  { n = 1, title = "No Mercy for Love", mbid = "b2fdb811-d102-44e0-b32e-17a22ab1ca62" },
+  { n = 2, title = "Mama", mbid = "b2bc6322-2769-46d7-8e47-654b26a1689f" },
+  { n = 3, title = "Hidden Wealth", mbid = "a5393edb-8e9f-4fbd-a53b-a3c99837978f" },
+  { n = 4, title = "Choppy Night", mbid = "88322b14-1c07-49e9-a1e3-04d8e23f305f" },
+  { n = 5, title = "Caribbean Dream", mbid = "0c209d7b-b44d-4370-9889-dafbf4df359e" },
+  { n = 6, title = "Diabolic Prank", mbid = "0e03f00b-31a6-47d2-b9f9-5f8063671a0d" },
+  { n = 7, title = "Rays of Light", mbid = "ff550e79-ef36-41ef-a8a7-006ae769bdaf" },
+  { n = 8, title = "Speck of Dust", mbid = "4635b9ed-754a-4a1c-acda-16a06fd1ad83" },
+  { n = 9, title = "Caterpillar", mbid = "c41b1191-4c2a-49a2-8312-d1d6f7e2abcf" },
+  { n = 10, title = "Rythm of Fire", mbid = "558f08be-4ec6-4f6a-99de-9445168c2d22" },
+  { n = 11, title = "Three Minute God", mbid = "59d08be7-6e17-4abe-a275-b6ec57c1067f" },
+  { n = 12, title = "Hoodoo Me", mbid = "c5ae9475-0523-4e75-914a-832b0bdc5d58" },
+]
+
+[[release]]
+mbid = "42a3dd17-c896-4fd5-8aa7-7245357893ce"
+title = "Not Easy to Cook"
+type = "album"
+date = "2018-11-16"
+tracks = [
+  { n = 1, title = "Frogs", mbid = "e9e69ae6-98f8-4c9f-881b-a6e0e2386b42" },
+  { n = 2, title = "Do Not Love Me Too Much", mbid = "e4fa84a6-666f-4ebf-a703-adddf47345b6" },
+  { n = 3, title = "Machine Gets Old", mbid = "d2b49981-3635-41a6-ad67-02261648e145" },
+  { n = 4, title = "The Ugliest Rabbit", mbid = "2c70e7ec-6f52-4961-b3e1-8931f744e8f2" },
+  { n = 5, title = "Ghost", mbid = "d3289d35-ef76-40a5-a249-45464c63a459" },
+  { n = 6, title = "Not Easy to Cook", mbid = "634c08ac-6e12-4daa-93c1-3ec7b9e3f088" },
+  { n = 7, title = "Siren's Call", mbid = "99832e65-f13c-4166-90af-a082462e6b4e" },
+  { n = 8, title = "Pendejo", mbid = "f8c8a0b2-59f6-4e08-895b-997b816002b4" },
+  { n = 9, title = "Au revoir", mbid = "adc5eef1-2bfb-4b9b-9024-ad3506eda7ae" },
+  { n = 10, title = "Frogs (outro)", mbid = "03fb9d1d-d2ef-4868-a7c9-667b0a379e50" },
+]
+
+[[release]]
+mbid = "f33169c4-a2ab-42d4-a799-51c0c3dca610"
+title = "Acceleration"
+type = "single"
+date = "2019-03-15"
+tracks = [
+  { n = 1, title = "Acceleration", mbid = "e00f12ea-fd5a-4b76-9fda-3f4cd7c1ab45" },
+  { n = 2, title = "Let's Jump", mbid = "6e5f5ec0-5f45-4a2b-b62f-be7c6bb4b586" },
+]
+
+[[release]]
+mbid = "c26f5a09-7487-4e88-8f97-9ad177c6b619"
+title = "Life Is Dead"
+type = "album"
+date = "2021-11-12"
+tracks = [
+  { n = 1, title = "Life Is Dead", mbid = "63979554-27e7-4ef4-90d2-3e0e2062695f" },
+  { n = 2, title = "Es el Amor", mbid = "3559c433-50fd-4fdc-bb93-bbc71b3cbee7" },
+  { n = 3, title = "Kings of the Attic", mbid = "b048f2a6-4d4a-43c0-808d-bbeeaf30b52f" },
+  { n = 4, title = "The Mouth of Darkness", mbid = "2edb1d97-2796-4653-83b8-6109cb11678c" },
+  { n = 5, title = "The Hammer Hits", mbid = "d3337705-a724-45b6-963e-fe946ee525fe" },
+  { n = 6, title = "Taste Me", mbid = "277adfde-931a-485b-9306-68cf95a142a6" },
+  { n = 7, title = "You Smashed a Cake on my Face", mbid = "86aa6ab0-3391-41a5-8d68-1412872a1cd8" },
+  { n = 8, title = "I Don't Want to Rot", mbid = "d72a6d49-74ab-4acc-ba1b-3385e64ca02f" },
+  { n = 9, title = "Savoring Your Flesh", mbid = "d67ebc95-84d9-4ff0-ac7f-45c72798a456" },
+  { n = 10, title = "Beware the Bird", mbid = "1dd9d9a5-2a14-486f-9690-94992d66ad75" },
+  { n = 11, title = "Let Enter the Light", mbid = "a4e5233c-fb0f-43b3-8056-5b0193f95cf0" },
+  { n = 12, title = "Chasse a Contre", mbid = "3f2e7f79-f755-467f-9c4f-fa22d0aa3a24" },
+  { n = 13, title = "Whip", mbid = "a01205a2-46a7-4af1-a6ad-be9e0bb80e61" },
+]
