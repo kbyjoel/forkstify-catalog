@@ -1,0 +1,203 @@
+format = 1
+
+[[release]]
+mbid = "4dec279e-a727-3f98-b311-2d35a4fee626"
+title = "June"
+type = "album"
+date = "2005-10-10"
+tracks = [
+  { n = 1, title = "Et demain déjà", mbid = "4a37a2a0-262f-4053-aa27-7957808d15be" },
+  { n = 2, title = "Tes faiblesses", mbid = "aef028c9-3768-4a45-9bca-4e20c77f831d" },
+  { n = 3, title = "One Million Eyes", mbid = "b399fc82-d0a9-45d8-82bb-407ac58b9589" },
+  { n = 4, title = "Tomorrow", mbid = "c262528c-b089-4a71-9ca1-3deb2d284f74" },
+  { n = 5, title = "Mon amoureuse", mbid = "616acf2d-5dd1-4c20-8a31-f27fd05f9c98" },
+  { n = 6, title = "The Shout of Rain", mbid = "19d6d393-91e3-443b-9e07-917c58781158" },
+  { n = 7, title = "The Day Goes Pale", mbid = "066f258c-6737-4028-9c60-ecbd36ab983d" },
+  { n = 8, title = "Pour oublier je dors", mbid = "f9939a7e-bcb3-4887-a09b-09fabc44f6d4" },
+  { n = 9, title = "On a Boat", mbid = "f3dac48a-3dc4-4814-b841-fa7f5e6d70af" },
+  { n = 10, title = "For You", mbid = "913f50a3-1319-43f6-b152-a60954b48823" },
+  { n = 11, title = "Fools", mbid = "28f0249b-205d-412f-8f10-1447030b3090" },
+  { n = 12, title = "Doesn't Matter Who You Are", mbid = "db3184e1-a8e7-494d-8d0c-42de5365d24e" },
+  { n = 13, title = "Bella done", mbid = "055b7286-65ca-483c-b385-81baaeca911f" },
+]
+
+[[release]]
+mbid = "fe9f0950-184a-32b2-9783-1541b9eb43f3"
+title = "Seules au bout de 23 secondes"
+type = "album"
+date = "2009-01"
+tracks = [
+  { n = 1, title = "Long Ago", mbid = "7cc2bc01-1ad9-4531-9630-64c991e7794b" },
+  { n = 2, title = "Lointaine", mbid = "5e299190-31c6-4158-9a36-35ab1f26dd42" },
+  { n = 3, title = "Sur le plafond", mbid = "7a3ec5a8-814a-4783-a0ab-d4bb8635a6f9" },
+  { n = 4, title = "Des journées ordinaires", mbid = "53c66e36-1e58-4e0c-a130-e4ccd18a64cd" },
+  { n = 5, title = "Wasting My Time", mbid = "147a116a-cdb8-40ba-b795-f7ae24dcaffb" },
+  { n = 6, title = "Silver Silences II", mbid = "b4349600-7b68-4073-9a83-391b51c50d9e" },
+  { n = 7, title = "Je ne rêve plus", mbid = "088306b9-878d-4e4b-9c3a-85455e6d6c12" },
+  { n = 8, title = "Leave Your Hate", mbid = "805d584c-22cf-484d-a2ae-1e66fe5b185f" },
+  { n = 9, title = "Why Not Die Together", mbid = "19e24602-82fd-469a-95df-3b146c2dd7ff" },
+  { n = 10, title = "My Lover Is Gone", mbid = "1e5082cb-be8f-415b-ae38-62bbfaad6bb6" },
+  { n = 11, title = "Fantômes", mbid = "f5f881ae-eb41-4de4-897e-bb962dde05b8" },
+  { n = 12, title = "You're the Woman", mbid = "98842397-9e8f-44f8-96d7-2bb2642708ce" },
+  { n = 13, title = "So Long", mbid = "86bf6ac5-01fc-46e5-89d6-396cfffce427" },
+  { n = 14, title = "Dé-programmé", mbid = "9b7d324d-3154-4c21-8a5d-f2ee760ef411" },
+  { n = 15, title = "En plaintes et en déliés", mbid = "05486bb8-c569-49a1-9aa3-01e1c771a219" },
+  { n = 16, title = "Seules au bout de 23 secondes", mbid = "a9f0c09a-54ad-482d-b2f4-d3a83ad42e8b" },
+]
+
+[[release]]
+mbid = "ea7389b1-3c06-4fca-a8ef-58a5c33ad818"
+title = "Fuck"
+type = "ep"
+date = "2009-05-04"
+tracks = [
+  { n = 1, title = "Un chant d'amour", mbid = "27a34eb5-a8a3-4036-9db7-217ea6caf3a4" },
+  { n = 2, title = "I Love You Goodbye", mbid = "5a64c638-f799-44c1-8a1b-ed7d75776c83" },
+  { n = 3, title = "En secret", mbid = "4060f794-dcd9-4a4d-a4ec-c6c2f467acf4" },
+  { n = 4, title = "The Day Goes Pale", mbid = "142f1c26-182c-416d-9ae6-f6d9bfa0c5cf" },
+  { n = 5, title = "One Million Eyes", mbid = "d5cb60fa-bf8e-46c1-940d-53bf8a17d013" },
+  { n = 6, title = "La Cour de l'est", mbid = "6135bab2-b8a3-4f73-a0e6-19072e1e894f" },
+  { n = 7, title = "Mon amoureuse", mbid = "b8e2fde9-df0e-4161-94ff-62c9c82afcb0" },
+  { n = 8, title = "[untitled]", mbid = "95d54f14-f64f-4535-b727-f28a27da3978" },
+]
+
+[[release]]
+mbid = "68d2986f-2d7c-4f4a-b6be-39c25d568db8"
+title = "Refaire tout comme hier"
+type = "single"
+date = "2010-10-03"
+tracks = [
+  { n = 1, title = "Refaire tout comme hier", mbid = "cfec3d61-6564-4106-b5c0-485ea1d324cf" },
+  { n = 2, title = "You're the Woman (Anorak remix)", mbid = "16487e30-863d-452a-bd00-b4af1ae704c8" },
+]
+
+[[release]]
+mbid = "fb165688-77f8-4043-93ab-3bed46b8ac88"
+title = "NYX"
+type = "album"
+date = "2011-10-17"
+tracks = [
+  { n = 1, title = "Ouverture", mbid = "44a098ca-e70d-43f2-a9fc-c9fb40060168" },
+  { n = 2, title = "La notte", mbid = "c3f3714a-1057-4aad-97e0-878cc6fc3ada" },
+  { n = 3, title = "Animal", mbid = "7794d133-f2ab-4572-8f81-713e505ba789" },
+  { n = 4, title = 'Première partie "chevelure de Bérénice"', mbid = "2f1c78d2-f5b2-4a1d-911e-638a09b0481b" },
+  { n = 5, title = "An Island in an Island", mbid = "b02a49e8-76e6-4a77-a9f8-1f197e225bf6" },
+  { n = 6, title = "22h38", mbid = "b6f5e6c2-d43b-4dcb-86b4-5921f6ba87c9" },
+  { n = 7, title = "Xoxo", mbid = "e07ed7f5-ca9e-4999-a209-b0dbe3b67c4f" },
+  { n = 8, title = "Nightdrive-Apocalypse", mbid = "0cd3794a-9506-48a1-8680-2d064877a7fc" },
+  { n = 9, title = """Seconde partie "l'horloger du roi"""", mbid = "696d365c-b946-403f-a91f-ba68db316bcb" },
+  { n = 10, title = "Logic coco", mbid = "1262e2f9-8a4a-4c71-ae9d-171f6b3f196d" },
+  { n = 11, title = "Des coups, des coeurs", mbid = "46a781cf-f69d-423d-a213-349f34143e3b" },
+  { n = 12, title = "Cavaliers", mbid = "9d45a7bb-44fd-492f-b217-f36a7c08d4d1" },
+  { n = 13, title = "Au loin", mbid = "af5c4f02-e7dc-4a5a-9ae6-d77cca5be284" },
+  { n = 14, title = "Final", mbid = "60e46867-e3aa-4fd2-a8d7-ab411402ee6c" },
+  { n = 15, title = "Cerbère", mbid = "5a1c131b-0a2d-43b2-a87e-cae6e1eece84" },
+]
+
+[[release]]
+mbid = "3de3e991-2129-4f63-a800-0d76038cde87"
+title = '"La jungle nous appelle" dit-elle'
+type = "single"
+date = "2012-04-21"
+tracks = [
+  { n = 1, title = "Les Rebelles", mbid = "8ee32f5a-f5e8-4d63-a316-01c4dce5e36c" },
+  { n = 2, title = "Rendered", mbid = "86ee2d46-606d-4a13-bcb1-587327af5feb" },
+]
+
+[[release]]
+mbid = "45d1bd95-919c-44e2-ab78-23440a5f1d1e"
+title = "ReNYX (Mansfield.TYA revisited)"
+type = "album"
+date = "2012-05-14"
+spotify = "1iDd3zqn7oJNDhQPhCgxwd"
+tracks = [
+  { n = 1, title = "Logic coco (Scratch Massive remix)", mbid = "acd158ce-99ea-48a3-9fde-4b3a5e583430" },
+  { n = 2, title = "Cerbère (Karelle remix)", mbid = "f3c336d6-cdb5-4795-ac98-df11ea77b2b3" },
+  { n = 3, title = "Xoxo (Antoine Lacoste, Joel Hatstat and Shannon Wright remix)", mbid = "b85a30fa-2623-46a8-8061-e73b28acda57" },
+  { n = 4, title = "Cavaliers", mbid = "1be5c30d-40f4-4018-b52c-6b3f349b4e7f" },
+  { n = 5, title = "Au loin", mbid = "36a9a294-48b9-4224-8b19-53096b1eede5" },
+  { n = 6, title = "Logic coco (Haunted by Unison)", mbid = "d965424a-b1be-4fc8-9f3c-ed26ceac3508" },
+  { n = 7, title = "Cerbère", mbid = "0c11f168-6b2c-48b1-b441-560267311cb3" },
+  { n = 8, title = "Cavaliers (La Chatte cover‐mix)", mbid = "eb7b34e3-c8fd-4df2-b968-e57cdde6eab1" },
+  { n = 9, title = "Nightdrive / Apocalypse", mbid = "483a5bfb-93a6-462b-abc5-4d982593f2a6" },
+  { n = 10, title = "An Island in an Island (Seberg remix)", mbid = "3a7f6e55-927f-4bc4-9232-09acf3b18bd2" },
+  { n = 11, title = "Cavaliers (Knights)", mbid = "bea7b754-9e43-4910-a76c-ff1ba321e901" },
+  { n = 12, title = "Logic coco", mbid = "3cf50306-58c1-49cf-917a-76a72a63346a" },
+  { n = 13, title = "Au loin (EDH remix)", mbid = "651eb91e-e499-4c17-a1a3-377994573c84" },
+  { n = 14, title = "Cavaliers", mbid = "fca2b381-644d-478f-b8fb-064ff000d612" },
+  { n = 15, title = "Cerbère (Chien de garde) (Gratuit remix)", mbid = "e5141fd8-80c3-4a38-b429-aa373647f2dd" },
+  { n = 16, title = "Xoxo (Oren Bloedow remix)", mbid = "9f1730e4-e74c-4e93-a3b4-a19b73134000" },
+  { n = 17, title = "Cerbère (Planningtorock remix)", mbid = "3b3c6260-8234-4674-a688-6126c528afe0" },
+  { n = 18, title = "Xoxo", mbid = "312bbe7b-e87f-486e-b83e-202514e22f34" },
+  { n = 19, title = "Au loin (Les Marquises remix)", mbid = "a7004682-c34f-49ee-8b1c-43cbe2c0344f" },
+  { n = 20, title = "Cerbère (Elmyr remix)", mbid = "d660a7cd-75f4-4891-a415-1c5eb9072a11" },
+  { n = 21, title = "Animal (Etienne Bonhomme remix)", mbid = "597a592b-6b97-4290-8f2b-b9390dcb241d" },
+  { n = 22, title = "Logic coco (This Melodramatic Sauna remix)", mbid = "85eb7a2b-4899-4b15-862f-2481c05a8c9a" },
+  { n = 23, title = "Cavaliers (Mensch remix)", mbid = "3de6234a-3204-4564-baf9-9d32d6c380d6" },
+]
+
+[[release]]
+mbid = "2bfeb01c-1b98-464b-8c65-bc7bbbe24d66"
+title = "Corpo Inferno"
+type = "album"
+date = "2015-09-18"
+tracks = [
+  { n = 1, title = "Bleu lagon", mbid = "7bca8d48-2314-41cd-9d15-b42523138f9f" },
+  { n = 2, title = "BB", mbid = "93c3311b-d0a1-425d-85b7-e66d242aceb3" },
+  { n = 3, title = "Gilbert de Clerc", mbid = "b11f3831-f693-495f-ae05-753801ab5f5f" },
+  { n = 4, title = "Jamais jamais", mbid = "54b960aa-31c2-4c79-9677-1063b3334357" },
+  { n = 5, title = "Sodome & Gomorrhe", mbid = "a99411ae-d20a-4125-8547-c5558ce27d46" },
+  { n = 6, title = "Les Contemplations", mbid = "cc8468ad-2e31-4afe-88a9-8597b5f58d3f" },
+  { n = 7, title = "La Fin des temps", mbid = "3e58e6d1-1d67-4b56-a807-d1a34de6d0e1" },
+  { n = 8, title = "Der Tod und das Mädchen", mbid = "b1b344a3-5019-49e7-a3f7-1bc093830cfc" },
+  { n = 9, title = "Loup noir", mbid = "39fa76f4-67cf-4eed-b318-43c381b7accb" },
+  { n = 10, title = "Palais noir", mbid = "c870d11a-41b0-4a4b-8d83-3ed19d2fc230" },
+  { n = 11, title = "Fréquences", mbid = "59a41a61-ec97-4f4b-a26e-3d31635337f3" },
+  { n = 12, title = "Le Monde du silence", mbid = "0579baf1-3db9-48c9-81e0-0f5618f45a16" },
+  { n = 13, title = "Le Dictionnaire Larousse", mbid = "82f875e4-9aa6-4606-9723-133da0d725f8" },
+  { n = 14, title = "La nuit tombe", mbid = "7f4ad611-aced-4db0-a9df-058e2429fa97" },
+]
+
+[[release]]
+mbid = "7aea5e2e-dd79-4e21-a10b-7ee12048bf5a"
+title = "La Main gauche"
+type = "ep"
+date = "2016-04-29"
+spotify = "5xclICPsqqtytk1hR45Y9y"
+tracks = [
+  { n = 1, title = "Le Monde du silence (Rone remix)", mbid = "7821344d-193c-4b93-bb80-211b9fc07d3d" },
+  { n = 2, title = "Gilbert de Clerc (Camilla Sparksss flip)", mbid = "d343b16f-7a11-46cb-8b88-eb2b74cb739a" },
+  { n = 3, title = "Le Dictionnaire Larousse", mbid = "eb597e0c-8380-4fa8-81ec-8afd3a8f9e55" },
+  { n = 4, title = "Dormi / Réveillé", mbid = "1d493a41-b531-4897-9b00-2b67f829c6d8" },
+  { n = 5, title = "Les Contremplations", mbid = "b37251f3-6873-4bec-9e2b-2a4bfa9e307e" },
+  { n = 6, title = "BB (Madben remix)", mbid = "63d48814-c7d1-4c36-9e80-13f2a846cfd1" },
+]
+
+[[release]]
+mbid = "02e2ea4d-3843-421a-b399-4077dd27e591"
+title = "Auf Wiedersehen"
+type = "single"
+date = "2020-12-04"
+tracks = [
+  { n = 1, title = "Auf Wiedersehen", mbid = "e75a578f-5393-44d9-bdc1-6bd757f94236" },
+]
+
+[[release]]
+mbid = "3df5070d-1c80-43b0-80ad-62ac5f059659"
+title = "Monument Ordinaire"
+type = "album"
+date = "2021-02-19"
+tracks = [
+  { n = 1, title = "L'acqua fresca", mbid = "b608d417-d670-4ea2-a6ab-4cbf80719e4b" },
+  { n = 2, title = "Ni morte ni connue", mbid = "2a6883b6-10f4-419c-96e6-27237db64c27" },
+  { n = 3, title = "Auf Wiedersehen", mbid = "e75a578f-5393-44d9-bdc1-6bd757f94236" },
+  { n = 4, title = "Tempête", mbid = "de5f60bb-24eb-43cb-8af4-7fd9c2e4e824" },
+  { n = 5, title = "Les filles mortes", mbid = "040b1e5e-8c63-4447-b202-f8afa0a078ff" },
+  { n = 6, title = "Petite italie", mbid = "fa90df84-5e18-426f-96d3-faf111c3333f" },
+  { n = 7, title = "Le parfum des vautours", mbid = "44892a78-78dc-40f2-bc82-f0e4820b8514" },
+  { n = 8, title = "Soir après soir", mbid = "ff39d3ac-5895-4122-ba7b-f1cf068a8d6b" },
+  { n = 9, title = "Le couteau", mbid = "5dc3a47d-93d8-4d9d-9785-2e30cd8ac1b0" },
+  { n = 10, title = "La montagne magique", mbid = "4775abe0-e9a1-4d53-b6c1-9704b0d60d98" },
+  { n = 11, title = "Une danse de mauvais goût", mbid = "fdb9c445-cc85-4174-8ac0-8c0dab87e413" },
+  { n = 12, title = "Le sang dans mes veines", mbid = "372cd173-8711-48be-b305-35d3c5d745d4" },
+]
