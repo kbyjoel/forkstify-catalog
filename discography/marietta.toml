@@ -1,0 +1,87 @@
+format = 1
+
+[[release]]
+mbid = "a373cf68-2cd8-4faa-8b29-3ffa08b101dd"
+title = "Basement Dreams Are the Bedroom Cream"
+type = "album"
+date = "2015-05-04"
+tracks = [
+  { n = 1, title = "Chewing Your Bones", mbid = "655e4ee4-eee4-429a-850a-bdb7d00404ba" },
+  { n = 2, title = "Death to the Music", mbid = "fe11eaa1-a9f3-4b0b-b870-f21f9175957a" },
+  { n = 3, title = "The NBA Conspiracy", mbid = "687ac9bd-a345-40ae-bd7d-79615a6cd557" },
+  { n = 4, title = "Somebody Else Is Living Your Own Life", mbid = "9f2ed7c3-39ec-468d-b862-de4a5b5195b3" },
+  { n = 5, title = "Father", mbid = "cbf406a9-f8fc-42b6-9cb7-3b4effb095ac" },
+  { n = 6, title = "Falconer Girl", mbid = "7a805765-3e43-4ff7-95b7-1281fbcd7f7c" },
+  { n = 7, title = "Never Smile", mbid = "09de4c5a-31d8-4867-a70e-2e6e47fab5f2" },
+  { n = 8, title = "Basement Dreams", mbid = "941fa68c-52f1-43f4-b44b-403cf12dafc7" },
+  { n = 9, title = "Ellie Jane", mbid = "045b5e18-fdf5-4d08-bfcc-57a011b115b3" },
+  { n = 10, title = "Tiger Trap", mbid = "251984b5-a323-4ac5-bf89-836444691e18" },
+]
+
+[[release]]
+mbid = "2179937a-f5b7-4a65-b43d-e407ee766307"
+title = "La Passagère"
+type = "album"
+date = "2017-08-25"
+tracks = [
+  { n = 1, title = "La carte", mbid = "fac84dea-24b3-42da-8233-3876500a5ff7" },
+  { n = 2, title = "Nos ventres nus", mbid = "5c596598-bd71-4c03-b8a0-a7a3e6051e08" },
+  { n = 3, title = "La grande ville malade", mbid = "c4532c5d-1ea0-43ac-baaf-91827980e100" },
+  { n = 4, title = "L'electricité", mbid = "189746ca-5131-4130-ab7b-e1b097976b1e" },
+  { n = 5, title = "La Bouche du vent", mbid = "a51d75a9-505b-440d-9afd-100610c288ae" },
+  { n = 6, title = "L'insecte dans ma bouche", mbid = "6e57f65b-a3e1-4499-ac08-f2f681d38269" },
+  { n = 7, title = "Livide est la nuit", mbid = "be00e992-ca8e-4204-9fa4-9d211c28ed73" },
+  { n = 8, title = "La passagère", mbid = "a2dd481a-e628-40d5-ba0c-6a277611df62" },
+  { n = 9, title = "Maud la nuit", mbid = "9635e41b-9014-44ef-bff9-77f9c886a7d9" },
+]
+
+[[release]]
+mbid = "e86b2db9-5eb1-41d8-a1a7-188945c47bab"
+title = "Cream Team"
+type = "ep"
+date = "2019-05-15"
+tracks = [
+  { n = 1, title = "Pristine", mbid = "12585c9f-2417-4bda-894d-b7aa30b865b0" },
+  { n = 2, title = "The NBA Conspiracy (live)", mbid = "6840aca0-1228-41de-b141-32a71575ec9e" },
+  { n = 3, title = "L'insecte dans ma bouche (live)", mbid = "0fcd9e03-c17a-4a2b-9b10-a13c22d2a1e6" },
+]
+
+[[release]]
+mbid = "03adac9b-ce05-491d-ad61-cb746503cd8f"
+title = "Prazepam St."
+type = "album"
+date = "2020-06-05"
+tracks = [
+  { n = 1, title = "Aluminium", mbid = "8bbe281e-d70c-4704-ad38-fd9148e17a28" },
+  { n = 2, title = "Ether OK", mbid = "06911470-362d-4132-a3ec-db8ab581cbd0" },
+  { n = 3, title = "Humpbumpdumppumpin", mbid = "a458be05-2d29-4dee-afbd-ff308a85de51" },
+  { n = 4, title = "Ellie Jane #2", mbid = "3351d043-e32e-42ee-b398-159756452ce5" },
+  { n = 5, title = "Dmpa", mbid = "3eca6d3d-bfc7-4871-9b10-c38093b9932d" },
+  { n = 6, title = "Classic Nuit", mbid = "7236cd43-7158-468f-9f21-f9dee276a92d" },
+  { n = 7, title = "Hey Void", mbid = "bd998fe1-43fd-4362-9aad-3354aaf43ac8" },
+  { n = 8, title = "Prazepam Street", mbid = "fd3ad60e-a17f-4f4d-9170-13dfeb715ab0" },
+  { n = 9, title = "The Jordan's Rules", mbid = "b519e9e7-01d4-4a6a-82d0-4d7a6c438d69" },
+  { n = 10, title = "Pajo", mbid = "326b8ac5-dbb8-4a5d-84d0-d1b8b6bea231" },
+  { n = 11, title = "Cablé au plastique", mbid = "61a515c7-3561-4e99-a522-ceccc2c8068b" },
+]
+
+[[release]]
+mbid = "9ab6c053-cdcc-40d4-89c0-cc88acf538ef"
+title = "La Grande Triple Alliance Internationale de l'Est"
+type = "album"
+date = "2023-09-15"
+tracks = [
+  { n = 1, title = "And The Stars Themselves Will Hide", mbid = "7556fcad-0aa0-4484-acbb-f970c779691f" },
+  { n = 2, title = "Sake 1", mbid = "ab7804a2-f650-49d9-8c1f-44d1feeb586a" },
+  { n = 3, title = "La clinique", mbid = "7cb38a88-4bdc-46fe-adc4-e49b7f610f12" },
+  { n = 4, title = "Merci Mutti", mbid = "64a2d6f5-80bf-48f9-870c-17ce0d54becf" },
+  { n = 5, title = "Camp retranché", mbid = "b7bd31d0-fe98-41b8-95a5-ac87dcd549e1" },
+  { n = 6, title = "Sous le pont", mbid = "7c9094af-1b95-42f5-a9e0-d6bf48682aee" },
+  { n = 7, title = "Lactina Khel", mbid = "1e68ae05-60e6-4367-ac1e-e274a868d7f7" },
+  { n = 8, title = "1981", mbid = "e74cc3a9-61b0-4484-a4ce-dac087286600" },
+  { n = 9, title = "La veille de", mbid = "9131b620-1267-40d5-8ca5-2d4746de74fe" },
+  { n = 10, title = "Traffic", mbid = "4737f3b2-070d-44f2-a9e6-5f0dae0a5c95" },
+  { n = 11, title = "Un jour on ne se verra plus", mbid = "8691229b-8a27-4d12-ac4f-798fa8652086" },
+  { n = 12, title = "Maintenant ils vont s'en prendre à toute ma famille", mbid = "33794267-274d-409f-849a-a9cf142b5176" },
+  { n = 13, title = "Miséricorde et anathème (feat. KUCHI KUCHI)", mbid = "2d0b491e-9c98-4bbc-88f9-e9d584517fd9" },
+]
