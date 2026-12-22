@@ -1,0 +1,182 @@
+format = 1
+
+[[release]]
+mbid = "7edb94e6-c852-4279-9b64-931fa5c32a7f"
+title = "SATAN EP"
+type = "ep"
+date = "2010-02-01"
+tracks = [
+  { n = 1, title = "Lick My Feet", mbid = "6f94cfdd-97fb-4f68-8be7-0975289553b2" },
+  { n = 2, title = "More Funny Than a Mini Horse", mbid = "60c553c1-ea92-4265-9b93-3b0034932a39" },
+  { n = 3, title = "Satàn", mbid = "fa4dd775-7532-43b7-b848-011e7d4eb174" },
+  { n = 4, title = "Loin de Moi", mbid = "a3365d20-eaa3-45ac-82ed-632454f97843" },
+]
+
+[[release]]
+mbid = "e6e1a75f-581e-46bd-b636-edbcd641db98"
+title = "MAUVAISE GRAINE EP"
+type = "single"
+date = "2010-06-04"
+tracks = [
+  { n = 1, title = "Song Of Solomon", mbid = "ceaa3671-96f9-4eb1-8f3e-2575dc975870" },
+]
+
+[[release]]
+mbid = "f46e10f1-b8cd-40f1-b0a4-3256fb01339c"
+title = "J.C. Satàn / Le Pecheur"
+type = "ep"
+date = "2010-10-10"
+tracks = [
+  { n = 1, title = "Consuela or Sinfonia #13", mbid = "f289f9ea-e602-4392-a41c-415fcc7b383a" },
+  { n = 2, title = "Bad Intention or Sinfonia #17", mbid = "2d520781-bf16-4cea-9e45-3e5d0626e150" },
+  { n = 3, title = "Torture", mbid = "6c48561d-7547-4cbb-96dd-652f020a1a1f" },
+  { n = 4, title = "Nothing Remains", mbid = "8a849cb9-abc7-42d7-bdf8-21073879c4ff" },
+]
+
+[[release]]
+mbid = "3197ce1b-789a-444b-9859-8dce13eec9dc"
+title = "Sick of Love"
+type = "album"
+date = "2010-10-26"
+tracks = [
+  { n = 1, title = "Odyssey of Love", mbid = "d1051760-d06e-41cc-a861-999ed7b7c2cc" },
+  { n = 2, title = "Prehistoric Love", mbid = "025f8442-3f48-4a96-afae-fa5fdda7aa9d" },
+  { n = 3, title = "Your Place", mbid = "2d4e0f58-ff69-4299-89d7-034305903d68" },
+  { n = 4, title = "Itaca", mbid = "add7aa33-6527-4922-9ae2-64ea56bdfae6" },
+  { n = 5, title = "The Day", mbid = "9c44e089-b1be-480f-bbf7-7cd496162581" },
+  { n = 6, title = "You Are Good", mbid = "f0398a7a-1698-4cb0-95a3-658ca71ee885" },
+  { n = 7, title = "I’ll Be There", mbid = "8bb60c2f-cbdb-445f-91c4-950ff90eb2ef" },
+  { n = 8, title = "Morning After Love", mbid = "96cb982e-0228-4b9b-83eb-5851f7b447ef" },
+  { n = 9, title = "Can You?", mbid = "f6930dc1-0f47-4d6c-8b37-bde27fff7081" },
+  { n = 10, title = "Escape for Love", mbid = "bb1fd2cd-d060-4eb4-9f20-d3717802fb55" },
+  { n = 11, title = "Adventure Boat", mbid = "41477f03-768d-467d-8bb6-9a12532d5775" },
+  { n = 12, title = "Superhero", mbid = "ea91c7c6-76f9-4291-8ba3-5f2f53770f09" },
+  { n = 13, title = "Endless Fall", mbid = "d83a6e37-c1ee-4511-9a4e-6e8745abc5d7" },
+]
+
+[[release]]
+mbid = "ec4b3bab-6222-4176-a5c4-bcb0d9e4c9cc"
+title = "BLACK SABBATH split w/ VERMILLION SANDS EP"
+type = "single"
+date = "2011-04-20"
+tracks = [
+  { n = 1, title = "Paranoid", mbid = "cb53d069-1cbf-4f57-aae5-082aadc92653" },
+]
+
+[[release]]
+mbid = "b6ca3116-811b-4358-80c8-101c3dcb21e2"
+title = "Hell Death Samba"
+type = "album"
+date = "2011-10-18"
+tracks = [
+  { n = 1, title = "Hell Death Samba", mbid = "375c6bb8-3d77-495f-815f-c4ce66557097" },
+  { n = 2, title = "Dear Dark J.", mbid = "99026e14-1bb3-44dc-93eb-22469d691851" },
+  { n = 3, title = "Heil Mary", mbid = "0445f2f7-fd41-4e33-a0c4-40f55515bd32" },
+  { n = 4, title = "Misunderstood", mbid = "86c9492e-0335-4c19-886b-fbdae698fe76" },
+  { n = 5, title = "Blasted", mbid = "8720d721-1fa1-4d48-a1cc-2a2dea711e3e" },
+  { n = 6, title = "In the Light", mbid = "75618aef-be35-42a4-8d4f-fab64693c7b4" },
+  { n = 7, title = "Crystal Snake", mbid = "9d1cedc9-9ab0-43e0-ad4c-d6c7f3885542" },
+  { n = 8, title = "Close to Me", mbid = "5ae326b2-08eb-4b8f-9ac2-4d3b998c63d8" },
+  { n = 9, title = "Abandon", mbid = "dd39b91f-bb68-4cab-94e0-0a95c82a5d16" },
+  { n = 10, title = "The Junkie Knigh", mbid = "a82d798d-3e61-43dc-a0e2-6e26e9a4bb7a" },
+  { n = 11, title = "Unhappy Girl", mbid = "69abc5e5-fd95-4446-9375-2e8761bc0c8a" },
+  { n = 12, title = "Rhythm of Sex", mbid = "a0d5cb30-961d-4ac8-82d5-43f96a92359a" },
+]
+
+[[release]]
+mbid = "8c1f1ab2-717e-4d71-be51-a015a160e967"
+title = "Faraway Land"
+type = "album"
+date = "2012-10-05"
+tracks = [
+  { n = 1, title = "Legion", mbid = "8d4afe22-ac40-4b35-a6e5-39bdb98cca29" },
+  { n = 2, title = "Faraway Land", mbid = "14604dc9-8cdd-40e1-bf66-ec45c82e7b09" },
+  { n = 3, title = "Dragons", mbid = "9a0d3a50-e7db-47c9-9909-8f7cdc251404" },
+  { n = 4, title = "Damnation", mbid = "636da9c8-d4d7-4140-b282-8f62d2b67628" },
+  { n = 5, title = "Believe Me", mbid = "3ae9d236-2221-4ad3-b59d-74478f40110b" },
+  { n = 6, title = "Psalm 6", mbid = "7fc7ba56-412b-4631-93c5-70374e45df6b" },
+  { n = 7, title = "Faraway Land 2", mbid = "83a0dae7-cfc8-49c1-a091-83c9e982a87b" },
+  { n = 8, title = "New Face", mbid = "d539bca2-3aae-4d58-b0a0-97f3434ddbf0" },
+  { n = 9, title = "More Power", mbid = "56d9408c-347c-4459-a2bc-9f14c03c39ca" },
+  { n = 10, title = "Song", mbid = "ed31f4d5-0655-4403-9ac6-816dbd16f6e2" },
+  { n = 11, title = "The Last Episode", mbid = "e560c132-5f9f-4bd4-8c6c-65bed055f61d" },
+]
+
+[[release]]
+mbid = "548840e8-350a-4050-902b-4c48f0f057b3"
+title = "THE MOON/THE SUN split w/PIRESIAN BEACH"
+type = "single"
+date = "2013-01-31"
+tracks = [
+  { n = 1, title = "Taketori Monogatari (The Moon)", mbid = "49258b8e-81a1-4557-85a4-527b1d2189dc" },
+  { n = 2, title = "Colossus of Rhodes (The Sun)", mbid = "1f8b2ee3-ec34-4308-b813-016e5b19bb0e" },
+]
+
+[[release]]
+mbid = "d044eee3-b896-445d-b445-ad8de91b3b8d"
+title = "Ballades à la Barrière"
+type = "ep"
+date = "2013-12-24"
+tracks = [
+  { n = 1, title = "There's No Goodness in the World", mbid = "d78dbe1c-4a3b-4a84-bc41-33065c227df3" },
+  { n = 2, title = "I'm Not Proud of Killing You", mbid = "ee139146-1cef-4e70-9f2c-483ad51d4ed1" },
+  { n = 3, title = "Jigsaw", mbid = "fb865804-5664-4dd2-bf63-1863ca6af1e7" },
+  { n = 4, title = "Innocent Little Boy", mbid = "0c8417f1-e8f2-459b-82ae-a20ec859a1b4" },
+]
+
+[[release]]
+mbid = "a9d49ec6-0fc7-41e2-ba8e-b2b120b6e28e"
+title = "Italian Summer"
+type = "single"
+date = "2014-05-27"
+tracks = [
+  { n = 1, title = "Italian Summer", mbid = "1c95168c-f38a-4e44-a113-0389f05f5b5f" },
+  { n = 2, title = "I Don't Feel Like Dancing", mbid = "29afb8d4-6592-46bb-a74b-c8396cf902ae" },
+]
+
+[[release]]
+mbid = "b956cece-9d4f-40d5-87b3-9c5bdc26cf2c"
+title = "J.C. Satàn"
+type = "album"
+date = "2015-09-21"
+tracks = [
+  { n = 1, title = "Satan II", mbid = "0cb2ab3e-e185-4073-9a95-f8193e3cf29a" },
+  { n = 2, title = "I Could Have Died", mbid = "bb4ed0a1-5c6c-4c4b-8598-bc870c9dfce0" },
+  { n = 3, title = "Dialog With Mars", mbid = "2768163e-da4d-4410-95b1-8c137aa7e71c" },
+  { n = 4, title = "Don't Joke With the People You Don't Know", mbid = "411576be-524d-4bbb-a6b9-20b8ffc37981" },
+  { n = 5, title = "Waiting for You", mbid = "ddbdc773-95ba-4765-8d2e-4184463e1c75" },
+  { n = 6, title = "I Will Kill You Tonight", mbid = "609542ff-4876-4b5a-b595-8ca6c33fa686" },
+  { n = 7, title = "Ti Amo Davvero", mbid = "b9cc9d71-aea7-4fd3-a0b2-95afebf5eef8" },
+  { n = 8, title = "Don't Work Hard", mbid = "7bd8d53a-aab7-4c78-b378-f4ee685499af" },
+  { n = 9, title = "Ingrid", mbid = "b131cdee-1e5c-4904-9c0e-4e171a21deec" },
+  { n = 10, title = "The Greatest Man", mbid = "a9db73a8-f271-4f23-8c17-3910a47a69c1" },
+]
+
+[[release]]
+mbid = "5712558e-6e89-4df2-984d-e652134c08bc"
+title = "Centaur Desire"
+type = "album"
+date = "2018-03-02"
+tracks = [
+  { n = 1, title = "I Won't Come Back", mbid = "52ad3ee0-417a-4a81-a22e-618174369db0" },
+  { n = 2, title = "Centaur Desire", mbid = "9254f4f7-049a-4796-9ffd-a159ea6b7916" },
+  { n = 3, title = "Erika", mbid = "3c101e77-6a71-4306-958d-06dfecc9adba" },
+  { n = 4, title = "No Brain No Shame", mbid = "f2ba4c49-0bba-444b-8649-047a9470cc3a" },
+  { n = 5, title = "Communion", mbid = "f8a2600e-f553-4b82-a48b-9e05eefada67" },
+  { n = 6, title = "Complex Situation", mbid = "2470e328-50f9-49ba-9317-e7427e0a1472" },
+  { n = 7, title = "Drink Dope & Debauchery", mbid = "67a2aaf4-e0a1-4b79-a8e9-970c3eea0b19" },
+  { n = 8, title = "The End", mbid = "7db65b2d-e7c7-4391-8e50-97900527217b" },
+  { n = 9, title = "The Road", mbid = "c7ac705a-0a31-4931-8a4c-fc3270e6329d" },
+  { n = 10, title = "Lies", mbid = "82e2eac1-0e8e-466c-ac6e-312eb7eac8e9" },
+  { n = 11, title = "Libera", mbid = "86e18b68-f8d0-4926-84b9-febc47323e90" },
+]
+
+[[release]]
+mbid = "c3228a96-7062-4edf-ba3f-f214d757761f"
+title = "Monked"
+type = "single"
+date = "2020-03-30"
+tracks = [
+  { n = 1, title = "I Hate You", mbid = "6a2c0b43-52db-407f-b02f-2406c86f829f" },
+  { n = 2, title = "Complication", mbid = "6c33a1e4-bd37-471f-93b1-6c5598bac5db" },
+]
