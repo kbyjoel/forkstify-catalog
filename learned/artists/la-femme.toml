@@ -25,3 +25,6 @@ blacklisted = true
 [links.odezenne]
 strength = 4
 how = "scene"
+
+[links.stupeflip]
+strength = 3
