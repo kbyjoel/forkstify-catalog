@@ -1,7 +1,11 @@
-plays = 7.356107795171894
-last = "2026-12-02"
+plays = 7.818023536529355
+last = "2026-12-22"
 weight = 1.0
 added = true
+
+[tops."High Point"]
+plays = 1.0
+last = "2026-12-22"
 
 [tops."Moon Fever"]
 plays = 2.0
