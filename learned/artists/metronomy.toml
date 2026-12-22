@@ -39,6 +39,12 @@ skipped = 1
 [tops."She Wants"]
 plays = 1.0
 last = "2026-10-22"
+liked = true
+albums = ["The English Riviera"]
+
+[tops."The Bay"]
+liked = true
+albums = ["The English Riviera"]
 
 [tops."The End Of You Too"]
 plays = 1.0
@@ -47,10 +53,22 @@ last = "2026-09-16"
 [tops."The Look"]
 plays = 1.9094168868248205
 last = "2026-10-22"
+liked = true
+albums = ["The English Riviera"]
 
 [tops."Upset My Girlfriend"]
 plays = 1.0
 last = "2026-10-09"
+
+[tops."We Broke Free"]
+liked = true
+albums = ["The English Riviera"]
+
+[albums."Nights Out"]
+liked = true
+
+[albums."The English Riviera"]
+liked = true
 
 [links.the-xx]
 strength = 3
