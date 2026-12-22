@@ -1,5 +1,5 @@
-plays = 21.678181413724218
-last = "2026-12-21"
+plays = 23.59600239334276
+last = "2026-12-22"
 weight = 1.0
 added = true
 starts = 2
@@ -26,13 +26,17 @@ liked = true
 plays = 1.0
 last = "2026-09-22"
 
+[tops.Paciencia]
+plays = 1.0
+last = "2026-12-22"
+
 [tops.Presente]
 plays = 1.0
 last = "2026-09-29"
 
 [tops."Si Señor"]
-plays = 3.8959785733841126
-last = "2026-12-17"
+plays = 4.822690722988
+last = "2026-12-22"
 liked = true
 
 [links.asian-dub-foundation]
