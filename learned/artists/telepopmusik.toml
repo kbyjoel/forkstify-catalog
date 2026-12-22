@@ -19,6 +19,14 @@ last = "2026-09-28"
 plays = 1.7351774310109016
 last = "2026-11-30"
 
+[links.archive]
+strength = 3
+how = "similar"
+why = ["Melancholic trip-hop with lush electronics and guest vocals, born the same years."]
+
+[links.flavien-berger]
+strength = 2
+
 [links.sebastien-tellier]
 strength = 3
 how = "scene"

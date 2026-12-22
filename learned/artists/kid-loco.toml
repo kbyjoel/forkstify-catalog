@@ -16,3 +16,13 @@ last = "2026-09-18"
 plays = 2.611099732288361
 last = "2026-11-30"
 liked = true
+
+[links.morcheeba]
+strength = 3
+how = "similar"
+why = ["Warm, sunny trip-hop with soulful vocals and psychedelic pop touches."]
+
+[links.portishead]
+strength = 3
+how = "influence"
+why = ["Cinematic trip-hop with slow breakbeats and vintage, film-score samples."]
