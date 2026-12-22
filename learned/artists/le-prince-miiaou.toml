@@ -20,5 +20,24 @@ last = "2026-09-28"
 plays = 1.0
 last = "2026-09-28"
 
-[connections]
-cat-power = 3
+[albums."Fill the Blank With Your Own Emptiness"]
+liked = true
+
+[links.cat-power]
+strength = 3
+
+[links.king-hannah]
+strength = 3
+how = "similar"
+why = ["Brooding guitar rock, slow-burning tension around a striking female voice."]
+
+[links.miossec]
+strength = 2
+
+[links.peter-kernel]
+strength = 3
+how = "similar"
+why = ["Angular, noisy francophone-scene indie rock with tense, homemade energy."]
+
+[links.soko]
+strength = 3
