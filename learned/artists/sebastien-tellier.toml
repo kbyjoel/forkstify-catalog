@@ -1,4 +1,4 @@
-plays = 1.7931982637077621
+plays = 2.793198263707762
 last = "2026-12-22"
 weight = 1.0
 added = true
@@ -6,6 +6,10 @@ added = true
 [tops."L'amour et la violence"]
 liked = true
 albums = ["Sexuality"]
+
+[tops."L'amour et la violence - Simple Mind Version"]
+plays = 1.0
+last = "2026-12-22"
 
 [tops."La ritournelle"]
 plays = 1.0

@@ -1,5 +1,5 @@
-plays = 14.916618662299827
-last = "2026-11-11"
+plays = 13.765614658862921
+last = "2026-12-22"
 weight = 1.0
 added = true
 starts = 1
@@ -20,6 +20,12 @@ last = "2026-10-07"
 [tops."Mandibules - Main Theme"]
 plays = 1.0
 last = "2026-11-04"
+
+[tops."Monday - Metronomy x Brian Nasty x Folly Group"]
+plays = 1.0
+last = "2026-12-22"
+liked = true
+albums = ["Posse, Volume 1"]
 
 [tops."Nights Out"]
 plays = 1.0
@@ -65,6 +71,9 @@ liked = true
 albums = ["The English Riviera"]
 
 [albums."Nights Out"]
+liked = true
+
+[albums."Posse, Volume 1"]
 liked = true
 
 [albums."The English Riviera"]
