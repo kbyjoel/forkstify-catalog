@@ -1,0 +1,192 @@
+format = 1
+
+[[release]]
+mbid = "8458d272-63a4-4e28-8668-b9c2edaff0fa"
+title = "Frustration"
+type = "ep"
+date = "2005"
+tracks = [
+  { n = 1, title = "Artists Suck", mbid = "50cdc1d1-11f5-471f-990f-ab72175090a3" },
+  { n = 2, title = "Vice", mbid = "58b16c57-5f33-48ee-b68e-9bafe031c93a" },
+  { n = 3, title = "On the Rise", mbid = "891f17e6-5adb-4411-825d-39baed2c800b" },
+  { n = 4, title = "Adrenaline", mbid = "48921cf8-a018-4fff-86e8-2215e3667ba6" },
+  { n = 5, title = "Teens", mbid = "8f53c1a1-765e-4ecd-aa0b-596957ef56dd" },
+  { n = 6, title = "Holocaust", mbid = "568219f3-6000-4bb9-b820-44320fde029d" },
+]
+
+[[release]]
+mbid = "eb538a9f-c916-4832-ba90-008415ce62eb"
+title = "Frustration"
+type = "ep"
+date = "2006"
+tracks = [
+  { n = 1, title = "Wait", mbid = "940fe9cc-64b5-495c-bf4e-24ddf96bd393" },
+  { n = 2, title = "Little Story", mbid = "3d84dc2d-5ac3-48cb-8a3e-00234b4b622f" },
+  { n = 3, title = "Premises", mbid = "127e8506-c8bb-43f5-bf96-e86d98de7f0f" },
+  { n = 4, title = "Faster", mbid = "c354e2a0-95a3-41ce-915a-9c39263441f0" },
+]
+
+[[release]]
+mbid = "e16ba297-1baf-47d3-855d-6a77385bae38"
+title = "Full of Sorrow"
+type = "ep"
+date = "2006-01-16"
+tracks = [
+  { n = 1, title = "Blind", mbid = "0414f273-9a54-497c-8fdb-04e8b208b9c3" },
+  { n = 2, title = "Your Body", mbid = "0e022abb-c0cf-491d-a9d2-3d8525d472ae" },
+  { n = 3, title = "For Them No Premises", mbid = "c2fa0ed8-8310-44fe-a9b1-8fdad047eed9" },
+  { n = 4, title = "No Trouble", mbid = "d55c4bdb-a4f5-466b-a859-1a6647668573" },
+  { n = 5, title = "Full of Sorrow", mbid = "2fba113c-73f9-46e1-9ad6-ddd234b01a73" },
+]
+
+[[release]]
+mbid = "b24db2a5-7ed5-3108-b56f-4b8661ce9307"
+title = "Relax"
+type = "album"
+date = "2007-02-07"
+tracks = [
+  { n = 1, title = "We Have Some…", mbid = "30cc0836-bf41-4c1b-a85a-2c6ac7d07f28" },
+  { n = 2, title = "Relax", mbid = "d30f0b22-176f-4272-a850-95941eb5a19b" },
+  { n = 3, title = "Shake Me", mbid = "ff6fe793-f867-48a4-b5c4-1c3f25bf3ecc" },
+  { n = 4, title = "As They Say", mbid = "d82c29de-162f-43d8-84f8-7a69a40d4758" },
+  { n = 5, title = "Shades from the Past", mbid = "fc987077-3c60-405c-b31e-c4c5c290de16" },
+  { n = 6, title = "No Trouble", mbid = "a82dac4d-6a98-448f-bb7c-68ec04946983" },
+  { n = 7, title = "Too Many Questions", mbid = "b51280ea-b379-4a86-8d4f-f6a028c5ce9e" },
+  { n = 8, title = "Brothers!", mbid = "f333bb36-310a-4613-b765-537015d5976f" },
+  { n = 9, title = "Waiting for the Bad Things", mbid = "35d47450-30d2-4924-8788-28bb9ee5e5c7" },
+  { n = 10, title = "She’s So Tired", mbid = "d54000c8-78c8-482d-913b-ab0a540ceca2" },
+  { n = 11, title = "Faster", mbid = "62807e55-adfc-43ca-bdc9-6ab41cac88f2" },
+]
+
+[[release]]
+mbid = "7e522be2-a552-404a-8638-2afe8edc071c"
+title = "Midlife Crisis"
+type = "single"
+date = "2010-09-01"
+tracks = [
+  { n = 1, title = "Midlife Crisis", mbid = "663f1fd4-fd2b-4720-b8d6-7b728e8afa68" },
+  { n = 2, title = "Sad Face", mbid = "055dcb41-057f-406b-a72c-5075c535d343" },
+]
+
+[[release]]
+mbid = "974c814b-d6e3-439a-a115-66a981038048"
+title = "Uncivilized"
+type = "album"
+date = "2013-02-04"
+tracks = [
+  { n = 1, title = "Worries", mbid = "72dbbc8b-6583-44ba-a321-ddf7b9b29b15" },
+  { n = 2, title = "Assassination", mbid = "a5f0437e-ecc9-48f1-9e55-1d1f388e83a6" },
+  { n = 3, title = "Around", mbid = "78341c3f-5675-4d51-8279-e799939688ff" },
+  { n = 4, title = "It's Gonna Be the Same", mbid = "9d40f411-c753-4378-b71d-6dc7f32bbb27" },
+  { n = 5, title = "Uncivilized", mbid = "4a86be6f-da33-461c-9812-f881c0c30058" },
+  { n = 6, title = "One of Them", mbid = "3afdabb6-edef-4161-b2a9-fb43baba69bb" },
+  { n = 7, title = "Angle Grinder", mbid = "b7fbabd6-5a8e-4376-b669-544f2a599650" },
+  { n = 8, title = "Believe Me or Not", mbid = "2b84fa2c-3477-4730-8135-f7631b6a0e43" },
+  { n = 9, title = "Dying City", mbid = "d7637af1-93a1-4470-b336-b2460b1d46e9" },
+  { n = 10, title = "We Miss You", mbid = "cdf98990-4d86-4edf-a8e0-032b92129650" },
+  { n = 11, title = "Premeditation", mbid = "212e4e65-6d2d-4753-a946-e02742372c52" },
+  { n = 12, title = "I Can't Forget You", mbid = "a7c212ad-2d34-42eb-b069-ed608b4f774a" },
+]
+
+[[release]]
+mbid = "f34fee0c-1bbb-40e2-82a0-5ab97815fb1b"
+title = "Autour de toi EP"
+type = "ep"
+date = "2016-01-01"
+tracks = [
+  { n = 1, title = "Autour de toi", mbid = "e85fa36a-1b0a-447d-9b37-6b8127deb2c4" },
+  { n = 2, title = "Victoires prochaines", mbid = "c50dcf2d-6dd3-429a-9668-60ba7c623e67" },
+]
+
+[[release]]
+mbid = "9a87fdb9-bf8b-489e-890e-f14a3f56573e"
+title = "Empires of Shame"
+type = "album"
+date = "2016-10-14"
+tracks = [
+  { n = 1, title = "Dreams, Laws, Rights and Duties", mbid = "65ff0ade-94a0-4a00-a6e6-f4e80b526002" },
+  { n = 2, title = "Just Wanna Hide", mbid = "8c8b7195-5ce0-4e57-9bc5-f1f7bdcd561c" },
+  { n = 3, title = "Excess", mbid = "ee3d3592-838f-4bda-bd7d-a2b858bdd247" },
+  { n = 4, title = "Empires of Shame", mbid = "6dabda68-7aed-4c50-a316-fede0ed949d8" },
+  { n = 5, title = "Arrows of Arrogance", mbid = "80f474b2-1242-4c1c-8916-212ae759024d" },
+  { n = 6, title = "Mother Earth in Rags", mbid = "b6cd8c19-7d87-4f12-91d5-a5178c0ab355" },
+  { n = 7, title = "Cause You Ran Away", mbid = "f6445456-c561-44c1-9823-951e5c209f74" },
+  { n = 8, title = "Even With the Pills", mbid = "fce5e8d3-e453-4ae8-9823-f58224329573" },
+  { n = 9, title = "Minimal Wife", mbid = "84fc4c76-9b36-4d91-a059-1a7584025b4e" },
+  { n = 10, title = "No Place", mbid = "bffbdd6f-2a0b-4859-96c2-635ae64bbf71" },
+]
+
+[[release]]
+mbid = "941991a3-a1d1-4a5e-b368-ae27506fcb94"
+title = "The Drawback / Electric Heat"
+type = "single"
+date = "2019-02-22"
+tracks = [
+  { n = 1, title = "The Drawback", mbid = "740bae48-7a91-4a48-a90b-c04f6d8bc1cf" },
+  { n = 2, title = "Electric Heat", mbid = "ebbbebba-45a3-4a6c-bb72-1af65d438765" },
+]
+
+[[release]]
+mbid = "67d64a45-8840-47f2-ab3a-5d961434ad6a"
+title = "So Cold Streams"
+type = "album"
+date = "2019-10-18"
+tracks = [
+  { n = 1, title = "Insane", mbid = "2edf5f59-1ac0-4aee-8a8f-cfd9b1ffd451" },
+  { n = 2, title = "Pulse", mbid = "0f167dca-926a-4a36-970b-b82381cf1b8e" },
+  { n = 3, title = "Slave Markets", mbid = "43b63cc0-3a49-4320-97cd-cf8fe4b2e1b1" },
+  { n = 4, title = "When Does a Banknote Starts to Burn", mbid = "844c45c1-bc9e-492c-a0d6-b7833f15e8d6" },
+  { n = 5, title = "Brume", mbid = "ebcd6c73-c8a4-4b7b-a569-567903c3717f" },
+  { n = 6, title = "Some Friends", mbid = "e52fe702-4f03-4ff2-aa54-4d2da7bfad20" },
+  { n = 7, title = "Lil’ White Sister", mbid = "1e361653-1f01-4469-90fa-63dc06ec8fda" },
+  { n = 8, title = "Pepper Spray", mbid = "a8981faf-dede-4f60-8014-48cf1c5e5d54" },
+  { n = 9, title = "Le Grand Soir", mbid = "8f323664-a823-443f-890c-45ef2d1242ae" },
+]
+
+[[release]]
+mbid = "0cd0af47-8981-46c9-9e9d-31bf5511fbe1"
+title = "Oddities"
+type = "single"
+date = "2021-07-16"
+tracks = [
+  { n = 1, title = "So Cold Streams", mbid = "fac746b9-ab64-4f5d-8f73-cb82130a0a6f" },
+  { n = 2, title = "Oddities", mbid = "7a663ecb-26dc-454f-a39b-ee00aabc6837" },
+]
+
+[[release]]
+mbid = "425076f5-6eaa-4be5-898a-b69a682b01dc"
+title = "Nowadays"
+type = "single"
+date = "2023-01-11"
+tracks = [
+  { n = 1, title = "Nowadays", mbid = "73ceb2e1-cddc-423c-90a6-f2c3c502a0a0" },
+  { n = 2, title = "Winds of Change", mbid = "1cf03b54-cda8-439c-a79e-bf8b190972a1" },
+]
+
+[[release]]
+mbid = "e5889216-1ce2-498b-b16a-f5e73cfecf85"
+title = "Our Decisions"
+type = "album"
+date = "2024-03-29"
+tracks = [
+  { n = 1, title = "Path of Extinction", mbid = "8ccc68b6-bb92-4c3d-af10-3b26a1ac0195" },
+  { n = 2, title = "State of Alert", mbid = "5411b441-dc2f-4a19-b4fc-4ba4ea3e5d11" },
+  { n = 3, title = "Omerta", mbid = "f9913e86-1f9b-4668-9c46-9a12a94634c7" },
+  { n = 4, title = "Catching your Eye", mbid = "cb595453-99ea-49b4-a811-b1511cc4fd3c" },
+  { n = 5, title = "Paws on the Game", mbid = "4c92d1c9-3828-4d6c-91c4-f5498b559bbc" },
+  { n = 6, title = "Riptide", mbid = "36d958c8-0b26-4d9b-8af8-334f92e724f9" },
+  { n = 7, title = "Pale lights", mbid = "4bd1bbb6-de8f-4592-9da4-ee3f8eddc878" },
+  { n = 8, title = "Vorbei", mbid = "bd9e8ff2-c4f5-4549-aaf2-75c431e9cc83" },
+  { n = 9, title = "Consumés", mbid = "487b2033-7718-4c00-8f57-eca6e5365144" },
+  { n = 10, title = "Secular Prayer", mbid = "295c9cc8-e390-4c62-a010-544846fa77c6" },
+]
+
+[[release]]
+mbid = "8230c800-39ba-4d29-a209-d25f61769fe2"
+title = "Euthanasie pour moi aussi"
+type = "single"
+date = "2024-11"
+tracks = [
+  { n = 1, title = "Histoire d'un soir", mbid = "3d3aeea7-8040-459c-9675-5079ab9b336d" },
+  { n = 2, title = "En cavale", mbid = "3d492de4-13a1-4a2d-bc01-03eed1629fd9" },
+]
