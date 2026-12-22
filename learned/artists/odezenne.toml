@@ -1,5 +1,5 @@
-plays = 21.607968144118587
-last = "2026-11-11"
+plays = 19.492059167937107
+last = "2026-12-22"
 weight = 1.0
 added = true
 
@@ -14,6 +14,10 @@ liked = true
 [tops."Chewing gum"]
 plays = 1.0
 last = "2026-10-15"
+
+[tops."Deux traits"]
+plays = 1.0
+last = "2026-12-22"
 
 [tops.Hardcore]
 liked = true

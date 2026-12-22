@@ -21,3 +21,7 @@ plays = 1.0
 last = "2026-09-07"
 liked = true
 blacklisted = true
+
+[links.odezenne]
+strength = 4
+how = "scene"
