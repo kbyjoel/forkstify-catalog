@@ -1,0 +1,130 @@
+format = 1
+
+[[release]]
+mbid = "b3908017-9724-3030-8290-bdc70cea90ab"
+title = "Something Sweet"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "I Care About You", mbid = "c283ec0e-dea9-405f-be03-9fa81552475b" },
+  { n = 2, title = "Offense", mbid = "f1800e5c-3f77-4219-b255-c91566f6d919" },
+  { n = 3, title = "You Stant Outside", mbid = "c325f575-5de8-4dce-b494-6d8fa7ee357a" },
+  { n = 4, title = "Neocodion", mbid = "3fbbbd08-d7d2-4b95-a370-9359ca56c18a" },
+  { n = 5, title = "Splinters", mbid = "3d422402-e85d-4a24-a853-0a95fdd22f68" },
+  { n = 6, title = "On Your Side", mbid = "6459b48a-3344-499b-b78a-f9d9887bd4a2" },
+  { n = 7, title = "Not Involved", mbid = "e8eb51b9-74a4-4e9f-b482-260a11a9353a" },
+  { n = 8, title = "Distance", mbid = "53ac7488-365a-4d72-860a-a781b3471741" },
+  { n = 9, title = "Something Sweet", mbid = "5fa83072-b6f4-48f2-bf16-43b373134d26" },
+  { n = 10, title = "Growing Old", mbid = "4e07a1f9-5aea-40b9-8f19-2745e84220d1" },
+  { n = 11, title = "In a Ditch", mbid = "0c8774c4-6a22-42d2-bf39-99548b53cf1c" },
+]
+
+[[release]]
+mbid = "47f47839-d322-4d59-bdaa-12dc38b0ba44"
+title = "Splinters"
+type = "single"
+date = "1999"
+tracks = [
+  { n = 1, title = "Splinters", mbid = "d89b77f9-c08c-4ab3-ae8b-688c3ed62bb9" },
+  { n = 2, title = "Offense", mbid = "3af03820-b1a9-4282-baa9-5e85c77485cf" },
+  { n = 3, title = "Peace Forever", mbid = "e25ad195-fa84-4106-882f-aa0d24c58f4d" },
+  { n = 4, title = "Your Letters", mbid = "3291804e-168b-4597-926e-327914b3eb97" },
+]
+
+[[release]]
+mbid = "fd4042e2-029f-4cc5-b3bd-34afd660777b"
+title = "Great Fun"
+type = "album"
+date = "2000"
+tracks = [
+  { n = 1, title = "Move On", mbid = "79fa23cc-99c7-4a5a-b562-5f92c2f61cd4" },
+  { n = 2, title = "Great Fun", mbid = "93d27764-0811-4f89-be7f-223256f1525d" },
+  { n = 3, title = "Across the Shore", mbid = "f040c7f1-a9bf-494e-907c-2d0291c4d8a7" },
+  { n = 4, title = "In a Car", mbid = "e4dc29ba-8461-452f-a5dd-032be2e9934c" },
+  { n = 5, title = "Knocks", mbid = "010e40a3-e25d-4a27-b1ef-3681e84936a6" },
+  { n = 6, title = "Pores in the Ceiling", mbid = "5bf008a4-e1fe-40d2-b28d-f8514f4f3bba" },
+  { n = 7, title = "Distance", mbid = "1166b3b5-8cc6-439b-9d80-6360e8e7732d" },
+  { n = 8, title = "Peace Forever", mbid = "e201645e-93d3-4c98-b444-80c6f89cf62d" },
+  { n = 9, title = "Ida", mbid = "0e2356b0-bdf3-4e0e-adaa-3cdf0f78fef8" },
+  { n = 10, title = "Your Letters", mbid = "5dfebe74-bbd0-4eaa-a664-02af4075ca4f" },
+  { n = 11, title = "Calm", mbid = "4048f9ce-a177-4347-9c35-e45324426dd5" },
+  { n = 12, title = "Backwards", mbid = "26e7304f-0e7d-4483-ada2-a9afa9824f5a" },
+  { n = 13, title = "Tiny Room", mbid = "cf29513b-5827-4c0f-adf6-624e4e667268" },
+  { n = 14, title = "Walking on Glass", mbid = "32712241-37a7-412d-ac20-70852e424ce3" },
+  { n = 15, title = "Wherever You Go", mbid = "011d062c-5960-4edc-a305-569250ff2af8" },
+]
+
+[[release]]
+mbid = "6f295682-ae93-3674-b96e-326515a67f99"
+title = "Any Downs at All"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "Fields of Plaster", mbid = "cd12556b-0b17-4205-9e28-75f17a9a2ea7" },
+  { n = 2, title = "The Light Around You", mbid = "02a35972-5e80-40d5-ab37-e272f735b9b6" },
+  { n = 3, title = "Neon Signs", mbid = "1b547dd1-ccaf-4061-8fb6-00bf0bd35a8c" },
+  { n = 4, title = "Brest #4", mbid = "545a21d6-0fd9-42d1-9d95-b041a1b9d3f8" },
+  { n = 5, title = "Sparkling Dash", mbid = "94a3c699-0151-41c9-a12e-e4c61d8842ae" },
+  { n = 6, title = "I Know It's a Bug Creeping Inside", mbid = "7f7b6162-c7de-484b-89a4-3f56a767f0a4" },
+  { n = 7, title = "Downstairs", mbid = "30dd1485-d68b-4e1f-9e90-29a214c686b9" },
+  { n = 8, title = "Seagulls Vs Airplanes", mbid = "cc1765d9-1ffd-4d49-b8d8-34017fdf0b12" },
+  { n = 9, title = "Iris In", mbid = "e570eec7-c902-4d13-88b3-90a7f870af61" },
+  { n = 10, title = "Cracks in a Wall", mbid = "9d35f095-6891-4d71-85d6-5bf5a3f61b5e" },
+  { n = 11, title = "Drunk Operator", mbid = "f2efcb2f-311b-4a33-886e-ef2365d22ef9" },
+]
+
+[[release]]
+mbid = "8ef6c37f-797b-3311-b187-ac0ae0e8e8b6"
+title = "Twelve Steps to Whatever"
+type = "album"
+date = "2005-05-02"
+tracks = [
+  { n = 1, title = "Our Secret Key Chest", mbid = "bfaf265a-3f68-492a-8d7e-b64fe75f4fda" },
+  { n = 2, title = "Suicide Gurls", mbid = "9f26b4cc-79e2-4621-8ecc-e89acc00bcd2" },
+  { n = 3, title = "Lighter Fluid", mbid = "689a1da0-58d5-481a-ba18-d03dd06e9c3e" },
+  { n = 4, title = "Newspapers in the Rain", mbid = "eed88b51-8719-41d7-99c8-c984627ef989" },
+  { n = 5, title = "The Secretive Show", mbid = "f05f2f7e-116c-40b6-89fc-0510094cf91a" },
+  { n = 6, title = "Feel the Sting", mbid = "dc897f38-974d-4130-ad89-5a8dde3b39fa" },
+  { n = 7, title = "Sand Wife", mbid = "cb1b45b1-de1f-4313-a21a-9df5c0f7ac71" },
+  { n = 8, title = "Cheap Monologue", mbid = "e11ca76b-b333-450b-846b-38b789b6eca3" },
+  { n = 9, title = "Clouds Race Away", mbid = "3c9f99cd-e81d-4026-a291-569e96e90406" },
+  { n = 10, title = "Heavenly Slumber", mbid = "de15f132-f797-4755-8c0c-aa8610c2f974" },
+  { n = 11, title = "Busted & Burnt Out", mbid = "35721d4e-2a36-4fd4-9596-038b4d8eab52" },
+  { n = 12, title = "Siamese Brains", mbid = "f5158046-7dd4-4e0b-9a6d-f4fe3c1a8198" },
+  { n = 13, title = "Tell Those Above", mbid = "2e4e9f76-8c23-4c4c-a2a2-bce8b1cc8d00" },
+]
+
+[[release]]
+mbid = "7254f307-3477-32e7-8efe-0c41ee85c2d1"
+title = "Real to Reel"
+type = "ep"
+date = "2005-09-26"
+tracks = [
+  { n = 1, title = "Saddle Creek", mbid = "ba0087c5-d7df-4ade-b7ee-e81af123538b" },
+  { n = 2, title = "Fluorescent Knives", mbid = "71828958-d947-4dc8-8936-cdacaf17f88d" },
+  { n = 3, title = "The Boss Told Me", mbid = "07508098-4d67-4488-a143-cd0f2e12bf3a" },
+  { n = 4, title = "Melt Away", mbid = "e399bbbf-40dc-451a-9309-b7ff5fcb7362" },
+  { n = 5, title = "Broken Sky", mbid = "55a20c31-66c6-4c34-9dbf-3b6eab426723" },
+  { n = 6, title = "Still on This Plane", mbid = "e864270a-abf9-490b-9896-2dad7b8895cc" },
+  { n = 7, title = "When You're Around", mbid = "2786e977-1eb6-4484-9a80-dcc82f3f2ec8" },
+  { n = 8, title = "Over It All", mbid = "793886eb-b543-4a2d-9b8e-982791286731" },
+  { n = 9, title = "Dress and Pack", mbid = "b2e67f8a-e5e2-48eb-a3f5-40be58e0627c" },
+]
+
+[[release]]
+mbid = "a46e82e4-56b7-49d5-8c62-8b35544a9c5e"
+title = "Dance of the Nerve"
+type = "album"
+date = "2007-10-08"
+tracks = [
+  { n = 1, title = "Bad Actor", mbid = "6f6711e0-306b-41b1-af80-57840c0c935a" },
+  { n = 2, title = "Cooking Blood", mbid = "4c2380a8-413c-458f-a2a7-afd6e623bab0" },
+  { n = 3, title = "Old Enemies", mbid = "c182c399-9a98-4551-aa0c-99f8d8f0eed3" },
+  { n = 4, title = "Algebrasong", mbid = "e0c9ef03-577f-4e61-afbb-dfba2c5e82af" },
+  { n = 5, title = "Avalon by Night", mbid = "4ed046de-2506-4271-93f4-57c413a6e985" },
+  { n = 6, title = "Hide & Sick", mbid = "3853646d-86e5-43d3-bea6-a2fc7cda2c00" },
+  { n = 7, title = "Swing Gang", mbid = "3efe1862-60d1-4484-8b70-8a44d844ac20" },
+  { n = 8, title = "Orion & Helios", mbid = "8e5b8767-bdbd-4346-b56e-da4af7bb153a" },
+  { n = 9, title = "Set Sail", mbid = "3bb5351e-8f27-478b-a7c1-03912885b0d3" },
+  { n = 10, title = "Rubber Dolls", mbid = "11390b19-d8ae-47d7-8b7a-30200a1b648c" },
+]
