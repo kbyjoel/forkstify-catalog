@@ -1,0 +1,173 @@
+format = 1
+
+[[release]]
+mbid = "fb85aba4-6334-4b33-a5fc-e28454e0be22"
+title = "Carnivore"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "Carnivore", mbid = "d3aa124a-8f76-443f-a99d-f93512dc437e" },
+  { n = 2, title = "Pogo d'enfer", mbid = "ba2baebb-c045-4307-8ef9-4906321c2c79" },
+]
+
+[[release]]
+mbid = "991999cb-d4ca-44f4-b497-c010e5b1c8e3"
+title = "Le Ska des... Garçons Bouchers"
+type = "single"
+date = "1987"
+tracks = [
+  { n = 1, title = "Le Ska des Garçons Bouchers", mbid = "5bc451c9-cbaf-4449-8e6d-b04f1baac26b" },
+  { n = 2, title = "La Marche de Ménilmontant", mbid = "c5092ca5-8a23-4f16-926a-932286e3d4ba" },
+]
+
+[[release]]
+mbid = "cbd35791-8213-3f55-a1f9-8d857d95acba"
+title = "Les Garçons Bouchers"
+type = "album"
+date = "1987"
+tracks = [
+  { n = 1, title = "La Bière", mbid = "ee2f6302-7c8f-4859-a2b2-1f2be005b4fb" },
+  { n = 2, title = "Putain qu'elle est belle", mbid = "9755b2ed-743e-427a-8dea-c37101b25f01" },
+  { n = 3, title = "Noir et blanc", mbid = "0f16f519-1432-404e-b6ea-7f65b6df43ab" },
+  { n = 4, title = "Et", mbid = "93597285-29f6-4d64-850d-a1a346904b76" },
+  { n = 5, title = "Viens", mbid = "8a9e275d-f9da-4d80-a729-8a60ab2429ee" },
+  { n = 6, title = "Punkifiée", mbid = "5404d631-3be7-4212-aa8e-57574279cc5a" },
+  { n = 7, title = "S.K.A.G.B.", mbid = "a3745614-6ab0-4ba3-b57b-bf14180d03ef" },
+  { n = 8, title = "Baston", mbid = "546a7851-c5eb-42cd-a7cc-ab80f7a99093" },
+  { n = 9, title = "Marche de Ménilmontant", mbid = "b12cb2da-3946-4eb7-b686-20525085d993" },
+  { n = 10, title = "Chinatown", mbid = "ba0a80e7-e6a7-4f08-a37c-4ca4c60b072f" },
+  { n = 11, title = "L'Enragé", mbid = "e8f95706-3621-45f4-b338-ad95079b9a78" },
+  { n = 12, title = "Johnny", mbid = "d187b751-c4e9-4011-8401-1cbd814f70dd" },
+  { n = 13, title = "Fortes têtes", mbid = "e5e0f8d4-ad2f-4be9-9836-48f09976252e" },
+]
+
+[[release]]
+mbid = "44c314d3-fcb6-40d7-9da6-39b598f4f2b8"
+title = "Le Rap des Garçons Bouchers"
+type = "single"
+date = "1988"
+tracks = [
+  { n = 1, title = "Le Rap des Garçons Bouchers (remix)", mbid = "6dc0df14-8577-4464-ba29-b242e298d909" },
+  { n = 2, title = "La Bastringue (souvenir canadien)", mbid = "d69da6e9-bf48-442c-875d-137d61a4592c" },
+]
+
+[[release]]
+mbid = "7b543911-a1d3-375e-b627-b7a6ccbe4b91"
+title = "Tome 2"
+type = "album"
+date = "1988"
+tracks = [
+  { n = 1, title = "Je ne regrette rien", mbid = "1aca830f-331b-4810-9a3f-de365f290083" },
+  { n = 2, title = "Rock'n'Roll", mbid = "ad2b4dde-d056-4817-9b6a-da236b592134" },
+  { n = 3, title = "À cause du slow", mbid = "e597c503-7818-464e-8353-27b062faef7b" },
+  { n = 4, title = "Je voudrais te faire peur", mbid = "fd301216-f6a6-463f-bf90-457cc3d29fdc" },
+  { n = 5, title = "Carnivore", mbid = "7f666776-283f-4258-a1b8-4ec63e2ca622" },
+  { n = 6, title = "Le Rap des Garçons Bouchers", mbid = "aa1288dc-8cef-4fbb-83c9-9287b3d44384" },
+  { n = 7, title = "Toutes des putes sauf...", mbid = "9e9e3bc0-8c58-4389-b1b5-b23a5f3aa155" },
+  { n = 8, title = "Anthropophage", mbid = "0163e40e-5bef-4a6f-bad0-e3a81c11d2f8" },
+  { n = 9, title = "Chambre froide", mbid = "02e7a73d-8e1b-4b86-9b6a-ab46f1f1ba65" },
+  { n = 10, title = "Paris, Paris, Paris", mbid = "ad3b46ff-ad41-4ac5-a4e9-548b884a9544" },
+]
+
+[[release]]
+mbid = "693da81a-4d76-4cb2-8411-38df56b987d5"
+title = "Du Beaujolais"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Du Beaujolais (Pour oublier la nuit où est partie Marie...) (No Milk Today...)", mbid = "779b2aad-8891-4576-8c85-e356b1d2f762" },
+  { n = 2, title = 'Où sont-ils donc ? (Du film "Pépé le Moko")', mbid = "fbd9c383-84e0-4248-834e-e7ca7c8e1252" },
+]
+
+[[release]]
+mbid = "2446dd2b-537a-46fc-a80d-78c70a2c43e6"
+title = "La Lambada on n'aime pas ça"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "La Lambada on n'aime pas ça", mbid = "8c495e37-8b49-444f-ad28-08896b4dd7f9" },
+  { n = 2, title = "La Fête, la joie !", mbid = "3344e212-7180-457a-8e26-9879029a36b1" },
+]
+
+[[release]]
+mbid = "a733509c-0ce1-4c41-98a0-78638fab748c"
+title = "Les 5 Plus Grosses Bêtises des Garçons Bouchers"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "La Bière (nouvelle version)", mbid = "b467db27-1255-46fe-9969-e15bc298bee8" },
+  { n = 2, title = "Carnivore", mbid = "d3aa124a-8f76-443f-a99d-f93512dc437e" },
+  { n = 3, title = "Du Beaujolais pour oublier la nuit où est partie Marie...", mbid = "779b2aad-8891-4576-8c85-e356b1d2f762" },
+  { n = 4, title = "Le Rap des Garçons Bouchers (remix)", mbid = "e8219cf6-cc95-406c-862b-d20aba6e0cd3" },
+  { n = 5, title = "À cause du slow (live)", mbid = "4c58bbab-28f0-444b-bda2-1efbdef31376" },
+]
+
+[[release]]
+mbid = "f8618f60-be51-356d-84af-41ee50e6df7e"
+title = "On a mal vieilli..."
+type = "album"
+date = "1990-11-26"
+tracks = [
+  { n = 1, title = "Sale Gueule", mbid = "097598d2-fd50-46d8-9f44-e7c41d131292" },
+  { n = 2, title = "Punk en culottes courtes", mbid = "1ace0d8b-ed44-4d9f-833e-aed4e1818b1d" },
+  { n = 3, title = "Haïti", mbid = "5e0a3ba5-cf36-44ff-993d-73ed671d2736" },
+  { n = 4, title = "Je ne suis pas bien portant (J'ai le rap qui dérape)", mbid = "5cff0e24-0862-46aa-9aac-03f2e0ccc70d" },
+  { n = 5, title = "Les Vieux à la poubelle", mbid = "cbb9e284-ccf1-428a-a80c-0e7344cd307e" },
+  { n = 6, title = "Je hais les Garçons Bouchers", mbid = "fb589640-8a1d-48e5-bcf0-16407b8b0bea" },
+  { n = 7, title = "La Lambada on n'aime pas ça", mbid = "5f96a722-1ef8-40ef-88c8-08a38e52185d" },
+  { n = 8, title = "L'Histoire mélodramatique de Momo, Farid et du Grand", mbid = "48a722fb-5554-4f32-9521-6b265a4cebbf" },
+  { n = 9, title = "Guerre", mbid = "6474e3ad-7fc5-4580-9dba-1e7b8b0950ac" },
+  { n = 10, title = "Comment vous parler de la mort", mbid = "c11d27b9-e51e-4b01-8fa2-a4e200a63e30" },
+  { n = 11, title = "Je m'éclate au Sénégal", mbid = "4c639e1e-6f59-4ad8-82a7-060ce51e47a9" },
+  { n = 12, title = "La Fête, la joie", mbid = "6aeb068c-758e-45de-adb1-f57a99ac2669" },
+]
+
+[[release]]
+mbid = "23fe8d5b-9976-47e3-9fb5-069499c21df9"
+title = "Province-Paris"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Province-Paris", mbid = "a3978970-7643-433a-97a3-79432e54bcf3" },
+  { n = 2, title = "Bourré bourré ratatam", mbid = "933bfef7-fd57-44a0-bb4e-24f63acf0e2d" },
+]
+
+[[release]]
+mbid = "a7c632f9-6125-3932-9db1-bba986f2c4ab"
+title = "Vacarmélite ou la Nonne bruyante"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Bourré bourré ratatam", mbid = "933bfef7-fd57-44a0-bb4e-24f63acf0e2d" },
+  { n = 2, title = "Ceux qui se lèvent tôt le matin", mbid = "5d658900-d4c0-4c06-a08e-301a35358c2a" },
+  { n = 3, title = "Province - Paris", mbid = "82c472d8-ac84-4ba3-a361-08124579146a" },
+  { n = 4, title = "Armez-vous les uns les autres", mbid = "228d99fe-39fa-44a7-8c3f-f6b9ef779023" },
+  { n = 5, title = "Caroline", mbid = "bbf92210-4c1c-454d-b702-93a089b1c462" },
+  { n = 6, title = "Hommage au doux nectar", mbid = "90e12a59-fe88-454b-9bcc-8a94b8a148b5" },
+  { n = 7, title = "Quelquefois", mbid = "c832ee43-194a-4fb1-bee6-b56107b68c9d" },
+  { n = 8, title = "Super, ce matin, j'ai rencontré dieu", mbid = "63039c3b-2e4f-4c45-a6a4-7d5eb916c5b0" },
+  { n = 9, title = "Tout se dégrade !", mbid = "a678056d-a8ec-4284-b5ab-80e3b01660ae" },
+  { n = 10, title = "Fermes ta gueule et Fais-le !", mbid = "79fcc8ab-9573-483f-ade2-5435b19d593b" },
+  { n = 11, title = "Le ska du brouillard", mbid = "e776691d-8ec6-462f-8b35-61197fdf8ee7" },
+]
+
+[[release]]
+mbid = "3e2b2496-cb6f-3ab3-8505-dca953e76a49"
+title = "Écoute, petit frère !"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Arthur", mbid = "83111c45-ac44-42fe-b970-1ef3e7e64469" },
+  { n = 2, title = "Humanitaire", mbid = "34ea6a4e-a831-4bb1-9199-d1ff888f97a7" },
+  { n = 3, title = "Doucement", mbid = "f9920ccf-f393-41b0-bf77-51eff0867261" },
+  { n = 4, title = "Vas-y Jean-Pierre ! Prends tout même le vélo", mbid = "a433e639-859c-4182-af92-16c08d3ac899" },
+  { n = 5, title = "Louise", mbid = "29095421-f687-4090-bc40-35c340f10d8c" },
+  { n = 6, title = "Un verre", mbid = "7cfe1ede-02e7-4ff2-946f-e89293ae423b" },
+  { n = 7, title = "Mémoire", mbid = "c655b3b5-0321-4443-88b6-58c78e5c8089" },
+  { n = 8, title = "Écoute, petit frère !", mbid = "cf0356a3-8233-4ad3-8cbf-6cbbf06a428f" },
+  { n = 9, title = "Djamila", mbid = "297969e2-6add-4c84-9dcd-76279f84682d" },
+  { n = 10, title = "Le Trêfle et la harpe", mbid = "79773a03-4037-4d1f-bbac-72a4e9ef54c3" },
+  { n = 11, title = "Amazonie", mbid = "f936ec9c-e6d8-4424-a8ee-7d3d3c4cc44b" },
+  { n = 12, title = "La Roue de la fortune", mbid = "b60b6e51-7a05-4489-a1a5-33a2074f2978" },
+  { n = 13, title = "Germain", mbid = "5a81864b-3d19-4dc6-b719-507a4ca81755" },
+]
