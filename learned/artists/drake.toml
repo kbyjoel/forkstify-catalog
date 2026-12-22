@@ -1,5 +1,5 @@
-plays = 7.686079416450169
-last = "2026-11-11"
+plays = 7.57773254710885
+last = "2026-12-22"
 weight = 1.0
 added = true
 
@@ -17,11 +17,30 @@ liked = true
 plays = 1.0
 last = "2026-09-23"
 
+[tops."The Ride"]
+plays = 1.0
+last = "2026-12-22"
+
 [tops."Yebba’s Heartbreak"]
 plays = 1.9962091367899788
 last = "2026-09-24"
 
-[connections]
-kanye-west = 4
-kendrick-lamar = 4
-xxxtentacion = 3
+[links.childish-gambino]
+strength = 3
+how = "similar"
+why = ["Rappers who sing, moving between introspective hip-hop and lush contemporary R&B."]
+
+[links.ekkstacy]
+strength = 2
+
+[links.kanye-west]
+strength = 4
+
+[links.kendrick-lamar]
+strength = 4
+
+[links.missy-elliott]
+strength = 2
+
+[links.xxxtentacion]
+strength = 3
