@@ -15,5 +15,8 @@ last = "2026-09-11"
 plays = 1.0
 last = "2026-11-11"
 
+[albums."?"]
+liked = true
+
 [links.kanye-west]
 strength = 3
