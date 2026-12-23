@@ -1,7 +1,8 @@
-plays = 3.7367726004361517
-last = "2026-10-16"
+plays = 4.8862375245635645
+last = "2026-12-23"
 weight = 1.0
 added = true
+starts = 1
 
 [tops."Cut Your Hair"]
 plays = 1.0
@@ -11,9 +12,17 @@ last = "2026-09-23"
 plays = 1.0
 last = "2026-09-10"
 
+[tops."Pueblo (Beach Boys)"]
+plays = 1.0
+last = "2026-12-23"
+
 [tops."Shady Lane"]
 plays = 1.0
 last = "2026-10-16"
+
+[tops."Spit on a Stranger"]
+plays = 1.0
+last = "2026-12-23"
 
 [tops."Wanna Mess You Around - B-side"]
 plays = 1.0
