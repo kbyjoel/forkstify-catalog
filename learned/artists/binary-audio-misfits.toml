@@ -5,3 +5,7 @@ added = true
 [tops."Get Loud or Get Dyin'"]
 liked = true
 albums = ["Bam!"]
+
+[links.bikini-machine]
+strength = 3
+how = "scene"

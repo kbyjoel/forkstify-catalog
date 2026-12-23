@@ -2,6 +2,7 @@ plays = 15.868608709284162
 last = "2026-12-23"
 weight = 1.0
 added = true
+starts = 1
 
 [tops."All Your Sisters"]
 skipped = 1
@@ -32,4 +33,11 @@ last = "2026-09-08"
 [tops."She Hangs Brightly"]
 plays = 2.734654104517569
 last = "2026-10-22"
+liked = true
+
+[tops."So Tonight That I Might See"]
+liked = true
+albums = ["So Tonight That I Might See"]
+
+[albums."So Tonight That I Might See"]
 liked = true
