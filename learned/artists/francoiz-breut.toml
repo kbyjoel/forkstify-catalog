@@ -1,5 +1,5 @@
-plays = 3.9327900482634726
-last = "2026-11-25"
+plays = 4.536025092843183
+last = "2026-12-23"
 weight = 1.4285714626312256
 added = true
 
@@ -14,3 +14,10 @@ last = "2026-11-25"
 [tops."La danse des ombres"]
 plays = 1.0
 last = "2026-11-25"
+
+[tops."Potron minet"]
+plays = 1.0
+last = "2026-12-23"
+
+[albums."La Chirurgie des sentiments"]
+liked = true

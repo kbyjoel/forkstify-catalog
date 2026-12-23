@@ -1,5 +1,5 @@
-plays = 9.308156296168594
-last = "2026-12-11"
+plays = 9.893442754035583
+last = "2026-12-23"
 weight = 1.0
 added = true
 
@@ -21,8 +21,8 @@ plays = 1.0
 last = "2026-10-22"
 
 [tops."Pissenlits de lumières"]
-plays = 1.0
-last = "2026-12-11"
+plays = 1.9554462206115173
+last = "2026-12-23"
 liked = true
 
 [links.bob-dylan]
@@ -34,8 +34,18 @@ strength = 3
 [links.francoiz-breut]
 strength = 3
 
+[links.keren-ann]
+strength = 3
+how = "similar"
+why = ["Hushed, Cohen-influenced folk songwriting in French and English."]
+
 [links.kevin-morby]
 strength = 3
 
 [links.leonard-cohen]
 strength = 3
+
+[links.tarmac]
+strength = 3
+how = "similar"
+why = ["French-language songs set to acoustic folk and country-rock arrangements."]
