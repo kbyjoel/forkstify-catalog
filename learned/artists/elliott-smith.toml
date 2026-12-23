@@ -1,4 +1,4 @@
-plays = 7.528497572886542
+plays = 8.528497572886543
 last = "2026-12-23"
 weight = 1.0
 added = true
@@ -23,6 +23,10 @@ plays = 1.0
 last = "2026-12-23"
 liked = true
 albums = ["Either/Or"]
+
+[tops."Single File"]
+plays = 1.0
+last = "2026-12-23"
 
 [tops."Waltz #2 (XO)"]
 plays = 1.0
