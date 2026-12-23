@@ -1,4 +1,4 @@
-plays = 4.451986602926661
+plays = 5.451986602926661
 last = "2026-12-23"
 weight = 1.0
 added = true
@@ -13,6 +13,6 @@ plays = 1.0
 last = "2026-11-27"
 
 [tops."La fidélité"]
-plays = 1.0
-last = "2026-11-27"
+plays = 1.9059694118059842
+last = "2026-12-23"
 liked = true
