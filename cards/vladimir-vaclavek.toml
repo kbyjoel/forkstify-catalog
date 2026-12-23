@@ -4,7 +4,7 @@ mbid = "10855f12-f619-400b-87f5-6c9b13d39481"
 spotify = "6eSsmDUYGEmcdro8fQzMUN"
 begin = "1959"
 
-tags = ["cz"]
+tags = ["avant-folk", "contemporary-folk", "experimental", "cz"]
 
 tops = [
   "Zeleny Vinecek",
@@ -12,4 +12,9 @@ tops = [
   "Vzpomínka",
   "Huljet",
   "Sirka v Iouzi",
+]
+
+links = [
+  { to = "pavel-fajt", type = "scene", proximity = 3, note = "Part of the same Brno avant-garde scene and a frequent collaborator in its circles." },
+  { to = "jim-cert", type = "similar", proximity = 3, note = "Earthy, poetic Czech folk with an alternative edge." },
 ]

@@ -3,7 +3,7 @@ name = "Arlt"
 mbid = "1df83f8c-b7c2-4478-bae4-325a14ae691a"
 spotify = "0URaosJFbrERLlqhZsd0h4"
 
-tags = ["fr"]
+tags = ["avant-folk", "chanson-francaise", "fr"]
 
 tops = [
   "La Rouille",
@@ -14,6 +14,5 @@ tops = [
 ]
 
 links = [
-  { to = "brigitte-fontaine", type = "audience" },
-  { to = "camille", type = "audience" },
+  { to = "brigitte-fontaine", type = "influence", proximity = 3, note = "Strange, poetic French avant-chanson made with bare acoustic sounds." },
 ]
