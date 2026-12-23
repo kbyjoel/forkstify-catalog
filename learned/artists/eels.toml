@@ -1,7 +1,11 @@
-plays = 5.046752287167779
+plays = 6.046752287167779
 last = "2026-12-23"
 weight = 1.0
 added = true
+
+[tops."Gentlemen's Choice"]
+plays = 1.0
+last = "2026-12-23"
 
 [tops."Not Ready Yet"]
 plays = 1.0

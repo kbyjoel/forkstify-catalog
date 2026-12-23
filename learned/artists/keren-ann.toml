@@ -1,20 +1,31 @@
-plays = 2.7432936676212876
-last = "2026-11-27"
+plays = 3.4853401504659387
+last = "2026-12-23"
 weight = 1.0
 added = true
 
 [tops."Lay Your Head Down"]
-plays = 1.9590819691638153
-last = "2026-11-27"
+plays = 2.774868339283051
+last = "2026-12-23"
 liked = true
 
 [tops."My Name Is Trouble"]
 plays = 1.0
 last = "2026-09-24"
 
-[connections]
-cat-power = 4
-dominique-a = 3
-francoiz-breut = 4
-hope-sandoval = 3
-mazzy-star = 4
+[albums."Keren Ann"]
+liked = true
+
+[links.cat-power]
+strength = 4
+
+[links.dominique-a]
+strength = 3
+
+[links.francoiz-breut]
+strength = 4
+
+[links.hope-sandoval]
+strength = 3
+
+[links.mazzy-star]
+strength = 4
