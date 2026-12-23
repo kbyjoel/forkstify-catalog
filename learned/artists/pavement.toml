@@ -1,4 +1,4 @@
-plays = 4.8862375245635645
+plays = 7.8862375245635645
 last = "2026-12-23"
 weight = 1.0
 added = true
@@ -16,6 +16,10 @@ last = "2026-09-10"
 plays = 1.0
 last = "2026-12-23"
 
+[tops."Range Life"]
+plays = 1.0
+last = "2026-12-23"
+
 [tops."Shady Lane"]
 plays = 1.0
 last = "2026-10-16"
@@ -24,6 +28,17 @@ last = "2026-10-16"
 plays = 1.0
 last = "2026-12-23"
 
+[tops."Summer Babe - Winter Version"]
+plays = 1.0
+last = "2026-12-23"
+
+[tops."Trigger Cut/Wounded-Kite At :17"]
+plays = 1.0
+last = "2026-12-23"
+
 [tops."Wanna Mess You Around - B-side"]
 plays = 1.0
 last = "2026-10-02"
+
+[albums."Slanted and Enchanted"]
+liked = true
