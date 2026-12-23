@@ -1,5 +1,5 @@
-plays = 4.2677535556283
-last = "2026-12-09"
+plays = 5.046752287167779
+last = "2026-12-23"
 weight = 1.0
 added = true
 
@@ -15,6 +15,10 @@ liked = true
 [tops."The Deconstruction"]
 plays = 1.0
 last = "2026-10-14"
+
+[tops."Whatever Happened to Soy Bomb"]
+plays = 1.0
+last = "2026-12-23"
 
 [links.cake]
 strength = 3

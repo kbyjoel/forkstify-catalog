@@ -1,11 +1,11 @@
-plays = 4.75686358123552
-last = "2026-10-25"
+plays = 4.801906311013793
+last = "2026-12-23"
 weight = 1.0
 added = true
 
 [tops."Autumn Sweater"]
-plays = 1.9446214619130648
-last = "2026-10-25"
+plays = 2.5542317920876476
+last = "2026-12-23"
 liked = true
 
 [tops."False Alarm"]
@@ -20,7 +20,11 @@ last = "2026-09-11"
 plays = 1.0
 last = "2026-10-22"
 
-[connections]
-cat-power = 3
-r-e-m = 2
-the-velvet-underground = 4
+[links.cat-power]
+strength = 3
+
+[links.r-e-m]
+strength = 2
+
+[links.the-velvet-underground]
+strength = 4
