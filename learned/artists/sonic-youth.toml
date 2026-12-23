@@ -1,5 +1,5 @@
-plays = 4.5053316916762345
-last = "2026-12-04"
+plays = 6.1916659137271
+last = "2026-12-23"
 weight = 1.0
 added = true
 
@@ -11,9 +11,17 @@ last = "2026-12-04"
 plays = 1.0
 last = "2026-12-04"
 
+[tops."Expressway to Yr. Skull"]
+plays = 1.0
+last = "2026-12-23"
+
 [tops."Kool Thing"]
 plays = 1.0
 last = "2026-09-30"
+
+[tops.Schizophrenia]
+plays = 1.0
+last = "2026-12-23"
 
 [tops."Teen Age Riot (Album Version)"]
 plays = 1.7240928324953129
