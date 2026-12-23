@@ -1,7 +1,11 @@
-plays = 2.50161198935122
-last = "2026-12-10"
+plays = 3.3810949672744024
+last = "2026-12-23"
 weight = 1.0
 added = true
+
+[tops."Don't Let Your Man Know"]
+plays = 1.0
+last = "2026-12-23"
 
 [tops.Parasite]
 plays = 2.50161198935122
