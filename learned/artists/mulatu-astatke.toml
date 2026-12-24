@@ -1,3 +1,14 @@
 plays = 0.0
 weight = 1.0
 unliked = true
+
+[links.ali-farka-toure]
+strength = 2
+how = "scene"
+why = ["African masters fusing local modes with Western forms, both rediscovered through world reissues."]
+
+[links.baba-zula]
+strength = 3
+
+[links.tinariwen]
+strength = 3
