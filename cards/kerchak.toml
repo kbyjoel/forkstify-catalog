@@ -1,0 +1,24 @@
+format = 1
+name = "Kerchak"
+mbid = "8eedc669-1461-4175-bfa5-99e0b49da603"
+spotify = "1nRbtbdYK51y71nVOxu332"
+begin = "2004"
+origin = "Soisy-sous-Montmorency"
+
+tags = ["drill", "trap", "fr"]
+
+tops = [
+  "Peur",
+  "Confiance",
+  "T’aimerais",
+  "Calme toi",
+  "NO LÈCHE",
+  "Tarzan",
+  "Génération Miracle",
+  "FAKE",
+]
+
+links = [
+  { to = "gazo", type = "similar", proximity = 3, note = "French drill with melodic, melancholic hooks." },
+  { to = "tiakola", type = "scene", proximity = 3, note = "Île-de-France rap of the 2020s that leans on sad, sung melodies." },
+]

@@ -1,0 +1,30 @@
+format = 1
+name = "Freeze Corleone"
+mbid = "c715bbba-fe0f-4cb1-be89-40aa8d2117f9"
+spotify = "76Pl0epAMXVXJspaSuz8im"
+begin = "1992"
+origin = "Les Lilas"
+
+tags = ["drill", "hardcore-hip-hop", "trap", "fr"]
+
+tops = [
+  "Desiigner",
+  "Freeze Raël",
+  "Rap catéchisme",
+  "Scellé, part.2",
+  "Hors ligne",
+  "Jeremy Lin",
+  "Purification",
+  "Tarkov",
+  "Eurovision",
+  "Shavkat",
+]
+
+links = [
+  { to = "osirus-jack", type = "scene", proximity = 5, note = "Fellow 667 member with the same dark, cryptic drill." },
+  { to = "ashe-22", type = "scene", proximity = 5, note = "667 rapper sharing the same sound and themes." },
+  { to = "zuukou-mayzie", type = "scene", proximity = 4, note = "Close 667 associate in French underground rap." },
+  { to = "chief-keef", type = "influence", proximity = 4, note = "Chicago drill is at the core of his sound." },
+  { to = "spaceghostpurrp", type = "influence", proximity = 4, note = "Dark Florida rap that shaped his early work (Projet Purrp Beam)." },
+  { to = "booba", type = "influence", proximity = 3, note = "Model of hard, punchline-driven French rap." },
+]

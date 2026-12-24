@@ -1,0 +1,25 @@
+format = 1
+name = "Osirus Jack"
+mbid = "d46628cf-fa87-4d47-8608-aae0f5e12880"
+spotify = "3p6dh3Zn4fVXJatMy3Xqzq"
+begin = "1995"
+origin = "Angers"
+
+tags = ["drill", "hardcore-hip-hop", "trap", "fr"]
+
+tops = [
+  "C.E.R.N",
+  "MK Ultra",
+  "Tsar Noir",
+  "Lufthansa",
+  "Dim Mak",
+  "Nautilus",
+  "Sacrifice de Masse Part.2",
+  "Killuavie",
+]
+
+links = [
+  { to = "freeze-corleone", type = "scene", proximity = 5, note = "Leader of 667, with the same conspiracy-laden drill." },
+  { to = "ashe-22", type = "scene", proximity = 5, note = "667 rapper with a matching dark drill sound." },
+  { to = "zuukou-mayzie", type = "scene", proximity = 4, note = "Part of the same 667 circle." },
+]
