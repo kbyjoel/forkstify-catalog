@@ -1,0 +1,10 @@
+format = 1
+name = "Michel Fugain & Le Big Bazar"
+mbid = "92ac0038-d955-49a2-87d4-fdeeee95a851"
+spotify = "5KnLt0VENhwsfmQL3y2nsY"
+
+tags = ["chanson-francaise", "pop", "musical", "fr", "70s"]
+
+links = [
+  { to = "michel-fugain", type = "member", proximity = 5, note = "The troupe Michel Fugain led in the 1970s." },
+]
