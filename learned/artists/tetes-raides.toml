@@ -15,6 +15,9 @@ liked = true
 [tops."L'identité"]
 blacklisted = true
 
+[tops."Qu’est-ce qu’on s’fait chier !"]
+liked = true
+
 [tops.Saint-Vincent]
 plays = 1.0
 last = "2026-11-25"
