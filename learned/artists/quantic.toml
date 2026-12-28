@@ -1,0 +1,11 @@
+plays = 0.0
+weight = 1.0
+added = true
+
+[tops."Cumbia sobre el mar"]
+liked = true
+albums = ["Dog With a Rope"]
+
+[tops."Un canto a mi Tierra"]
+liked = true
+albums = ["Tradition in Transition"]

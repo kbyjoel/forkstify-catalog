@@ -3,6 +3,14 @@ last = "2026-10-06"
 weight = 1.0
 added = true
 
+[tops."Bohemian Rhapsody"]
+liked = true
+albums = ["A Night at the Opera"]
+
+[tops."Don’t Stop Me Now"]
+liked = true
+albums = ["Jazz"]
+
 [tops."Under Pressure (feat. David Bowie)"]
 plays = 1.0
 last = "2026-10-06"
