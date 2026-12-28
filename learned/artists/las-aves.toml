@@ -2,3 +2,8 @@ plays = 0.0
 weight = 1.0
 added = true
 added_on = "2026-12-27"
+starts = 1
+
+[tops."N.E.M."]
+liked = true
+albums = ["Die in Shanghai"]

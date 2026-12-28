@@ -1,6 +1,7 @@
 plays = 0.0
 weight = 0.699999988079071
 unliked = true
+withdrawn = true
 
 [tops."A la plage"]
 skipped = 1
