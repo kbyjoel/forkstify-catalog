@@ -1,0 +1,16 @@
+plays = 0.0
+weight = 1.0
+unliked = true
+added = true
+
+[tops."Praise You"]
+liked = true
+albums = ["You’ve Come a Long Way, Baby"]
+
+[tops."Weapon of Choice"]
+liked = true
+albums = ["Weapon of Choice E.P."]
+
+[albums."You’ve Come a Long Way, Baby"]
+liked = true
+liked_on = "2026-12-28"

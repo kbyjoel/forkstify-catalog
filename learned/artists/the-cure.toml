@@ -6,10 +6,16 @@ added = true
 [tops."A Forest"]
 plays = 1.0
 last = "2026-12-04"
+liked = true
+albums = ["Seventeen Seconds"]
 
 [tops."Boys Don't Cry"]
 plays = 1.0
 last = "2026-09-10"
+
+[tops."Boys Don’t Cry"]
+liked = true
+albums = ["Boys Don’t Cry"]
 
 [tops."I Just Need Myself - PSI Studio Demo 1/78"]
 plays = 1.0

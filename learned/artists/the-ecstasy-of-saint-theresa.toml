@@ -1,6 +1,7 @@
 plays = 1.0
 last = "2026-12-20"
 weight = 1.0
+unliked = true
 added = true
 added_on = "2026-12-18"
 starts = 1
@@ -10,3 +11,7 @@ plays = 1.0
 last = "2026-12-20"
 liked = true
 albums = ["Slowthinking"]
+
+[links.death-in-vegas]
+strength = 3
+added_on = "2026-12-28"
