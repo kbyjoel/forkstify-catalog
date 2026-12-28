@@ -1,0 +1,119 @@
+format = 1
+
+[[release]]
+mbid = "3f5100f9-c163-4f5b-8c63-c5d16cbd2ede"
+title = "Lysistrata EP"
+type = "ep"
+date = "2014-10-01"
+tracks = [
+  { n = 1, title = "The Beginning of the End", mbid = "12f8e740-ebd7-4eb0-b4bd-73fbc5ac6843" },
+  { n = 2, title = "Dream", mbid = "90634f3b-608d-47bb-b974-8c3b0e3bd0cf" },
+  { n = 3, title = "Pachyderm", mbid = "ce847c12-e8a2-46ed-8942-8c9a4bbfa1e9" },
+  { n = 4, title = "Æmɔsfeʀik", mbid = "a423ce2e-7c85-4d02-a3a6-7482cf6277fc" },
+  { n = 5, title = "Cher Nobyl", mbid = "75210473-1756-45f9-9c9f-7e17110f5dfc" },
+]
+
+[[release]]
+mbid = "4f46186c-d491-46e6-a866-7213a4ca532c"
+title = "Bicycle Holiday"
+type = "album"
+date = "2016-01-20"
+tracks = [
+  { n = 1, title = "Baignoire", mbid = "923d245c-1649-4c06-8b42-cc66d1d408ea" },
+  { n = 2, title = "The Cows Were Right About the Rain", mbid = "57a5db58-5b83-4892-b4c5-73544306259a" },
+  { n = 3, title = "Old World Flycatcher", mbid = "0db3b439-230c-4faa-8730-df34a1707055" },
+  { n = 4, title = "Asylum", mbid = "b6b098ce-4e17-4578-b4b9-b58a996a39aa" },
+  { n = 5, title = "Bicycle Holiday", mbid = "a3d8a6d9-a4cb-4d89-a1c4-12c146ee4251" },
+  { n = 6, title = "Pierre feuille ciseaux", mbid = "1dca9012-ba81-4e88-a911-8ad73437c26f" },
+  { n = 7, title = "Fœtus Farm", mbid = "8423356e-b8a0-447e-95cc-03d0bf94e4ba" },
+]
+
+[[release]]
+mbid = "0f35880b-e456-416b-87c0-6718064e867e"
+title = "Pale Blue Skin"
+type = "ep"
+date = "2017-05-30"
+tracks = [
+  { n = 1, title = "Small Box", mbid = "ed2afe2c-c2d1-4265-9b6b-b4a846e4b85d" },
+  { n = 2, title = "Pantalon Pantacourt", mbid = "fab33ee1-cbec-41ac-988f-d3cd2ee6965e" },
+  { n = 3, title = "Pierre Feuille Ciseaux", mbid = "d2c78ed5-8044-497e-9f4f-c52e9824ee14" },
+  { n = 4, title = "Sugar and Anxiety", mbid = "76b8681e-24eb-40f5-92bb-04c9e3dc694e" },
+]
+
+[[release]]
+mbid = "69263fdb-1c3e-4491-835c-c545a2d3fda4"
+title = "The Thread"
+type = "album"
+date = "2017-10-20"
+tracks = [
+  { n = 1, title = "The Thread", mbid = "11c14c51-e39f-425a-b189-f3703306b526" },
+  { n = 2, title = "Asylum", mbid = "609e674a-dd90-4493-acee-63e24909fc35" },
+  { n = 3, title = "Answer Machine", mbid = "1ae9566f-f22d-4039-a328-1c0cc0b46181" },
+  { n = 4, title = "Sugar & Anxiety", mbid = "3dc7f704-5278-4009-875c-2d0586edb33a" },
+  { n = 5, title = "Reconciliation", mbid = "c6ae7c97-cd61-418e-907e-ad3bac9204cc" },
+  { n = 6, title = "Dawn", mbid = "5986eb05-712f-4c0e-837d-4682efa52ac7" },
+  { n = 7, title = "The Boy Who Stood Above The Earth", mbid = "590f7bcf-2fd4-44fd-aef5-f4b7256d038c" },
+]
+
+[[release]]
+mbid = "73465966-d281-4a93-a075-ad9cf3e48cd7"
+title = "Breathe In/Out"
+type = "album"
+date = "2019-10-18"
+tracks = [
+  { n = 1, title = "Different Creatures", mbid = "efd1ef3a-f1ec-4b48-ba76-9d88a3cb0af1" },
+  { n = 2, title = "Death by Embarrassment", mbid = "70208d38-a029-4b84-8526-2683e0997c1e" },
+  { n = 3, title = "Scissors", mbid = "488f15df-9be0-43be-90be-b6a03b935ff9" },
+  { n = 4, title = "Boot on a Thistle", mbid = "547d376a-cf3d-43d1-a8ff-a215501da04c" },
+  { n = 5, title = "Mourn", mbid = "d42ddbb9-ca2c-4bf2-9175-3a71639aeac7" },
+  { n = 6, title = "End of the Line", mbid = "39277f8b-6924-471e-9197-82de3930f4d7" },
+  { n = 7, title = "Everyone Out", mbid = "a6d1c8c4-7f52-420d-af69-43e71cd92415" },
+  { n = 8, title = "Against the Rain", mbid = "5a8ceccc-1cb4-47bd-b0d9-eaae85e4748a" },
+  { n = 9, title = "Middle of March", mbid = "587a48ea-a4e1-42a7-a5c5-2003b0baa8b2" },
+]
+
+[[release]]
+mbid = "f5060c13-0a60-4eac-8992-5b392f73fdff"
+title = "Park"
+type = "album"
+date = "2022-03-25"
+tracks = [
+  { n = 1, title = "A day older", mbid = "91095c54-c538-4e48-be1a-04eb5f448905" },
+  { n = 2, title = "Parksponge", mbid = "19a4aded-9eaa-49e3-b0a5-ba4a0561cd16" },
+  { n = 3, title = "Réveil heureux", mbid = "8797d647-c2ad-4660-91dd-a4c61eb08237" },
+  { n = 4, title = "Ghost", mbid = "052793d3-8c8a-4ad2-bac0-72abb4f4ed4f" },
+  { n = 5, title = "Upon a rose", mbid = "97c60c4a-7a38-41ad-b64d-b2198cc35d7e" },
+  { n = 6, title = "Parksounds", mbid = "46d37783-757c-477d-ac12-bd3bb58fbaa9" },
+  { n = 7, title = "Tall grass", mbid = "ddbea06b-f1a7-482c-a2b0-cd06bb860067" },
+  { n = 8, title = "Shannon", mbid = "12d17383-643e-4ce2-977e-ce919e5e0c71" },
+  { n = 9, title = "Easy living", mbid = "a0ddcd36-05fb-4916-adc5-b884e50e6534" },
+  { n = 10, title = "Endabsorption", mbid = "6877a4ee-b35d-4c8a-b88d-d00ec731d61d" },
+]
+
+[[release]]
+mbid = "db308285-fc9d-4e47-bf9a-53bdcbaaa646"
+title = "Veil"
+type = "album"
+date = "2024-03-01"
+tracks = [
+  { n = 1, title = "Tangled In The Leaves", mbid = "392ebb8e-13b8-4df5-b6b8-b4891a03981e" },
+  { n = 2, title = "Horns", mbid = "f36d0443-5b7e-4ee4-b9e5-6f0d2a8b60d6" },
+  { n = 3, title = "See Through", mbid = "8e9758b9-d0a5-4b48-8f26-5291ed8982e4" },
+  { n = 4, title = "Okay", mbid = "4a882676-3cf0-462e-a268-35d237926b2e" },
+  { n = 5, title = "Rise Up", mbid = "5298a204-25af-4c97-a11a-3a331a3c79e0" },
+  { n = 6, title = "Acid To The Burn", mbid = "c09a8c77-46e4-42aa-9eef-2be292ef6005" },
+  { n = 7, title = "Trouble Don't Last", mbid = "23ab0408-43fc-47d2-9dcf-8a4836c85cf4" },
+  { n = 8, title = "Artifice", mbid = "f412bee0-bacd-4729-874f-60982f02197a" },
+  { n = 9, title = "Feel The Shine", mbid = "bb90576b-691a-4a83-9b6c-9fd21b654ab9" },
+  { n = 10, title = "Livin It Up", mbid = "23bf7f64-568c-4917-a2af-82db99dce51e" },
+]
+
+[[release]]
+mbid = "50d55556-d384-4df3-b220-c3c17a5670af"
+title = "Get Fixed"
+type = "single"
+date = "2025-01-29"
+spotify = "3JDsrTAY5mbJ18n3GjDzIa"
+tracks = [
+  { n = 1, title = "Get Fixed", mbid = "cbe082dd-ca82-497b-82c4-cd44005c2b26" },
+]
