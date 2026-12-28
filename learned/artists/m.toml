@@ -13,6 +13,8 @@ albums = ["Qui de nous deux"]
 
 [albums."Je dis aime"]
 liked = true
+liked_on = "2026-12-12"
 
 [albums."Qui de nous deux"]
 liked = true
+liked_on = "2026-12-12"

@@ -28,12 +28,16 @@ last = "2026-12-23"
 strength = 3
 how = "scene"
 why = ["Wry, deadpan mid-90s California alt-rock with quirky arrangements and dry humour."]
+added_on = "2026-10-14"
 
 [links.elliott-smith]
 strength = 4
+added_on = "2026-10-14"
 
 [links.fiona-apple]
 strength = 3
+added_on = "2026-10-14"
 
 [links.yo-la-tengo]
 strength = 3
+added_on = "2026-10-14"

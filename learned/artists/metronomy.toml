@@ -72,12 +72,16 @@ albums = ["The English Riviera"]
 
 [albums."Nights Out"]
 liked = true
+liked_on = "2026-12-22"
 
 [albums."Posse, Volume 1"]
 liked = true
+liked_on = "2026-12-22"
 
 [albums."The English Riviera"]
 liked = true
+liked_on = "2026-12-22"
 
 [links.the-xx]
 strength = 3
+added_on = "2026-10-07"

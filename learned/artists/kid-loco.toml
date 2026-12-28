@@ -25,8 +25,10 @@ liked = true
 strength = 3
 how = "similar"
 why = ["Warm, sunny trip-hop with soulful vocals and psychedelic pop touches."]
+added_on = "2026-12-22"
 
 [links.portishead]
 strength = 3
 how = "influence"
 why = ["Cinematic trip-hop with slow breakbeats and vintage, film-score samples."]
+added_on = "2026-12-22"

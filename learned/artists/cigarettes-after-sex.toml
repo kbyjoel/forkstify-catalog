@@ -29,17 +29,21 @@ last = "2026-10-19"
 
 [links.king-hannah]
 strength = 3
+added_on = "2026-10-10"
 
 [links.luna]
 strength = 4
+added_on = "2026-10-10"
 
 [links.mazzy-star]
 strength = 4
+added_on = "2026-10-10"
 
 [links.the-xx]
 strength = 4
 how = "similar"
 why = ["Minimal nocturnal arrangements, intimate murmured vocals, every note bathed in space."]
+added_on = "2026-10-10"
 
 [declined]
 m83 = "2026-10-10"

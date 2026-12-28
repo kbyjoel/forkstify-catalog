@@ -17,21 +17,25 @@ last = "2026-12-02"
 
 [links.arctic-monkeys]
 strength = 3
+added_on = "2026-11-02"
 
 [links.blur]
 strength = 5
 how = "scene"
 why = ["The two defining bands of 90s Britpop, guitar anthems steeped in British pop."]
+added_on = "2026-11-02"
 
 [links.pulp]
 strength = 4
 how = "scene"
 why = ["Britpop headliners of the mid-90s, big singalong choruses about British working-class life."]
+added_on = "2026-11-02"
 
 [links.the-beatles]
 strength = 4
 how = "influence"
 why = ["Oasis's melodies, harmonies and psychedelic touches descend directly from the Beatles' songbook."]
+added_on = "2026-11-02"
 
 [declined]
 the-kinks = "2026-11-02"

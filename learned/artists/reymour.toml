@@ -5,11 +5,14 @@ added_on = "2026-12-27"
 
 [albums.NoLand]
 liked = true
+liked_on = "2026-12-28"
 
 [links.la-femme]
 strength = 3
 how = "similar"
 why = ["Retro synths, coldwave pulse and nonchalant French vocals turned into playful pop."]
+added_on = "2026-12-28"
 
 [links.odezenne]
 strength = 3
+added_on = "2026-12-28"

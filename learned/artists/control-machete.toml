@@ -41,24 +41,31 @@ liked = true
 
 [links.asian-dub-foundation]
 strength = 2
+added_on = "2026-10-10"
 
 [links.iam]
 strength = 3
+added_on = "2026-10-10"
 
 [links.kneecap]
 strength = 3
+added_on = "2026-12-08"
 
 [links.mano-negra]
 strength = 3
+added_on = "2026-10-10"
 
 [links.manu-chao]
 strength = 2
+added_on = "2026-09-29"
 
 [links.rage-against-the-machine]
 strength = 3
+added_on = "2026-10-29"
 
 [links.supreme-ntm]
 strength = 3
+added_on = "2026-10-10"
 
 [declined]
 dr-dre = "2026-10-29"

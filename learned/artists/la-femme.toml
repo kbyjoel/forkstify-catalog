@@ -25,6 +25,8 @@ blacklisted = true
 [links.odezenne]
 strength = 4
 how = "scene"
+added_on = "2026-12-22"
 
 [links.stupeflip]
 strength = 3
+added_on = "2026-12-22"

@@ -29,18 +29,24 @@ last = "2026-09-24"
 strength = 3
 how = "similar"
 why = ["Rappers who sing, moving between introspective hip-hop and lush contemporary R&B."]
+added_on = "2026-12-22"
 
 [links.ekkstacy]
 strength = 2
+added_on = "2026-12-22"
 
 [links.kanye-west]
 strength = 4
+added_on = "2026-09-23"
 
 [links.kendrick-lamar]
 strength = 4
+added_on = "2026-09-23"
 
 [links.missy-elliott]
 strength = 2
+added_on = "2026-12-22"
 
 [links.xxxtentacion]
 strength = 3
+added_on = "2026-09-23"

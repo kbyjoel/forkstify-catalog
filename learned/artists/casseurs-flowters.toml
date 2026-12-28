@@ -22,3 +22,4 @@ albums = ["Comment c'est loin"]
 
 [albums."Orelsan et Gringe sont les Casseurs Flowters"]
 liked = true
+liked_on = "2026-12-12"

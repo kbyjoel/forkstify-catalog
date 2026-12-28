@@ -9,3 +9,4 @@ albums = ["Faithful Man"]
 
 [albums."Faithful Man"]
 liked = true
+liked_on = "2026-12-28"

@@ -47,3 +47,4 @@ albums = ["So Tonight That I Might See"]
 
 [albums."So Tonight That I Might See"]
 liked = true
+liked_on = "2026-12-23"

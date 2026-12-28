@@ -8,3 +8,4 @@ albums = ["A Bird on a Poire"]
 
 [albums."A Bird on a Poire"]
 liked = true
+liked_on = "2026-12-28"

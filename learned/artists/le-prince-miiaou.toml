@@ -22,22 +22,28 @@ last = "2026-09-28"
 
 [albums."Fill the Blank With Your Own Emptiness"]
 liked = true
+liked_on = "2026-12-22"
 
 [links.cat-power]
 strength = 3
+added_on = "2026-09-28"
 
 [links.king-hannah]
 strength = 3
 how = "similar"
 why = ["Brooding guitar rock, slow-burning tension around a striking female voice."]
+added_on = "2026-12-22"
 
 [links.miossec]
 strength = 2
+added_on = "2026-12-22"
 
 [links.peter-kernel]
 strength = 3
 how = "similar"
 why = ["Angular, noisy francophone-scene indie rock with tense, homemade energy."]
+added_on = "2026-12-22"
 
 [links.soko]
 strength = 3
+added_on = "2026-12-22"

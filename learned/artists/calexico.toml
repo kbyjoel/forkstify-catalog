@@ -33,18 +33,24 @@ last = "2026-11-04"
 
 [albums."Feast of Wire"]
 liked = true
+liked_on = "2026-12-12"
 
 [albums."Hot Rail"]
 liked = true
+liked_on = "2026-12-12"
 
 [albums."The Black Light"]
 liked = true
+liked_on = "2026-12-12"
 
 [links.mazzy-star]
 strength = 2
+added_on = "2026-10-07"
 
 [links.tindersticks]
 strength = 3
+added_on = "2026-10-07"
 
 [links.tom-waits]
 strength = 3
+added_on = "2026-10-07"

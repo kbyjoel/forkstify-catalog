@@ -18,15 +18,19 @@ liked = true
 
 [albums."So Far So Good"]
 liked = true
+liked_on = "2026-12-12"
 
 [links.jay-reatard]
 strength = 4
+added_on = "2026-10-07"
 
 [links.mac-demarco]
 strength = 4
+added_on = "2026-10-07"
 
 [links.the-liminanas]
 strength = 2
+added_on = "2026-10-07"
 
 [declined]
 la-femme = "2026-10-07"

@@ -22,7 +22,9 @@ top = false
 [links.boo]
 strength = 3
 how = "scene"
+added_on = "2026-12-04"
 
 [links.traband]
 strength = 4
 how = "similar"
+added_on = "2026-12-04"

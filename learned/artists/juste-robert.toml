@@ -27,25 +27,32 @@ liked = true
 
 [links.bob-dylan]
 strength = 2
+added_on = "2026-10-22"
 
 [links.dominique-a]
 strength = 3
+added_on = "2026-10-22"
 
 [links.francoiz-breut]
 strength = 3
+added_on = "2026-10-22"
 
 [links.keren-ann]
 strength = 3
 how = "similar"
 why = ["Hushed, Cohen-influenced folk songwriting in French and English."]
+added_on = "2026-12-23"
 
 [links.kevin-morby]
 strength = 3
+added_on = "2026-10-22"
 
 [links.leonard-cohen]
 strength = 3
+added_on = "2026-10-22"
 
 [links.tarmac]
 strength = 3
 how = "similar"
 why = ["French-language songs set to acoustic folk and country-rock arrangements."]
+added_on = "2026-12-23"

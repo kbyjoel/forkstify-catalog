@@ -17,6 +17,8 @@ liked = true
 
 [albums.MOTOMAMI]
 liked = true
+liked_on = "2026-12-13"
 
 [links.bjork]
 strength = 4
+added_on = "2026-09-29"

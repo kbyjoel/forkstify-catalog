@@ -17,16 +17,20 @@ liked = true
 
 [links.concrete-knives]
 strength = 2
+added_on = "2026-12-13"
 
 [links.la-femme]
 strength = 3
 how = "similar"
 why = ["Surf guitars, motorik beats and psychedelic synths with chanted group vocals."]
+added_on = "2026-12-13"
 
 [links.lcd-soundsystem]
 strength = 3
 how = "similar"
 why = ["Rock bands pulled onto the dancefloor by repetitive electronic beats."]
+added_on = "2026-12-13"
 
 [links.metronomy]
 strength = 2
+added_on = "2026-12-13"

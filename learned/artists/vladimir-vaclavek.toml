@@ -13,25 +13,32 @@ last = "2026-09-11"
 
 [albums."Písně nepísně"]
 liked = true
+liked_on = "2026-12-18"
 
 [links.andrea-laszlo-de-simone]
 strength = 3
+added_on = "2026-12-18"
 
 [links.baba-zula]
 strength = 3
+added_on = "2026-12-18"
 
 [links.bertrand-belin]
 strength = 3
 how = "similar"
 why = ["Minimal, cyclical guitar figures carrying spare, enigmatic poetry in a hushed baritone."]
+added_on = "2026-12-18"
 
 [links.boo]
 strength = 3
+added_on = "2026-12-18"
 
 [links.leonard-cohen]
 strength = 3
 how = "similar"
 why = ["Low, meditative voices over sparse guitar, songs built like spiritual poems."]
+added_on = "2026-12-18"
 
 [links.traband]
 strength = 3
+added_on = "2026-12-08"

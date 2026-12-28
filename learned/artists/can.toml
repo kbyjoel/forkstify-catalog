@@ -30,17 +30,22 @@ liked = true
 
 [albums."Tago Mago"]
 liked = true
+liked_on = "2026-12-12"
 
 [links.archive]
 strength = 3
+added_on = "2026-12-12"
 
 [links.godspeed-you-black-emperor]
 strength = 3
+added_on = "2026-12-13"
 
 [links.jefferson-airplane]
 strength = 3
+added_on = "2026-12-13"
 
 [links.radiohead]
 strength = 3
 how = "influence"
 why = ["Kid A-era Radiohead draws on Can's hypnotic grooves and studio experimentation."]
+added_on = "2026-12-12"

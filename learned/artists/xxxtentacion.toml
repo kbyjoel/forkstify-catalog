@@ -17,6 +17,8 @@ last = "2026-12-22"
 
 [albums."?"]
 liked = true
+liked_on = "2026-12-22"
 
 [links.kanye-west]
 strength = 3
+added_on = "2026-12-13"

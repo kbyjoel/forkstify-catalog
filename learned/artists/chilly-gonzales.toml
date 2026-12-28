@@ -26,14 +26,18 @@ liked = true
 
 [albums."Room 29"]
 liked = true
+liked_on = "2026-12-13"
 
 [links.oscar-peterson]
 strength = 3
 how = "influence"
 why = ["Virtuoso Canadian jazz piano that shaped Gonzales's playing."]
+added_on = "2026-12-12"
 
 [links.oscar-peterson-trio]
 strength = 3
+added_on = "2026-12-12"
 
 [links.yann-tiersen]
 strength = 3
+added_on = "2026-12-12"

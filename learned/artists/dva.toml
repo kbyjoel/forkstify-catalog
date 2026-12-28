@@ -8,6 +8,8 @@ albums = ["Piri Piri"]
 
 [albums."Fonók"]
 liked = true
+liked_on = "2026-12-28"
 
 [albums."Piri Piri"]
 liked = true
+liked_on = "2026-12-28"

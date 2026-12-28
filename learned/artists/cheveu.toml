@@ -29,9 +29,12 @@ last = "2026-09-07"
 
 [albums.Bum]
 liked = true
+liked_on = "2026-12-12"
 
 [links.sleaford-mods]
 strength = 3
+added_on = "2026-10-07"
 
 [links.the-liminanas]
 strength = 2
+added_on = "2026-10-07"

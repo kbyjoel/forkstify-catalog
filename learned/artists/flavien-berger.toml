@@ -47,9 +47,12 @@ last = "2026-10-15"
 
 [links.air]
 strength = 3
+added_on = "2026-10-29"
 
 [links.bertrand-belin]
 strength = 3
+added_on = "2026-10-29"
 
 [links.odezenne]
 strength = 4
+added_on = "2026-10-15"

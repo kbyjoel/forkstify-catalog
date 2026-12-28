@@ -42,12 +42,16 @@ liked = true
 
 [albums."Uomo donna"]
 liked = true
+liked_on = "2026-12-12"
 
 [links.flavien-berger]
 strength = 3
+added_on = "2026-10-20"
 
 [links.flotation-toy-warning]
 strength = 3
+added_on = "2026-10-20"
 
 [links.tame-impala]
 strength = 3
+added_on = "2026-10-20"
