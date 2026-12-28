@@ -1,6 +1,7 @@
 plays = 3.835506988671663
 last = "2026-10-22"
 weight = 1.0
+unliked = true
 added = true
 
 [tops."Future Starts Slow"]
@@ -18,3 +19,7 @@ last = "2026-09-14"
 [tops."New York"]
 plays = 1.0
 last = "2026-10-20"
+
+[tops."Tape Song"]
+liked = true
+albums = ["Midnight Boom"]

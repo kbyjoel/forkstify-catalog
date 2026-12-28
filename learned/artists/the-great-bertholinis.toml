@@ -18,6 +18,8 @@ last = "2026-12-18"
 [tops.Haima]
 plays = 1.0
 last = "2026-12-18"
+liked = true
+albums = ["Brothers & Devils"]
 
 [tops."J.F. Boone"]
 plays = 1.0
@@ -38,12 +40,24 @@ last = "2026-12-18"
 [tops."Trembling Hands Breakdown"]
 plays = 1.0
 last = "2026-12-18"
+liked = true
+albums = ["Brothers & Devils"]
 
 [albums."Brothers & Devils"]
 plays = 1.0
 last = "2026-12-18"
 liked = true
 liked_on = "2026-12-18"
+
+[albums."Gradual Unfolding of a Conscious Mind - part 3"]
+liked = true
+liked_on = "2026-12-28"
+
+[links.arcade-fire]
+strength = 3
+how = "similar"
+why = ["Large-ensemble indie songs lifted by accordion, orchestral colours and collective fervour."]
+added_on = "2026-12-28"
 
 [links.beirut]
 strength = 3
@@ -56,6 +70,12 @@ strength = 3
 how = "similar"
 why = ["Cinematic folk where trumpets and border-town brass colour melancholic songs."]
 added_on = "2026-12-18"
+
+[links.moriarty]
+strength = 3
+how = "similar"
+why = ["Theatrical acoustic folk in English, with old-time storytelling and a travelling-show mood."]
+added_on = "2026-12-28"
 
 [links.traband]
 strength = 4

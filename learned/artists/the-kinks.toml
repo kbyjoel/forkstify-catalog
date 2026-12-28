@@ -1,6 +1,7 @@
 plays = 3.792191953982058
 last = "2026-10-22"
 weight = 1.0
+unliked = true
 added = true
 
 [tops."Sunny Afternoon"]
@@ -12,5 +13,9 @@ liked = true
 plays = 1.0
 last = "2026-09-23"
 
-[connections]
-arthur-satan = 3
+[tops."You Really Got Me"]
+liked = true
+albums = ["Kinks"]
+
+[links.arthur-satan]
+strength = 3

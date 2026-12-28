@@ -14,3 +14,7 @@ last = "2026-09-24"
 [tops."Santa Fe"]
 liked = true
 albums = ["The Rip Tide"]
+
+[links.balkan-beat-box]
+strength = 3
+added_on = "2026-12-28"
