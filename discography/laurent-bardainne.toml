@@ -1,0 +1,141 @@
+format = 1
+artists = [
+  "29489a6d-0899-4832-99e3-6c894732f9e2",  # Laurent Bardainne
+  "f7c1e135-6821-4dbb-81ad-f0e83bac5598",  # Laurent Bardainne & Tigre d’Eau Douce
+]
+
+[[release]]
+mbid = "d1b84d58-4716-45f1-aa48-50de75bdd183"
+title = "Marvin"
+type = "single"
+date = "2019-09-02"
+tracks = [
+  { n = 1, title = "Marvin", mbid = "a6464ab7-018e-4a9f-be3d-d436c02f3f75" },
+]
+
+[[release]]
+mbid = "f40ba498-93b9-4d99-bfe2-807e3181aaa6"
+title = "Marvin"
+type = "ep"
+date = "2019-12-06"
+tracks = [
+  { n = 1, title = "Marvin", mbid = "9536f0af-a2f5-4b09-a0c8-d93232eb0ba8" },
+  { n = 2, title = "Porsche 944", mbid = "ed67b727-816c-4f19-8c50-2b026bf2e2fc" },
+  { n = 3, title = "Août", mbid = "c7676ece-8187-4828-acf3-89d61a256f83" },
+  { n = 4, title = "Porsche 944 (The Vibe Drops remix)", mbid = "1145879c-7056-4c42-9325-789d84482fde" },
+]
+
+[[release]]
+mbid = "5cf5d1df-5aa1-44d4-b166-ade9f9c1c9f5"
+title = "Love Is Everywhere"
+type = "album"
+date = "2020-05-22"
+tracks = [
+  { n = 1, title = "Félin méchant", mbid = "dcd16631-57c7-410e-b516-4fac21396211" },
+  { n = 2, title = "Marvin", mbid = "497f249a-c663-4775-a1df-8d8e785e8559" },
+  { n = 3, title = "Kinshasa", mbid = "640a7e69-bdbe-4abf-9378-e8d65a96627b" },
+  { n = 4, title = "Cabane", mbid = "c419b17e-d47b-4ab0-a742-10f1a55432e5" },
+  { n = 5, title = "Bachibouzouk", mbid = "290c489f-7252-493d-aab0-2f1fe61ab64e" },
+  { n = 6, title = "Song Dong Hee", mbid = "8b327b38-658f-4df1-ac2d-4ff1eb60ff63" },
+  { n = 7, title = "Love Is Everywhere", mbid = "b5deeab2-abc8-4564-ae0f-99ddeed4bf96" },
+  { n = 8, title = "Everlasting Child", mbid = "2a2fa5a0-03c8-4c5a-b5df-d129fad7fc0d" },
+  { n = 9, title = "Le vent, les arbres, les oiseaux m'encouragent", mbid = "c3d464fa-c7d4-4523-95be-eb3cc55da360" },
+  { n = 10, title = "Apaches", mbid = "53b5df40-023c-49bc-b7b9-421884137354" },
+  { n = 11, title = "Insolente", mbid = "c58d5e44-d3c7-4b6d-900c-c7fa3681eb7a" },
+  { n = 12, title = "Star 5", mbid = "73504a14-6892-4d93-87c4-19901abbc3d8" },
+]
+
+[[release]]
+mbid = "440fdff5-e525-42fd-8421-a6f82376b7f6"
+title = "Love is Everywhere Remixes"
+type = "ep"
+date = "2020-10-02"
+tracks = [
+  { n = 1, title = "Kinshasa (dub version)", mbid = "d3cdf5c7-17fc-467d-bd3f-a74b54637b0e" },
+  { n = 2, title = "Bachibouzouk (Laurent Bardainne remix)", mbid = "65000847-ae4f-4ed7-8b1c-bc95922d14c9" },
+  { n = 3, title = "Porsche 944 (Pour les Disparus remix)", mbid = "9b4e8b53-f6fa-4749-85e5-0e2bf29c4b30" },
+  { n = 4, title = "Le vent, les arbres, les oiseaux m’encouragent (Arnaud Roullin piano remix)", mbid = "43adced9-c8dc-4b77-b98d-dbf0f7defa75" },
+]
+
+[[release]]
+mbid = "1d4bb21e-1230-47de-a158-d79f4e30aae5"
+title = "Drôles de Dames"
+type = "album"
+date = "2021-04-09"
+tracks = [
+  { n = 1, title = "Dancing in the Dark (Awaking of the White Night)", mbid = "d40520c8-65c8-4a99-834e-99004b1cc7d5" },
+  { n = 2, title = "Time", mbid = "f828a271-ae10-433b-bd4e-b6af1e7e9006" },
+  { n = 3, title = "The Sign, Pt. 1", mbid = "56e1072c-64c3-455a-8078-aebcc830190d" },
+  { n = 4, title = "The Sign, Pt. 2", mbid = "57e81f65-1fa7-493f-ad17-7e6aa3f8375e" },
+  { n = 5, title = "The Sign, Pt. 3", mbid = "12c3b2fc-ed0e-4477-bd70-0ce96da2b6a8" },
+  { n = 6, title = "Mr. Galaxy", mbid = "1dedbd6a-8582-4927-8b4a-1c1c295f7311" },
+  { n = 7, title = "Night of the Strangler", mbid = "acedf4a8-fa76-458a-9dc0-c179b90044e7" },
+  { n = 8, title = "Magic Fire", mbid = "6a3a5140-95f5-4bc5-9663-2f5313a12072" },
+  { n = 9, title = "Antique Angels", mbid = "0f4a32bf-f54f-4467-b9d4-d484421727c4" },
+]
+
+[[release]]
+mbid = "8178e8e4-44f7-4545-8a42-0988bf5ebcd0"
+title = "Hymne au soleil"
+type = "album"
+date = "2022-01-28"
+spotify = "0mPyzBDNSZqBwiDYD8YAkH"
+tracks = [
+  { n = 1, title = "Oh Yeah", mbid = "d2b3bd40-7dc1-447c-a7a3-96cbd04b4a4f" },
+  { n = 2, title = "La Vie La Vie La Vie", mbid = "3e8462d6-2193-451d-a3c3-ad28c4c4bc73" },
+  { n = 3, title = "Hymne au soleil", mbid = "a513c933-2efc-4db9-87da-c16e1a0e2693" },
+  { n = 4, title = "Adieu My Lord", mbid = "312b2e51-7760-46e8-be16-bc18ea615c1f" },
+  { n = 5, title = "Destination Danger", mbid = "1cc80220-fa00-41d1-9add-f132859599d2" },
+  { n = 6, title = "Jou En Nou Rivé", mbid = "e18863cf-c1f2-4191-9764-c0e0635689d4" },
+  { n = 7, title = "Combly Family", mbid = "38edb7a8-4fa9-4083-9b7b-b9ea793c85e2" },
+  { n = 8, title = "Verte Grenouille", mbid = "05c8760d-860b-414e-b0c8-09a1e8ec6a8e" },
+  { n = 9, title = "Kenya Sunrise", mbid = "8259b07a-f583-411e-adca-ab7ca4131a0b" },
+  { n = 10, title = "Sarang", mbid = "5cdced88-01fc-4802-b2d0-b1ba79ad3823" },
+  { n = 11, title = "Oiseau", mbid = "12a3a5cc-83b8-4fdf-89cd-92acdc24648c" },
+]
+
+[[release]]
+mbid = "43902ba7-4fa7-4ae0-90ad-2da204ac6172"
+title = "C’est la vie"
+type = "single"
+date = "2023-03-01"
+spotify = "71qHm8Eo99cM4Z2UIqWYOO"
+tracks = [
+  { n = 1, title = "C’est la vie", mbid = "a8c2ddb5-afc6-4157-9af9-0375841963ba" },
+]
+
+[[release]]
+mbid = "69b15cc0-5e64-4348-9edd-fb6bdd1e7be5"
+title = "Eden Beach Club"
+type = "album"
+date = "2024-03-29"
+tracks = [
+  { n = 1, title = "Arrivée", mbid = "9c81d1da-82eb-428a-bbdb-de97e14a8043" },
+  { n = 2, title = "Welcome", mbid = "c98e954a-ebc1-4018-94c0-f44c4ca8f0d5" },
+  { n = 3, title = "Serpent Kaa", mbid = "9daf639a-80a7-4239-bad3-ae40b68949ac" },
+  { n = 4, title = "Eden", mbid = "04450e2f-0c10-4f9e-b3f9-eb344a9c2244" },
+  { n = 5, title = "Singing", mbid = "b81f0892-cfc8-492b-940a-b2d616dad3b5" },
+  { n = 6, title = "We Try", mbid = "f034271e-8e1b-40ec-bed1-8a1e43a2dc5b" },
+  { n = 7, title = "Meilleur", mbid = "10387572-caff-4cbb-ab2a-de8c432b0009" },
+  { n = 8, title = "Luxe, Calme Et Volupté", mbid = "8a5a2d42-5ada-40f2-bbd1-2ba17cca3a7d" },
+  { n = 9, title = "Globules Rouges", mbid = "28f28f5c-95e8-4c42-973b-fb47c3335b50" },
+  { n = 10, title = "La Marche Des Animaux", mbid = "d3c4b862-7414-4303-9e6a-feb8e5e9c268" },
+  { n = 11, title = "Dance For Eternity", mbid = "d9733c6e-5af6-418a-9075-e451e4eba73a" },
+]
+
+[[release]]
+mbid = "9629197b-930f-49b3-8724-b0ca8ea948e9"
+title = "Prologue"
+type = "ep"
+date = "2026-06-19"
+tracks = [
+  { n = 1, title = "Introduction", mbid = "2ad0ece7-01ba-491a-8abf-4384ab5777f4" },
+  { n = 2, title = "This Is Your Song", mbid = "4befb0a9-6a50-41da-a6d0-abe9f5d71057" },
+  { n = 3, title = "Barbie Horse", mbid = "283e2479-db1d-46c7-8e33-44506e31cdd6" },
+  { n = 4, title = "Finest in Town", mbid = "ed3904c4-52cb-40a4-8a1f-0adb66d8a9c0" },
+  { n = 5, title = "Video Game", mbid = "38e740ae-a3f0-4055-b989-fc3c84d79dfb" },
+  { n = 6, title = "Le pouvoir du temps", mbid = "520bc264-fd8e-4800-88aa-172dde5de6ad" },
+  { n = 7, title = "V8", mbid = "6287bd2d-515f-40bf-8070-b7a01e492215" },
+  { n = 8, title = "I Can Be Her", mbid = "dfd50544-462a-48ef-8cdc-73f5a5d145ff" },
+  { n = 9, title = "Outro", mbid = "da220770-42eb-4b93-a9ef-883e12d58fd3" },
+]
