@@ -3,6 +3,10 @@ last = "2026-10-20"
 weight = 1.0
 added = true
 
+[tops."Electric Bloom"]
+liked = true
+albums = ["Antidotes"]
+
 [tops."Late Night (Solomun Remix)"]
 plays = 1.0
 last = "2026-10-20"

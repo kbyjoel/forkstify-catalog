@@ -15,3 +15,6 @@ last = "2026-12-08"
 [tops.STAMPEDE]
 plays = 1.0
 last = "2026-12-13"
+
+[albums."REDSTAR WU & THE WORLDWIDE SCOURGE"]
+liked = true
