@@ -1,0 +1,249 @@
+format = 1
+
+[[release]]
+mbid = "56809327-53df-37c1-8b66-17208b1cf151"
+title = "Radical Hystery"
+type = "album"
+date = "1986-01-01"
+spotify = "4atFsbZPD7IxfK6GRE7EEd"
+tracks = [
+  { n = 1, title = "Never Get Older", mbid = "49005fc3-941e-4d9a-9541-42c365e34fdf" },
+  { n = 2, title = "Le Schpountz", mbid = "79142a05-03ea-43fd-b1f5-de2f852932eb" },
+  { n = 3, title = "Road Closed", mbid = "b829cdda-8410-4ae2-90af-4b6137ecfa05" },
+  { n = 4, title = "I’m So Bad", mbid = "a3fad5d2-2374-46a2-b0d5-494150ff4260" },
+  { n = 5, title = "Mad Train", mbid = "29620fa0-3196-4796-a1bd-bdaced1cd9d4" },
+  { n = 6, title = "Where Is the Party?", mbid = "e4149726-cf71-4ef7-8d2f-b60aa39bf88e" },
+  { n = 7, title = "Lost Fight", mbid = "22886fc7-6a70-4f10-b41b-03a5939d3148" },
+  { n = 8, title = "Without Annie", mbid = "38e5be8b-5ef2-4356-a0e8-c405dab831ff" },
+  { n = 9, title = "Sunday Time", mbid = "492212c1-f726-42fc-868f-ec0dd9eee1d2" },
+  { n = 10, title = "Night Dance", mbid = "cf369527-cec6-4546-a9f3-a4260a6739c0" },
+  { n = 11, title = "Femme Fatale", mbid = "08cf2c6c-b927-47f1-b592-6dedfab847de" },
+  { n = 12, title = "Emotion", mbid = "11cb2821-e8fd-432f-a543-e3cee35cad26" },
+  { n = 13, title = "You Say Why", mbid = "7b86453e-ef10-4e0c-b15e-28f70e1069b9" },
+  { n = 14, title = "Annie", mbid = "f7746194-302f-45ea-909b-0356bc691e54" },
+  { n = 15, title = "Without Annie", mbid = "2fdecccc-1b86-45c7-b2cb-b2e0f8bf97bd" },
+  { n = 16, title = "You Say Why", mbid = "e4ff7f70-2fe2-4938-ae4a-2dbf3e1354aa" },
+  { n = 17, title = "Start and Go", mbid = "17399a65-7da2-4cd8-be0b-afc1cd35b604" },
+  { n = 18, title = "Come On", mbid = "701101ab-df5f-49cf-8b99-cdafeaee2a17" },
+  { n = 19, title = "Black et noir", mbid = "13876f8a-3c63-4329-9158-71962450e99a" },
+]
+
+[[release]]
+mbid = "ac593786-9175-4429-8e06-7b812037ca2c"
+title = "Electric Troubles"
+type = "ep"
+date = "1987-10"
+tracks = [
+  { n = 1, title = "Dead Dreams", mbid = "e1a7b4ca-b8cd-464d-ab02-66c69e52fbc1" },
+  { n = 2, title = "Legal Drugs", mbid = "4c76b88d-06de-47cf-878d-5d8eee367cb1" },
+  { n = 3, title = "Bad News From the Heart", mbid = "5c5025a4-4c42-4c8f-a2ef-ca4b360fe598" },
+  { n = 4, title = "Little Kiddy", mbid = "6d4dd152-6e85-434f-9be9-4dcd5c38f23b" },
+  { n = 5, title = "Bulgarian Blues", mbid = "31b47b88-f2b9-4b9d-97b1-6569a97807a4" },
+  { n = 6, title = "Chess & Crimes", mbid = "e3b4c130-72a6-4db7-9409-ba37e4e66d78" },
+  { n = 7, title = "See You Soon", mbid = "184838b2-369a-43b7-912e-8f6800e18691" },
+]
+
+[[release]]
+mbid = "b6721df4-6561-3ef1-a7dc-fee62db8eb3a"
+title = "Electric Troubles / Dirty White Race"
+type = "album"
+date = "1988-01-01"
+spotify = "5ZSeHuRDyQ8jrg3kuVELjD"
+tracks = [
+  { n = 1, title = "Dead Dreams", mbid = "e1a7b4ca-b8cd-464d-ab02-66c69e52fbc1" },
+  { n = 2, title = "Legal Drugs", mbid = "4c76b88d-06de-47cf-878d-5d8eee367cb1" },
+  { n = 3, title = "Bad News From the Heart", mbid = "5c5025a4-4c42-4c8f-a2ef-ca4b360fe598" },
+  { n = 4, title = "Little Kiddy", mbid = "6d4dd152-6e85-434f-9be9-4dcd5c38f23b" },
+  { n = 5, title = "Bulgarian Blues", mbid = "31b47b88-f2b9-4b9d-97b1-6569a97807a4" },
+  { n = 6, title = "Chess and Crimes", mbid = "e3b4c130-72a6-4db7-9409-ba37e4e66d78" },
+  { n = 7, title = "See You Soon", mbid = "184838b2-369a-43b7-912e-8f6800e18691" },
+  { n = 8, title = "I Need You", mbid = "fa5e61ad-c5b9-4734-aba5-44f2d56dbacd" },
+  { n = 9, title = "Lost in the Suburbs", mbid = "240d557c-1304-488e-a219-49fd9bca1199" },
+  { n = 10, title = "Dirty White Race", mbid = "78aadc28-e133-4df1-ae93-31441bec66fc" },
+  { n = 11, title = "The Hedgehogs", mbid = "4a70ff07-e9af-4d66-a54d-0dc46bc56b49" },
+  { n = 12, title = "At the Beginning", mbid = "ce4bd996-c513-431a-8ae3-6259ade7e7f9" },
+  { n = 13, title = "About Your Life", mbid = "2f0c556c-5cb8-4226-b372-0ec49f4e6975" },
+  { n = 14, title = "Dirty White Race", mbid = "bec5b7a5-bf7c-41e2-92ee-4ad51e14f09e" },
+  { n = 15, title = "Steppin’ Stone", mbid = "dca170fe-3f49-46be-91b0-f007eb2c4338" },
+]
+
+[[release]]
+mbid = "df7a7ea0-e7af-4a04-9e57-de773aaa5f6d"
+title = "Dirty White Race"
+type = "ep"
+date = "1988-09"
+tracks = [
+  { n = 1, title = "I Need You", mbid = "fa5e61ad-c5b9-4734-aba5-44f2d56dbacd" },
+  { n = 2, title = "Lost in the Suburbs", mbid = "240d557c-1304-488e-a219-49fd9bca1199" },
+  { n = 3, title = "Dirty White Race", mbid = "78aadc28-e133-4df1-ae93-31441bec66fc" },
+  { n = 4, title = "The Hedge Hogs", mbid = "4a70ff07-e9af-4d66-a54d-0dc46bc56b49" },
+]
+
+[[release]]
+mbid = "f344e4b7-6ed2-3e89-b574-fbad46705e8f"
+title = "Still Hungry Still Angry"
+type = "album"
+date = "1989-01-01"
+spotify = "3pyMCH2rMB0iE3QuWXxOQP"
+tracks = [
+  { n = 1, title = "Your Kind of Freedom", mbid = "4fc50b8a-3a89-494f-9cf3-a84edb8a871c" },
+  { n = 2, title = "Suspended Time", mbid = "904ffd3c-b2e6-4192-8cd8-e6b0cb4b8c4a" },
+  { n = 3, title = "Groucho’s Theme", mbid = "db55db4f-84d3-4628-bfbf-04d1ad152555" },
+  { n = 4, title = "Birthday (Why Didn’t You Come For…)", mbid = "fe46541d-7906-46de-a536-75f9f5b56a9b" },
+  { n = 5, title = "Birds of Ill Omen", mbid = "ccc2d022-9f36-4fba-9fc5-296a0ef081b1" },
+  { n = 6, title = "Going Down", mbid = "455bd82e-019e-42e4-be33-df8f83d9ccc7" },
+  { n = 7, title = "Raining Again", mbid = "912b0070-c551-4d6c-aebd-3add2b0ef32a" },
+  { n = 8, title = "Inside Room", mbid = "4ecb0572-0f22-4339-812f-8ec2a263f355" },
+  { n = 9, title = "Little Vera’s Song", mbid = "8950c86f-de26-4af7-ac51-3e907a1b5cc0" },
+  { n = 10, title = "Time of Reaction", mbid = "cd5fdff4-8ce4-41b4-bb8a-5ee043719c7c" },
+  { n = 11, title = "Radical", mbid = "0435f98c-df67-42fd-8f84-99e307acd739" },
+  { n = 12, title = "Square of Lights", mbid = "bd1671cc-3243-40b0-bdfb-0069cce3fc93" },
+  { n = 13, title = "My Lonely Time", mbid = "cc174bac-d2ce-4bca-9d28-c67e16897cef" },
+  { n = 14, title = "Restless", mbid = "d09fccc4-17c5-47ff-8a15-235fee719300" },
+  { n = 15, title = "Groucho’s Theme", mbid = "5b477581-9e28-494d-8528-8eaea21a74f8" },
+  { n = 16, title = "Dead Dreams", mbid = "89bfd827-c234-403c-aac8-90dce20574de" },
+  { n = 17, title = "I Need You", mbid = "101ed1fc-b228-4082-a05e-b7bfe6c90649" },
+  { n = 18, title = "Chess and Crimes", mbid = "a9e379f0-4954-4fa5-ab20-4fb925912d7f" },
+]
+
+[[release]]
+mbid = "21766c09-3f53-4967-833c-6b99fc3ddf8a"
+title = "Chess & Crimes"
+type = "single"
+date = "1989-02"
+tracks = [
+  { n = 1, title = "Chess & Crimes", mbid = "e3b4c130-72a6-4db7-9409-ba37e4e66d78" },
+  { n = 2, title = "Sunday Time", mbid = "492212c1-f726-42fc-868f-ec0dd9eee1d2" },
+]
+
+[[release]]
+mbid = "46806a7c-1e1d-431b-a146-5b5c9a8d1b80"
+title = "Falling Apart / Spring Is a Cat"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Falling Apart", mbid = "0e97b93b-92cc-4b52-a035-cdfacbff9da9" },
+  { n = 2, title = "Spring Is a Cat", mbid = "5270a858-e10b-417a-b8ab-3736084e6117" },
+]
+
+[[release]]
+mbid = "80edd12f-a56d-32ab-be6c-c5e3ad52fa7b"
+title = "I.A.B.F."
+type = "album"
+date = "1991-01-01"
+spotify = "79J5Fkq9lDLwKChvnB2g63"
+tracks = [
+  { n = 1, title = "N.6", mbid = "10a13978-8fdd-43e2-8975-3559066b41a0" },
+  { n = 2, title = "I Love You So", mbid = "b92df477-b413-4cd8-abb6-1099316c0b0a" },
+  { n = 3, title = "I.A.B.F.", mbid = "7a68afe2-fa08-4765-aab2-03bb65778a62" },
+  { n = 4, title = "Stop the War", mbid = "94328feb-27a4-4fb0-bfa5-70a6644e0412" },
+  { n = 5, title = "Power Race", mbid = "0fa22ac6-5d40-4fc2-a7b6-97505018972a" },
+  { n = 6, title = "And He Kept on Whistling", mbid = "de34bdb7-dde5-411d-b667-e76585eae2fc" },
+  { n = 7, title = "Good Friends", mbid = "4ea2133b-2de9-4da3-b29a-43c50572e576" },
+  { n = 8, title = "Is It the Right Way?", mbid = "48aa4931-9dc8-4b08-abfa-5306f4b2a31f" },
+  { n = 9, title = "Paranoia", mbid = "604b1a0b-3b08-443d-8c26-ff0bc69dc6f8" },
+  { n = 10, title = "Welcome to the Club", mbid = "165c20f3-68c9-44d9-8bd8-b53eb3878031" },
+]
+
+[[release]]
+mbid = "3a86db48-c2a1-3994-8aeb-5faa3fed8b7b"
+title = "As Happy as Possible"
+type = "album"
+date = "1993-01-01"
+spotify = "63X3Hf2HdycCeqFp905TV0"
+tracks = [
+  { n = 1, title = "As Happy As", mbid = "d3e38abe-cf7b-4fa9-9442-fb0751dfe579" },
+  { n = 2, title = "Papapapa", mbid = "d311d777-59dc-44b7-b41a-caede0f3e3f6" },
+  { n = 3, title = "Biking", mbid = "1eb6e639-cea2-4c26-8530-0978c3df33d1" },
+  { n = 4, title = "Harpo’s Theme", mbid = "52de9608-97ea-443f-b998-5eed03502326" },
+  { n = 5, title = "Horror Toys", mbid = "264f24df-cd2a-4f19-8788-2f6b17c21ad3" },
+  { n = 6, title = "Ad Men", mbid = "11b1bf54-1f70-47cf-be14-dfc6b4eef5f2" },
+  { n = 7, title = "August", mbid = "49820436-6c8f-4f4d-9b25-7dc07f1bfc46" },
+  { n = 8, title = "Dreamers’ Song", mbid = "461d648e-db80-4dc0-966e-030eaf6566e1" },
+  { n = 9, title = "(Omar Feels Fear in Weimar)", mbid = "b2b82407-baab-45d6-a263-6ea99cceac69" },
+  { n = 10, title = "Flags", mbid = "c2098bf1-df06-4e4c-aa58-5b7e7c461b92" },
+  { n = 11, title = "Monkey 58 Strings Sonics Fly", mbid = "ecab423e-930e-4d6e-974f-1086b4fa367b" },
+  { n = 12, title = "You Wanna Die", mbid = "67630a95-b6e4-4566-a54c-0c93fb373936" },
+  { n = 13, title = "(Maria Cries in Lima)", mbid = "12972801-d396-45d3-9300-feb1884f73cb" },
+  { n = 14, title = "Looking in Your Eyes", mbid = "25a5689f-8897-496b-bec9-6f02e714c3d9" },
+  { n = 15, title = "Immigrés, clandestins", mbid = "cf55a458-18af-4a8d-a19e-9ae6697b4d2a" },
+  { n = 16, title = "Desert Days", mbid = "a635e475-dc6b-4d07-a811-0d202985e75a" },
+  { n = 17, title = "(Wang Leaves China)", mbid = "936d7b0b-10f9-4e9f-833b-6173d2a7a7b8" },
+]
+
+[[release]]
+mbid = "c381fe97-ebe2-3055-aaba-7308536ed2c7"
+title = "Strike"
+type = "album"
+date = "1996-01-01"
+spotify = "3MD1KoJuRtprpv7NE82ATz"
+tracks = [
+  { n = 1, title = "Allez Les Filles!", mbid = "3e52f56f-57a8-40cf-8093-f86c6664f0ce" },
+  { n = 2, title = "Summer", mbid = "be8f0745-e447-4cc0-95a7-542469c49675" },
+  { n = 3, title = "Strike", mbid = "56a8b38a-512a-4779-8518-df2c6dcda8ca" },
+  { n = 4, title = "Poison Head", mbid = "f76c6fa9-04f3-4b5a-a52b-f64eee79bcee" },
+  { n = 5, title = "Loving Son", mbid = "54fd4e74-b729-4c25-ada4-e15abcb76a3d" },
+  { n = 6, title = "Bella Canzon", mbid = "8b6b4f1f-3850-4deb-99cd-8a7e4a66bb4c" },
+  { n = 7, title = "Assez", mbid = "7277fe3d-1f3a-4cf6-893e-384d93b27007" },
+  { n = 8, title = "Waiting", mbid = "80fee0f4-7e71-467d-bc8e-48ae7886ae28" },
+  { n = 9, title = "Stories", mbid = "c5fb207b-c498-453f-846e-a4967709335e" },
+  { n = 10, title = "New Day", mbid = "f96f0035-9ed8-4e02-8c71-688cb8dd24ca" },
+  { n = 11, title = "The Letter", mbid = "d46f8314-125c-4662-87ce-c95286e6c5dd" },
+  { n = 12, title = "So Heavy", mbid = "e9f29038-203d-4a62-b930-10497d73a0d2" },
+]
+
+[[release]]
+mbid = "ba251a27-9de4-3af8-b90c-33e03ed33924"
+title = "Nineteen Something"
+type = "album"
+date = "1997-01-01"
+spotify = "3bQLgHmzr5OZDM5ziW3Dtt"
+tracks = [
+  { n = 1, title = "Henry’s Back", mbid = "8a0db028-7cb3-4a98-95aa-1c2c3c94b5a0" },
+  { n = 2, title = "Side by Side", mbid = "9759a484-3a24-4d83-b7a0-0ecc6e1ea13c" },
+  { n = 3, title = "I Was Dreaming", mbid = "63e3b344-3ce5-4556-af86-38d31c64d4b5" },
+  { n = 4, title = "Les lendemains qui chantent", mbid = "d62a5e48-4a49-42f6-8028-5fe8ee3aa40f" },
+  { n = 5, title = "Never Work Anymore", mbid = "5456e685-a697-4ede-b1f7-d945e8e3a831" },
+  { n = 6, title = "Take Me Away", mbid = "e4cc50a4-7415-458d-9728-514d31e61965" },
+  { n = 7, title = "Defeated", mbid = "f08c9561-82fd-4422-9698-ea024b1d22ad" },
+  { n = 8, title = "Ya Basta", mbid = "a431c84d-5c1d-46ff-aca8-b550ba4d4dd7" },
+  { n = 9, title = "A Chance", mbid = "a1fea8ea-1a88-4850-b3dc-549eec85c48f" },
+  { n = 10, title = "Il Gruppetto", mbid = "f519f515-c517-4b25-8dbb-231dc06e69a0" },
+  { n = 11, title = "While I’m Waiting", mbid = "e23a9587-4cf0-4963-b769-55c3d55e2d30" },
+  { n = 12, title = "Magic Hour", mbid = "ef9d70b4-91ae-4491-a10c-f111d5e6b342" },
+  { n = 13, title = "Soon", mbid = "9ae50b52-2b86-4881-b041-f42639d29378" },
+  { n = 14, title = "Nineteen Something", mbid = "661dff3a-b59d-44e5-827c-9030e2798d9c" },
+  { n = 15, title = "New Centurions", mbid = "0691dbc0-2602-42f2-bc19-36d8428d77b4" },
+  { n = 16, title = "Yougoslavia", mbid = "09359466-7b9b-4258-a6f6-23160b3b4e85" },
+]
+
+[[release]]
+mbid = "01025eec-d20a-3987-bfc2-903b9243628b"
+title = "Tout doit disparaître"
+type = "album"
+date = "1999-01-01"
+spotify = "3yAOCBDHiEBs4H72jvkMzt"
+tracks = [
+  { n = 1, title = "This World Is Looking Great", mbid = "90d6e327-ac6a-4d86-a2d5-ab925ed45586" },
+  { n = 2, title = "Gone", mbid = "f296563e-9d81-4f74-89da-524b4a00cf66" },
+  { n = 3, title = "Rester debout", mbid = "752253f3-106b-4a3a-bb55-7180fdec20ba" },
+  { n = 4, title = "Mio-Mio", mbid = "8588cb45-8ffc-46c1-9505-655301a71a76" },
+  { n = 5, title = "The River", mbid = "8efdde58-4b36-4b60-9711-b7d57b8a54d0" },
+  { n = 6, title = "I'm Scared", mbid = "97a948f5-4e35-41dd-9977-ced285597caf" },
+  { n = 7, title = "Good Way", mbid = "3170ba0e-1a7f-4844-bfe6-fcc53510dd30" },
+  { n = 8, title = "In Town", mbid = "a1f21cb1-15bd-49d9-9624-1e989835c0e9" },
+  { n = 9, title = "Your Smile", mbid = "d91adc00-a188-452c-9e84-c825306d6e8c" },
+  { n = 10, title = "I'm Just Kidding", mbid = "500784f8-908a-43cc-8703-1aba678bbf54" },
+  { n = 11, title = "Le Hamac", mbid = "08ae97d6-9a6e-415b-9409-92e1f564051d" },
+  { n = 12, title = "I Loved This Way", mbid = "9821aa36-ce23-4e45-97ec-33a84e16b5ce" },
+]
+
+[[release]]
+mbid = "dd3860f6-3b09-4b5c-b3db-18292f080feb"
+title = "Falling Apart"
+type = "single"
+date = "2024-10-11"
+spotify = "00bBaljCDgu0XK8oRRB8Zg"
+tracks = [
+  { n = 1, title = "Falling Apart", mbid = "0e97b93b-92cc-4b52-a035-cdfacbff9da9" },
+]
