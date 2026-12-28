@@ -10,3 +10,11 @@ last = "2026-09-10"
 [tops.Kokomo]
 plays = 1.0
 last = "2026-09-13"
+
+[tops."Surfin’ U.S.A."]
+liked = true
+albums = ["Surfin’ USA"]
+
+[tops."Wouldn't It Be Nice"]
+liked = true
+albums = ["Pet Sounds"]

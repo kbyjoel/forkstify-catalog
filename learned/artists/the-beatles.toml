@@ -7,6 +7,10 @@ added = true
 plays = 1.0
 last = "2026-10-23"
 
+[tops."All You Need Is Love - Remastered 2015"]
+liked = true
+albums = ["All You Need Is Love"]
+
 [tops."Beatle Talk (Take 2 - Instrumental Backing Track)"]
 plays = 1.0
 last = "2026-10-05"
@@ -135,5 +139,13 @@ last = "2026-10-05"
 plays = 1.0
 last = "2026-10-05"
 
-[connections]
-arthur-satan = 4
+[albums."Abbey Road"]
+liked = true
+liked_on = "2026-12-28"
+
+[albums."The Beatles"]
+liked = true
+liked_on = "2026-12-28"
+
+[links.arthur-satan]
+strength = 4

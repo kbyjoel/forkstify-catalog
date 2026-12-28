@@ -2,18 +2,43 @@ plays = 6.011018890703217
 last = "2026-12-11"
 weight = 1.0
 added = true
+starts = 1
+
+[tops."Black Is Beautiful"]
+liked = true
+albums = ["Qu’est-ce qu’on s’fait chier !"]
 
 [tops."Ginette (Corps de mots)"]
 plays = 1.0
 last = "2026-12-11"
+
+[tops."Go Away"]
+liked = true
+albums = ["Qu’est-ce qu’on s’fait chier !"]
 
 [tops."Je chante"]
 plays = 4.069978359537515
 last = "2026-12-11"
 liked = true
 
+[tops."L'amour tombe des nues"]
+liked = true
+albums = ["Le Bout du toit"]
+
 [tops."L'identité"]
 blacklisted = true
+
+[tops."Le cœur a sa mémoire"]
+liked = true
+albums = ["Chamboultou"]
+
+[tops."Les radis"]
+liked = true
+albums = ["Qu’est-ce qu’on s’fait chier !"]
+
+[tops.Pitance]
+liked = true
+albums = ["Qu’est-ce qu’on s’fait chier !"]
 
 [tops."Qu’est-ce qu’on s’fait chier !"]
 liked = true
@@ -21,3 +46,17 @@ liked = true
 [tops.Saint-Vincent]
 plays = 1.0
 last = "2026-11-25"
+liked = true
+albums = ["Le Bout du toit"]
+
+[tops."Un p'tit air"]
+liked = true
+albums = ["Le Bout du toit"]
+
+[albums."Gratte poil"]
+liked = true
+liked_on = "2026-12-28"
+
+[albums."Le Bout du toit"]
+liked = true
+liked_on = "2026-12-28"
