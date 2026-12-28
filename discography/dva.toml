@@ -1,0 +1,216 @@
+format = 1
+
+[[release]]
+mbid = "40b218ef-d5be-46db-a755-f18024df4b58"
+title = "Caligari"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Intro", mbid = "45467d41-3c89-401d-bdd3-e0deb3b43099" },
+  { n = 2, title = "Německá", mbid = "e59e7a0b-41f2-4892-af4c-c12ac6230352" },
+  { n = 3, title = "Vrahoun Jazz", mbid = "b58ddcaa-eebd-4c5a-a5ed-59a735c0edf0" },
+  { n = 4, title = "Jarmark", mbid = "d578ba5c-c4fb-4320-b778-b15f8b584df7" },
+  { n = 5, title = "První Vražda", mbid = "19124efd-826c-472b-aa74-3bc3d587b397" },
+  { n = 6, title = "Radiopunk", mbid = "3e6c0dd2-41ae-438b-a213-1fdca3d7d05f" },
+  { n = 7, title = "Teremin", mbid = "db202b0c-d467-4922-9d36-5596a0fd188b" },
+  { n = 8, title = "Ruská", mbid = "029fd7a1-df25-40fb-a30d-b782171094bd" },
+  { n = 9, title = "Vražda Alana", mbid = "943ed529-cf68-4f25-9fba-68a70d2e3a15" },
+  { n = 10, title = "Opera Aidam", mbid = "a3b45533-e1ad-497a-9b2c-42df45f619b4" },
+  { n = 11, title = "Vražda Jane", mbid = "bb8747a3-76d6-4ae3-930e-6d7447058430" },
+  { n = 12, title = "Zahrada", mbid = "77fc6a90-8ee4-409b-8c7b-a1dda449287e" },
+  { n = 13, title = "Tango", mbid = "aee868ce-a659-4012-a553-94d3b123cfbc" },
+  { n = 14, title = "Kabinet", mbid = "f104b91b-9928-4f54-8dac-ade3e3bf1375" },
+  { n = 15, title = "Ach", mbid = "a60a4a23-eacc-435c-a006-d40f526a7866" },
+  { n = 16, title = "Finále", mbid = "443bc8e2-613d-43d2-b938-a38ae796f641" },
+  { n = 17, title = "Piano Jane", mbid = "5e94d566-d65f-4ea8-8284-4ff8035b9217" },
+  { n = 18, title = "Mruk", mbid = "7a0e45f8-8aa6-4270-a617-b91f98f8e518" },
+]
+
+[[release]]
+mbid = "5e740861-07b5-36f4-961f-b5f0a310661d"
+title = "Fonók"
+type = "album"
+date = "2008-09-30"
+tracks = [
+  { n = 1, title = "Mikrotango", mbid = "03c6edb5-5ef7-48aa-9f5b-a9c9dda12df6" },
+  { n = 2, title = "Nunovó Tango", mbid = "dc35237f-01e8-430f-9fe1-47a72cbf636c" },
+  { n = 3, title = "Kisma Ajoas", mbid = "8c894826-a5d8-4539-aa03-19dd6c38f488" },
+  { n = 4, title = "Három Kérom", mbid = "ef69aa16-0f65-4f7e-b9d9-ad5f63a91037" },
+  { n = 5, title = "Francé Trancé", mbid = "084f7ef8-a450-4f57-bb5b-e0319b22957c" },
+  { n = 6, title = "Krieliškaj", mbid = "1dcef70a-da23-445c-b1c9-93694d2a3e8d" },
+  { n = 7, title = "Dua Dua", mbid = "eb2adf97-9a04-4ca5-9094-c6c63742de56" },
+  { n = 8, title = "Pingu Hop", mbid = "7f68c7bd-902e-4392-9486-76ca3baf412f" },
+  { n = 9, title = "Nanuk", mbid = "19de0a1f-7fc2-4eac-91c1-5c2ad15bc407" },
+  { n = 10, title = "Labalibe", mbid = "60a64e12-1572-495f-8e9b-274fb58174d5" },
+  { n = 11, title = "Disko Cirkús", mbid = "2ea89074-3a1f-413b-a34f-1c09b90dedf3" },
+  { n = 12, title = "Fin", mbid = "92abfc62-5aba-4993-ac1e-b19798b4a77b" },
+  { n = 13, title = "Valz Liepája", mbid = "8f1cc94e-14c3-4008-9010-2e3ca00b60af" },
+  { n = 14, title = "Bádalisk", mbid = "635fc0e1-b8cb-411c-a370-0e46e2e97e3d" },
+  { n = 15, title = "Strenge", mbid = "f0aa1269-bb35-41d0-8613-f351c494f4ba" },
+]
+
+[[release]]
+mbid = "32207eca-6e5e-4007-bbe0-6fb8dfb91eaa"
+title = "Hu"
+type = "album"
+date = "2010-09-25"
+tracks = [
+  { n = 1, title = "Animak", mbid = "dee4a010-0bb1-4f84-a3ae-80042d31403a" },
+  { n = 2, title = "Tatanc", mbid = "1f0d7120-b55b-431d-946d-635b5e605afa" },
+  { n = 3, title = "Fattal", mbid = "516b8a82-dd68-4426-b4d0-a93572d714e6" },
+  { n = 4, title = "Tropikal animal", mbid = "ff5ba854-e6cb-4ad4-a6aa-0cd38fce082e" },
+  { n = 5, title = "Baltik", mbid = "b04a4648-42cf-46ee-b756-6da031751c6f" },
+  { n = 6, title = "Tihop", mbid = "e70ee5ca-1078-4483-a384-64757f44adea" },
+  { n = 7, title = "Tuér", mbid = "9343ce6e-7d96-4090-9803-aa1f7f70a9ae" },
+  { n = 8, title = "Hap hej", mbid = "1f62b1f1-4d21-4569-898a-42599d042c6d" },
+  { n = 9, title = "Numie", mbid = "d51d780f-1d1a-49eb-ac1e-33687f58891e" },
+  { n = 10, title = "Huhu", mbid = "bfc347cb-4314-45b6-9ba2-518a2f479f6b" },
+  { n = 11, title = "Tralala", mbid = "b6313a2b-a99b-4a82-995c-1f4e83f5da66" },
+  { n = 12, title = "Uhuh", mbid = "c7032fd4-68ef-4440-9a38-9aa0ea26ee1f" },
+  { n = 13, title = "Valibela", mbid = "1892280d-4798-4fae-9639-c354ca207228" },
+  { n = 14, title = "Tatanc 800", mbid = "2c055fbb-d9f7-40ca-b23c-26855cb07780" },
+]
+
+[[release]]
+mbid = "be925d47-0788-4c5b-97c0-6828736aaaad"
+title = "Botanicula Soundtrack"
+type = "album"
+date = "2012-04-19"
+tracks = [
+  { n = 1, title = "juchu", mbid = "319c667f-b6c5-4ca2-817d-b1a77a1aea63" },
+  { n = 2, title = "lekacka", mbid = "497f6fd9-e355-4ede-91df-bdb595518734" },
+  { n = 3, title = "letejono", mbid = "ef1d1cda-aedc-4a37-890e-af9d3f9a3fe5" },
+  { n = 4, title = "houby", mbid = "d1b2c1c2-1a70-4e28-b6f5-43ec9f2745df" },
+  { n = 5, title = "crab", mbid = "11407383-9f57-4a68-a8f3-9d1be0ebb67b" },
+  { n = 6, title = "mr lanterns mixtape part 1", mbid = "fd02ddee-520b-4e3c-be92-eaa8b83ebcd2" },
+  { n = 7, title = "i was born as frankenstein", mbid = "df807cf4-f2e2-477a-bcf3-8bdd27d2e925" },
+  { n = 8, title = "level 3", mbid = "178467d7-b3d3-4d8b-928a-739c466a5832" },
+  { n = 9, title = "mrs mushroom likes LCD soundsystem", mbid = "c050fac2-5ba3-4197-af4f-dc4148b7358e" },
+  { n = 10, title = "bunky", mbid = "e3d56a83-59c0-4249-ba74-52fc7bd2f7d5" },
+  { n = 11, title = "melodika", mbid = "4feaaf7e-b799-4010-9456-47c6bea710b8" },
+  { n = 12, title = "beetleman", mbid = "d9126d99-27e1-4928-b0aa-2b0b5e6f2a6d" },
+  { n = 13, title = "nocni jazz", mbid = "03f2eea4-54d8-45a4-a398-85a86fdca094" },
+  { n = 14, title = "evil live", mbid = "f11abcc2-2ebd-4b7d-85b2-5286e1e2cc2e" },
+  { n = 15, title = "im the pacman", mbid = "83e885c6-a603-4efc-a7b7-ce8c670141c6" },
+  { n = 16, title = "A major for 12 frogs", mbid = "4406dbe6-a26c-4a24-a602-a5b3b7241b14" },
+  { n = 17, title = "submarine", mbid = "4603be72-29ff-4f7a-8883-ac187d2ffc84" },
+  { n = 18, title = "lala", mbid = "b56420ba-cf0b-4b8b-b1c5-c978c9e321b4" },
+  { n = 19, title = "cinem", mbid = "661c43e1-7ca4-4ae3-8ef3-71a120a98c91" },
+  { n = 20, title = "zatoichi", mbid = "28242bbb-4c60-426f-b9c8-123bc68a5e70" },
+  { n = 21, title = "finale", mbid = "efd72e8b-9b74-4f7d-846e-fef01963da36" },
+  { n = 22, title = "plavaci hlavolam", mbid = "01546d4f-4c77-4b8d-a7b4-487d9f0c9c63" },
+  { n = 23, title = "star wars", mbid = "252a269b-b218-4f37-b1c9-e87b1b4790ee" },
+]
+
+[[release]]
+mbid = "1c95c7f1-76fd-4b9c-89ee-fa3bf0eaba33"
+title = "NIPOMO"
+type = "album"
+date = "2014-02-25"
+tracks = [
+  { n = 1, title = "Nipomo", mbid = "872fa43f-6290-4073-bad0-28f4c4f3c023" },
+  { n = 2, title = "Mulatu", mbid = "9fbdfd9e-2913-4d06-80a4-859e4ae9e69d" },
+  { n = 3, title = "No Survi", mbid = "4f02968c-ed23-45a2-9b18-c63959c3943e" },
+  { n = 4, title = "Surfi", mbid = "1296bcd3-c452-4e85-b8ab-0a670038d7ef" },
+  { n = 5, title = "Nunki", mbid = "1c3c064e-44c2-4d2a-8be0-f1f674ef8499" },
+  { n = 6, title = "Zoppe", mbid = "53cf5817-3ea2-4b9b-a695-379c3c1d0e35" },
+  { n = 7, title = "Meteor", mbid = "1047fdb8-107f-4d00-b8d0-c6d82f1f6de2" },
+  { n = 8, title = "Vampira", mbid = "c178387c-6a72-4552-bb6e-0b839e8347ac" },
+  { n = 9, title = "Durango", mbid = "0c4cbe59-b69b-497f-bbec-468680baf16a" },
+  { n = 10, title = "Javornicek", mbid = "a375c2ba-ec77-4fa2-9700-271e334736b4" },
+  { n = 11, title = "Vespering", mbid = "a4cc182f-0bf5-468d-b552-4eab3616d5f8" },
+]
+
+[[release]]
+mbid = "3f353677-f3b9-47d5-ab38-e0c4effc7a59"
+title = "Cherries on Air: Chuchel OST"
+type = "album"
+date = "2018-03-07"
+spotify = "5alnvK916zNILwGAC4k6gu"
+tracks = [
+  { n = 1, title = "Cherries on Air 1", mbid = "a3971a97-6fe3-450f-ac21-2a1b881512c4" },
+  { n = 2, title = "Buena Vista Chuchel Club", mbid = "579684b8-ff39-433e-acd3-70d9fc11fd4e" },
+  { n = 3, title = "Chuchlegg", mbid = "0dc710d5-d5e7-4b5c-af8b-b6b80f172c97" },
+  { n = 4, title = "Cherries on Air 2", mbid = "7fa8bc28-92b8-43eb-b78b-98d1c71ffe67" },
+  { n = 5, title = "CHVCHLS", mbid = "75ee2fd5-ff70-4daf-bc62-632e9ba239fd" },
+  { n = 6, title = "Cherry, I love you so much", mbid = "18d4721c-6dc7-4b7b-b881-4096619acadb" },
+  { n = 7, title = "Chuchelman & K-boys", mbid = "9ea8feae-f8fc-482e-bc59-2e28ef88468b" },
+  { n = 8, title = "Cherries on Air 3", mbid = "4b156840-8bfd-4f12-9378-a11902fedfa0" },
+  { n = 9, title = "CHUCHLMN ft. Kek-L", mbid = "dcc351cb-42e3-4558-ad0c-58a79a18307f" },
+  { n = 10, title = "Stranger Cherries", mbid = "19552831-b3cf-4261-986b-d7377c994981" },
+  { n = 11, title = "Cherries on Air 4", mbid = "cd37cb40-566a-43b2-8ca5-947a514dd8f6" },
+  { n = 12, title = "Chuchel walk with me", mbid = "1704a710-d1d8-4371-a2a5-f8876351d8cb" },
+  { n = 13, title = "Cherries on Air 5", mbid = "378ad181-9c49-44c2-bd1e-4a4eee3e4654" },
+  { n = 14, title = "Nino Chuchel", mbid = "f2451d58-7870-42be-9a7f-ccdcb6baacb7" },
+  { n = 15, title = "Chuchelson Chucheley", mbid = "faae8030-0314-4835-9754-cb50e84b781f" },
+  { n = 16, title = "Cherries on Air 6", mbid = "3220cbb9-402f-487a-a2cc-6bffb780013e" },
+  { n = 17, title = "Kin-dza-bab", mbid = "2d9d108c-6957-4f43-b053-207e52465eb8" },
+  { n = 18, title = "Chuchel’s morning with cherry toothpaste", mbid = "5b691f4f-6e78-4538-ac20-8cd731311acd" },
+  { n = 19, title = "Cherries on Air 7", mbid = "34717125-9dc0-4b95-85d0-0fe52829b990" },
+  { n = 20, title = "Los Kekelos", mbid = "6803eafd-db57-4156-a23d-f0177f7f9cdb" },
+  { n = 21, title = "Cherries on Air 8", mbid = "6a64facf-80fa-4647-b98d-aeeb6f61b092" },
+  { n = 22, title = "Young Chuchels", mbid = "53d4f3b0-6993-4ec9-9fe3-dba5fa59d403" },
+  { n = 23, title = "Labyrinth", mbid = "e579f82b-0b3e-4a3b-8678-d30c8776a288" },
+]
+
+[[release]]
+mbid = "ddcf0160-e365-4e66-8c8c-b93db0ad8d55"
+title = "Happy Game"
+type = "album"
+date = "2021-10-28"
+tracks = [
+  { n = 1, title = "Elk", mbid = "249b7151-7b75-4656-aebc-061c63c33e5c" },
+  { n = 2, title = "Let’s Play", mbid = "3518d922-3eac-4b9e-8aa5-0fc0190bf266" },
+  { n = 3, title = "Stones", mbid = "91f5c44f-f3ae-4dc3-93ac-cd79318810e7" },
+  { n = 4, title = "Panda", mbid = "46773925-aa69-4ff2-91f9-7d6e4243b1cf" },
+  { n = 5, title = "Running Boy", mbid = "a32dab6a-7db5-4e10-985a-02e9baf0cedd" },
+  { n = 6, title = "Walking With Trees", mbid = "6e22ec6d-7fe2-4a61-906c-08acf4ca7d7d" },
+  { n = 7, title = "Matryoshka", mbid = "5c6a638f-ef78-4deb-896c-05adc7fcde6d" },
+  { n = 8, title = "Not Talking Heads", mbid = "67f20883-6574-4736-a068-f09d69a3ca6e" },
+  { n = 9, title = "Chasing", mbid = "92efc8c6-4e6d-4f12-85f7-e02aa5f82781" },
+  { n = 10, title = "Showtime", mbid = "18ac3510-097b-4b45-9789-25d852394fb2" },
+  { n = 11, title = "Happy Rabbits", mbid = "fbfd547f-0df2-4ef1-98e3-cbd94dc550cc" },
+  { n = 12, title = "Kuloid", mbid = "b15308c4-612a-4997-bb2f-0f44881039e9" },
+  { n = 13, title = "Underworld", mbid = "81dd57ce-7a9d-4fa9-a03e-4cbaadd49d9a" },
+  { n = 14, title = "Hearts Go Pop", mbid = "3a476e90-ac53-4db1-8ec6-5202dd5738ca" },
+  { n = 15, title = "Feeding Time", mbid = "8b893aab-3176-4da0-b3fe-eb23035e5e09" },
+]
+
+[[release]]
+mbid = "f8a1f2ae-11dc-451e-8fac-e52e47512a66"
+title = "OST Attentat 1942 / Svoboda 1945: Liberation"
+type = "album"
+date = "2022-05-27"
+tracks = [
+  { n = 1, title = "Village", mbid = "278278fc-97c1-45a0-97c2-aa2a8da61416" },
+  { n = 2, title = "Attentat", mbid = "d49ac7aa-1df3-4004-b4d5-3590328f6ce9" },
+  { n = 3, title = "Hide", mbid = "80304737-bf7d-43a5-963d-5cabb8799239" },
+  { n = 4, title = "Breath", mbid = "5c1d37f0-d840-4c26-bf0d-c60dc29a65c7" },
+  { n = 5, title = "Liberation", mbid = "b7034007-723c-4adc-82e6-0f5b2f1ec90f" },
+  { n = 6, title = "Harmonium", mbid = "f6f7946e-a130-4817-8bd4-cbbe84a60525" },
+  { n = 7, title = "Hlasy", mbid = "ceb97663-61e1-4fa5-a5e5-d4ecb7d898ca" },
+  { n = 8, title = "Attic", mbid = "ef9acb92-80ea-477b-a7d5-56aa77195830" },
+  { n = 9, title = "Fall", mbid = "fa464014-9472-4b8c-88b0-2c15e65c937e" },
+  { n = 10, title = "Bahnhof", mbid = "e3502b6d-0474-4220-aa7a-38f8567ef48d" },
+  { n = 11, title = "Chair", mbid = "09978ec8-dd21-4b64-9464-3e8c4e56f9f0" },
+]
+
+[[release]]
+mbid = "a76cd378-d3da-4b20-b123-3916baeb1d39"
+title = "Piri Piri"
+type = "album"
+date = "2024-09-13"
+spotify = "0rvdTk7MX2epiOG0fvrwPp"
+tracks = [
+  { n = 1, title = "Kung Fu", mbid = "682e2985-55ce-4ae4-baa2-6f8351e13543" },
+  { n = 2, title = "Woo", mbid = "52c958c9-089a-428f-9078-fff7b16df058" },
+  { n = 3, title = "Eupho", mbid = "021825b9-cfd6-41f8-b65f-047bb081ba1c" },
+  { n = 4, title = "Dance", mbid = "5dec8fd1-349c-4363-8d8a-0e7b3c3b48c0" },
+  { n = 5, title = "Liku Ranu Sun", mbid = "edfb5dc9-6b38-4770-ba94-9bab626db1db" },
+  { n = 6, title = "Unreal", mbid = "05be3c58-67c6-43a3-98ba-fd30080af83d" },
+  { n = 7, title = "Rine Rine", mbid = "b1efa8fc-29d2-4b3b-acea-c4126a69b425" },
+  { n = 8, title = "Again", mbid = "d39e2717-4212-42d7-9b30-87cbe49e5ed5" },
+  { n = 9, title = "Revru", mbid = "ccb032b5-bd97-4954-a677-dc338eec4279" },
+  { n = 10, title = "Lococo", mbid = "8e3d088d-6002-429d-b2ff-c86746081247" },
+  { n = 11, title = "Tend", mbid = "63ca090a-2ebb-400d-984e-d501c6079978" },
+]
