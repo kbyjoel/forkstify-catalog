@@ -1,9 +1,47 @@
 plays = 1.691831760179535
 last = "2026-12-23"
 weight = 1.0
+unliked = true
 added = true
+
+[tops."Dis‐moi c’est quand…"]
+liked = true
+albums = ["L’Atelier"]
 
 [tops."La ballade des gens qui sont nés quelque part"]
 plays = 1.691831760179535
 last = "2026-12-23"
 liked = true
+
+[albums."L’Atelier"]
+liked = true
+liked_on = "2026-12-28"
+
+[links.dominique-a]
+strength = 3
+how = "similar"
+why = ["Spare French songwriting between chanson and indie rock, tense, bare and melancholic."]
+added_on = "2026-12-28"
+
+[links.louise-attaque]
+strength = 3
+how = "member"
+added_on = "2026-12-28"
+
+[links.mano-solo]
+strength = 3
+how = "scene"
+why = ["Raw-voiced French chanson on acoustic guitars, rooted in the alternative rock generation."]
+added_on = "2026-12-28"
+
+[links.miossec]
+strength = 3
+how = "similar"
+why = ["Stripped-down French rock, country-folk guitars and intimate, bruised songwriting."]
+added_on = "2026-12-28"
+
+[links.tue-loup]
+strength = 4
+how = "similar"
+why = ["Hushed French folk-rock on acoustic guitars, with sparse arrangements and melancholy, understated singing."]
+added_on = "2026-12-28"

@@ -1,6 +1,7 @@
 plays = 3.1683642621479438
 last = "2026-12-23"
 weight = 1.4285714626312256
+unliked = true
 added = true
 
 [tops."Armageddon Time"]
@@ -10,6 +11,10 @@ last = "2026-12-23"
 [tops."Choking on Anger"]
 plays = 1.0
 last = "2026-09-10"
+
+[tops."Hi Life"]
+liked = true
+albums = ["Brotherocean"]
 
 [tops."In the Darkness"]
 plays = 1.0

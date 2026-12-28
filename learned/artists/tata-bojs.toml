@@ -1,7 +1,12 @@
 plays = 3.0
 last = "2026-12-17"
 weight = 1.0
+unliked = true
 added = true
+
+[tops."Léčitel"]
+liked = true
+albums = ["Nanoalbum"]
 
 [tops."Snová"]
 plays = 1.0

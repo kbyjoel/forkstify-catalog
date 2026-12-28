@@ -1,7 +1,12 @@
 plays = 1.0
 last = "2026-10-22"
 weight = 1.0
+unliked = true
 added = true
+
+[tops.Habibi]
+liked = true
+albums = ["Amir"]
 
 [tops.Sunflower]
 plays = 1.0

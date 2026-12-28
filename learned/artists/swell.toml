@@ -1,4 +1,22 @@
 plays = 0.0
 weight = 1.0
+unliked = true
 added = true
 added_on = "2026-12-27"
+starts = 1
+
+[tops."Sunshine Everyday"]
+liked = true
+albums = ["Too Many Days Without Thinking"]
+
+[links.mazzy-star]
+strength = 3
+how = "similar"
+why = ["Slow, hazy Californian guitar music built on acoustic strum, reverb and detached vocals."]
+added_on = "2026-12-28"
+
+[links.yo-la-tengo]
+strength = 4
+how = "similar"
+why = ["Hushed vocals over steady, hypnotic grooves, with guitars drifting from murmur to fuzz."]
+added_on = "2026-12-28"

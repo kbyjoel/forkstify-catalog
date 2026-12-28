@@ -1,12 +1,34 @@
 plays = 2.6970891789383047
 last = "2026-11-30"
 weight = 1.0
+unliked = true
 added = true
+starts = 1
+
+[tops."Desire Be Desire Go"]
+liked = true
+albums = ["Innerspeaker"]
+
+[tops.Elephant]
+liked = true
+albums = ["Lonerism"]
 
 [tops.Loser]
 plays = 1.9128774804808324
 last = "2026-11-30"
 
+[tops.Lucidity]
+liked = true
+albums = ["Innerspeaker"]
+
 [tops."The Less I Know The Better"]
 plays = 1.0
 last = "2026-09-27"
+
+[albums.Innerspeaker]
+liked = true
+liked_on = "2026-12-28"
+
+[links.metronomy]
+strength = 3
+added_on = "2026-12-28"
