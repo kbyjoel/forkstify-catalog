@@ -204,6 +204,7 @@ mbid = "6bc69aba-9e68-36ee-aab3-dba4df344024"
 title = "Qu’est-ce qu’on s’fait chier !"
 type = "album"
 date = "2003-09-16"
+spotify = "5dIv6k7ePVNbFUcoWn6sEa"
 tracks = [
   { n = 1, title = "Civili", mbid = "003183c2-95a1-4eb6-88b1-84e86b1be484" },
   { n = 2, title = "Les Radis", mbid = "b5603113-0efe-4281-946d-e554ce662648" },
