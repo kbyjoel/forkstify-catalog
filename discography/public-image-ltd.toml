@@ -1,0 +1,390 @@
+format = 1
+
+[[release]]
+mbid = "a35905e6-956a-3c74-bbe5-bf41b6a72e0b"
+title = "Public Image"
+type = "single"
+date = "1978-10-13"
+tracks = [
+  { n = 1, title = "Public Image", mbid = "703642f7-5627-4d43-8c3a-e4ec5861c5c7" },
+  { n = 2, title = "The Cowboy Song", mbid = "ff26f48d-1179-488d-95e9-d5eaf1d06881" },
+]
+
+[[release]]
+mbid = "1a3d0d0c-38bd-3662-9e27-e507fc949aa6"
+title = "First Issue"
+type = "album"
+date = "1978-12-08"
+tracks = [
+  { n = 1, title = "Theme", mbid = "5f5eb4fc-94ed-4e4a-9eaa-7ff35271f2a3" },
+  { n = 2, title = "Religion I", mbid = "b5fa1318-4277-44dc-b80b-e93970f38bf0" },
+  { n = 3, title = "Religion II", mbid = "fc4b095e-b200-4ae1-a16d-1eb58006a549" },
+  { n = 4, title = "Annalisa", mbid = "e2790c4e-b20f-4178-9391-3896e054db47" },
+  { n = 5, title = "Public Image", mbid = "703642f7-5627-4d43-8c3a-e4ec5861c5c7" },
+  { n = 6, title = "Low Life", mbid = "df9a4799-3a9d-4463-a881-aff510b65efd" },
+  { n = 7, title = "Attack", mbid = "e1b05b47-a168-48e8-b8d2-6ea87066d87c" },
+  { n = 8, title = "Fodderstompf", mbid = "69b9a57b-67d8-4297-8a41-ddfc0fb3272b" },
+]
+
+[[release]]
+mbid = "49a6b265-4ff4-3847-8660-810d05f5a654"
+title = "Death Disco"
+type = "single"
+date = "1979-06-29"
+tracks = [
+  { n = 1, title = "Death Disco", mbid = "5d558c41-3d41-484c-8366-613e3b35ad2c" },
+  { n = 2, title = "No Birds Do Sing", mbid = "8acffbd1-cc3f-484b-86b0-40b02585ca1a" },
+]
+
+[[release]]
+mbid = "a96c60cc-4193-3d7f-a9ee-025128db14a5"
+title = "Memories"
+type = "single"
+date = "1979-10"
+tracks = [
+  { n = 1, title = "Memories", mbid = "fb794c2b-e734-4d02-bd1c-aad20d68218f" },
+  { n = 2, title = "Another", mbid = "bbbaea10-8179-47af-adba-dd6674e761ec" },
+]
+
+[[release]]
+mbid = "57209d3f-f3ef-34db-82a7-ad633497b784"
+title = "Metal Box"
+type = "album"
+date = "1979-11"
+spotify = "5votrp9PY49suw8xnXqyrm"
+tracks = [
+  { disc = 1, n = 1, title = "Albatross", mbid = "9e8458f5-2945-4037-994b-f3e9e526c5da" },
+  { disc = 1, n = 2, title = "Memories", mbid = "90534451-c41a-45a0-8872-7c15a1c83aeb" },
+  { disc = 1, n = 3, title = "Swan Lake", mbid = "75e7954b-1fd6-4bf9-afda-2bbb0557fa6c" },
+  { disc = 1, n = 4, title = "Poptones", mbid = "042a2378-3ca3-40b3-91f7-5b4720b17193" },
+  { disc = 1, n = 5, title = "Careering", mbid = "68a141b3-4dd3-4fcc-8e60-769087083c31" },
+  { disc = 2, n = 1, title = "Socialist", mbid = "8e24a1e3-4827-4606-9d03-a3dc63fd817d" },
+  { disc = 2, n = 2, title = "Graveyard", mbid = "f98e1a5e-3bc2-4711-906a-0b3dfbf66982" },
+  { disc = 2, n = 3, title = "The Suit", mbid = "c5b1db1e-af01-4dc6-9a9f-1902d832a1b9" },
+  { disc = 2, n = 4, title = "Bad Baby", mbid = "c202f13a-4b5f-4ade-b24b-97cc8e587bd4" },
+  { disc = 2, n = 5, title = "No Birds", mbid = "af1673be-19ca-4762-9ae0-233baf1cbad0" },
+  { disc = 2, n = 6, title = "Chant", mbid = "eecd39db-9447-47d8-adf5-84202156d2a8" },
+  { disc = 2, n = 7, title = "Radio 4", mbid = "1df33dbc-cc41-4e40-a75f-93e2f235d90d" },
+]
+
+[[release]]
+mbid = "e74cbe4a-579e-372d-8ab0-bef8023e06e9"
+title = "Flowers of Romance"
+type = "single"
+date = "1981"
+tracks = [
+  { n = 1, title = "Flowers of Romance", mbid = "50a3c975-129f-471b-bf5a-f1a873d7ec90" },
+  { n = 2, title = "Home Is Where the Heart Is", mbid = "48a71ae9-b052-4db7-982a-f5e1ce6fc4ff" },
+]
+
+[[release]]
+mbid = "25350a5f-2d80-36a4-ad87-55301f2e68b0"
+title = "The Flowers of Romance"
+type = "album"
+date = "1981-05-18"
+tracks = [
+  { n = 1, title = "Four Enclosed Walls", mbid = "bcf9cea2-80f7-4d2f-ab67-8f61fcac8b07" },
+  { n = 2, title = "Track 8", mbid = "0ab8820d-b825-4239-95e9-24faa5d7e2d6" },
+  { n = 3, title = "Phenagen", mbid = "abf52161-119e-466b-a816-870e1406025a" },
+  { n = 4, title = "Flowers of Romance", mbid = "50a3c975-129f-471b-bf5a-f1a873d7ec90" },
+  { n = 5, title = "Under the House", mbid = "098e5101-17e3-41e7-ba4e-dfaa489bd8a9" },
+  { n = 6, title = "Hymie’s Him", mbid = "b0219537-7349-4397-a2d1-8d2b2dc719f3" },
+  { n = 7, title = "Banging the Door", mbid = "c858522f-7451-453f-a7b1-1bf233abe353" },
+  { n = 8, title = "Go Back", mbid = "44d1b893-08ac-4d75-970e-9225e608ffd0" },
+  { n = 9, title = "Francis Massacre", mbid = "29a0a7eb-0123-4a31-b2e1-b140bab6b4f3" },
+]
+
+[[release]]
+mbid = "8fd30b80-1e8e-37be-aa85-47a02b2ae106"
+title = "This Is Not a Love Song"
+type = "single"
+date = "1983-09-05"
+tracks = [
+  { n = 1, title = "This Is Not a Love Song", mbid = "2504174f-437f-4954-945c-8f2569529e4f" },
+  { n = 2, title = "Blue Water", mbid = "c72638ed-6a7a-4270-97c6-3f82d0d552d7" },
+  { n = 3, title = "This Is Not a Love Song (re-remixed version)", mbid = "2a517f1c-738a-468e-9f88-09cbe573f3d9" },
+  { n = 4, title = "Public Image", mbid = "703642f7-5627-4d43-8c3a-e4ec5861c5c7" },
+]
+
+[[release]]
+mbid = "e8cc1e58-d49a-3c27-9358-18205a69a88b"
+title = "This Is What You Want… This Is What You Get"
+type = "album"
+date = "1984-07-06"
+tracks = [
+  { n = 1, title = "Bad Life", mbid = "d1629ab9-7a4b-4d7b-8e42-d689bfb84bfb" },
+  { n = 2, title = "This Is Not a Love Song", mbid = "3b36050a-e3ae-446d-8f95-c8686001680a" },
+  { n = 3, title = "Solitaire", mbid = "d8cbd54d-2031-4a8a-ad72-d467cfc283c0" },
+  { n = 4, title = "Tie Me to the Length of That", mbid = "98e9da43-d2b7-4a75-8ed8-1d9f8f0a90d1" },
+  { n = 5, title = "The Pardon", mbid = "e8de9cfb-0835-41d4-93bd-fddb0d442968" },
+  { n = 6, title = "Where Are You", mbid = "911cd058-e7ff-485d-96f8-2c114c3f38e8" },
+  { n = 7, title = "Nineteen Eighty One", mbid = "b2a925e9-40a3-4ed0-8079-d611ca6fa27f" },
+  { n = 8, title = "The Order of Death", mbid = "72b29ec9-0c1e-4e63-8faf-225632b552b8" },
+]
+
+[[release]]
+mbid = "eaf860cb-52e1-3abd-985f-e7ed847d4c8c"
+title = "Album"
+type = "album"
+date = "1985"
+spotify = "51UsBsFjLhVVTAa8xXmyI3"
+tracks = [
+  { n = 1, title = "F.F.F.", mbid = "89289960-c977-4b23-9cca-e7a0ed664208" },
+  { n = 2, title = "Rise", mbid = "6487cde0-5240-421b-b910-2bea99d313cf" },
+  { n = 3, title = "Fishing", mbid = "7c3761ea-0ac5-4650-85f7-154ff3d72cca" },
+  { n = 4, title = "Round", mbid = "f54704f9-dc18-4e06-aad6-fb2b5adce04e" },
+  { n = 5, title = "Bags", mbid = "b01af7a2-b989-4fca-8cfb-9ec1ea77fa49" },
+  { n = 6, title = "Home", mbid = "dfacf787-01d8-4069-9f43-15dc0691b8de" },
+  { n = 7, title = "Ease", mbid = "8d127d83-72d0-43c7-a1f1-28c174c54194" },
+]
+
+[[release]]
+mbid = "bff991e5-e1a7-3923-869c-9a02460224d7"
+title = "Rise"
+type = "single"
+date = "1986-01"
+tracks = [
+  { n = 1, title = "Rise", mbid = "0db2209b-392f-4f8a-9c5f-b3a93962de0d" },
+  { n = 2, title = "Rise (instrumental)", mbid = "88a3b63c-e9e0-4c10-90b3-ad132702141d" },
+]
+
+[[release]]
+mbid = "50f7180c-10f1-3a72-9bfc-2d113af5c0a5"
+title = "Home"
+type = "single"
+date = "1986-04"
+tracks = [
+  { n = 1, title = "Home", mbid = "dfacf787-01d8-4069-9f43-15dc0691b8de" },
+  { n = 2, title = "Round", mbid = "dc7974cd-29c6-4bdb-8b69-e5ce48e253d9" },
+  { n = 3, title = "Home (single version)", mbid = "a167afbf-7abe-47c8-8462-f6dcaca9e455" },
+]
+
+[[release]]
+mbid = "ccef5341-167c-3c79-babb-f600ff5a77f1"
+title = "Seattle"
+type = "single"
+date = "1987-08-10"
+tracks = [
+  { n = 1, title = "Seattle", mbid = "da205d1b-bcb2-4b99-87c2-4dcb25732ebc" },
+  { n = 2, title = "Body", mbid = "fab25e87-95b0-4cd7-b97c-382ec2ff85e2" },
+]
+
+[[release]]
+mbid = "44b06162-9766-3c6e-8697-6845ac564f4a"
+title = "Happy?"
+type = "album"
+date = "1987-09-17"
+spotify = "3caOzIcGmYfZyuXxzG8C8g"
+tracks = [
+  { n = 1, title = "Seattle", mbid = "1b42f1ab-bea8-448c-9646-a4f054f313c5" },
+  { n = 2, title = "Rules and Regulations", mbid = "a873bb60-c777-4991-b7f8-ca19457c7363" },
+  { n = 3, title = "The Body", mbid = "9f775d89-b562-44ad-9e02-096959cff83a" },
+  { n = 4, title = "Save Me", mbid = "24e65255-642b-4605-99a1-0ce0eb80084c" },
+  { n = 5, title = "Hard Times", mbid = "401d555d-03f9-45b0-acbb-58c7a93177d3" },
+  { n = 6, title = "Open and Revolving", mbid = "fc0a18b1-efa8-4e70-8599-533d3dee4316" },
+  { n = 7, title = "Angry", mbid = "aa375b6a-7b7f-4f70-be64-98ce4745c34e" },
+  { n = 8, title = "Fat Chance Hotel", mbid = "643bba26-fce7-4873-b713-e695db935521" },
+]
+
+[[release]]
+mbid = "7566dd4b-5a97-3c56-a207-6d84dfebabce"
+title = "The Body (UK & US remixes)"
+type = "single"
+date = "1987-10-31"
+tracks = [
+  { n = 1, title = "The Body (UK remix)", mbid = "c2d71760-e6cf-44e4-a176-25ef0cf0ed83" },
+  { n = 2, title = "The Body (US remix)", mbid = "bf88de17-380d-4154-83a0-0265afe1bb7a" },
+  { n = 3, title = "Angry", mbid = "4599aeb8-ddc0-4909-bc4b-87f9c6634bed" },
+]
+
+[[release]]
+mbid = "34841556-faa3-34a3-a54f-769a335fbf2b"
+title = "Disappointed"
+type = "single"
+date = "1989-04"
+tracks = [
+  { n = 1, title = "Disappointed", mbid = "9f8804af-dec3-4618-acca-38bee4f2cfbc" },
+  { n = 2, title = "Same Old Story", mbid = "19ba56d3-77ab-435d-9d7f-f8afd2276fc7" },
+]
+
+[[release]]
+mbid = "8b6dd34a-91fd-3b57-bc6d-cc660d176edb"
+title = "9"
+type = "album"
+date = "1989-05-10"
+spotify = "5dKiXhnOXCgjLdTpPXl59C"
+tracks = [
+  { n = 1, title = "Happy?", mbid = "81170155-a797-46d5-9df4-62b6b2ff530f" },
+  { n = 2, title = "Disappointed", mbid = "09d8161e-a174-44ce-b8eb-18f39c1fba55" },
+  { n = 3, title = "Warrior", mbid = "cc77dbda-694f-4f26-a045-50803a63a639" },
+  { n = 4, title = "U.S.L.S. 1", mbid = "ff18ac93-c0b3-4a7e-8818-b8a8d26ba937" },
+  { n = 5, title = "Sand Castles in the Snow", mbid = "49f0c70f-b2e7-416d-a26a-ee4d9327ece2" },
+  { n = 6, title = "Worry", mbid = "22dc26e1-7c1b-4e11-860d-df60f37566b1" },
+  { n = 7, title = "Brave New World", mbid = "0eb443c6-fa21-45b4-8587-9f134e32e987" },
+  { n = 8, title = "Like That", mbid = "ea4bebe6-01c4-4914-abed-1dd9e72d5a71" },
+  { n = 9, title = "Same Old Story", mbid = "0d6b9c33-6566-42f3-9578-8052d06c7ce4" },
+  { n = 10, title = "Armada", mbid = "c9c7168a-3de4-43c3-bfc5-9112838f4b1e" },
+]
+
+[[release]]
+mbid = "411639c0-665d-3593-b196-b45624120c60"
+title = "Warrior"
+type = "single"
+date = "1989-07-17"
+tracks = [
+  { n = 1, title = "Warrior (extended mix)", mbid = "489d899d-3e4e-4c16-8600-2a85f4cb9f43" },
+  { n = 2, title = "Warrior (instrumental mix)", mbid = "ce5da6eb-f673-495c-9235-f19bfd4a16c1" },
+]
+
+[[release]]
+mbid = "debc7476-d903-3bca-8123-d2be99510829"
+title = "Don’t Ask Me"
+type = "single"
+date = "1990-10-08"
+tracks = [
+  { n = 1, title = "Don’t Ask Me", mbid = "d504f6fb-3b80-47c1-8d21-423a8da77cfd" },
+  { n = 2, title = "Warrior (C.J. Mackintosh & Dave Dorrell mix)", mbid = "489d899d-3e4e-4c16-8600-2a85f4cb9f43" },
+  { n = 3, title = "Warrior (Dave Meegan & Stephen Hague mix)", mbid = "83c1659c-4a36-4f57-89bd-463a283e11db" },
+]
+
+[[release]]
+mbid = "3c772cc5-f5e3-4a48-a25c-30275849b380"
+title = "Cruel"
+type = "single"
+date = "1992-02"
+tracks = [
+  { n = 1, title = "Cruel", mbid = "c2120b91-b66c-427d-b6d2-0dc7fa948d66" },
+  { n = 2, title = "Love Hope", mbid = "acfb4f5d-0817-4390-9357-5f0e08b5aeaf" },
+  { n = 3, title = "Rise (live)", mbid = "d708695d-d2d6-47f3-962c-25e5f7aebeb8" },
+  { n = 4, title = "Home (live)", mbid = "c9053de7-df6a-43de-bd58-bcd49317fc0e" },
+]
+
+[[release]]
+mbid = "cf17b72b-c522-3046-a250-d1d11812e19e"
+title = "That What Is Not"
+type = "album"
+date = "1992-02-25"
+spotify = "7fZ8rr1hI2qTDiBwIlrV8A"
+tracks = [
+  { n = 1, title = "Acid Drops", mbid = "86a10fa5-5708-4813-945e-f8d79149e9f5" },
+  { n = 2, title = "Luck's Up", mbid = "e05e1125-9840-4638-b5e2-d9a4a12a0cca" },
+  { n = 3, title = "Cruel", mbid = "c2120b91-b66c-427d-b6d2-0dc7fa948d66" },
+  { n = 4, title = "God", mbid = "261a5a6e-821b-4891-a503-522a756a0256" },
+  { n = 5, title = "Covered", mbid = "e9758768-66b0-4313-a88b-2d1950696bdc" },
+  { n = 6, title = "Love Hope", mbid = "acfb4f5d-0817-4390-9357-5f0e08b5aeaf" },
+  { n = 7, title = "Unfairground", mbid = "a0774c8d-7651-48aa-b3bc-32622cde29e4" },
+  { n = 8, title = "Think Tank", mbid = "ff728145-fe74-48ea-adf9-75adeff6ba06" },
+  { n = 9, title = "Emperor", mbid = "cd9971cd-b1d4-4670-8735-f107a0045e89" },
+  { n = 10, title = "Good Things", mbid = "396affcd-feaa-4133-b433-aea650afd33b" },
+]
+
+[[release]]
+mbid = "f2225f8c-64fe-47ec-aa03-349c135eeb4e"
+title = "John Peel Session 10th December 1979"
+type = "single"
+date = "2009-01-01"
+spotify = "3y9EAU6JLVO4u2AabFMALy"
+tracks = [
+  { n = 1, title = "Poptones", mbid = "0a84b42e-c7cd-409f-97ea-cc268522cb7f" },
+  { n = 2, title = "Careering", mbid = "3618d94d-83a8-43b2-87b8-7fea9c7d8c39" },
+  { n = 3, title = "Chant", mbid = "0d1104b4-8a95-432d-8662-e21dd1b49a56" },
+]
+
+[[release]]
+mbid = "73cab416-2160-427b-905d-bf56a2a6f289"
+title = "One Drop"
+type = "ep"
+date = "2012-04-21"
+tracks = [
+  { n = 1, title = "One Drop", mbid = "f7db9ff8-b803-475e-b3f4-c1e3b2d61ba6" },
+  { n = 2, title = "I Must Be Dreaming", mbid = "a7ba1714-fb80-4c33-8cd4-15de1fe05934" },
+  { n = 3, title = "The Room I Am In", mbid = "26322807-0c2b-4f40-9fed-8fa88cba886d" },
+  { n = 4, title = "Lollipop Opera", mbid = "0e5c652d-959b-44c8-bca2-208a65a7ea74" },
+]
+
+[[release]]
+mbid = "e3593b14-57a9-4e0e-9425-72a135048a4f"
+title = "This is PiL"
+type = "album"
+date = "2012-05-28"
+tracks = [
+  { n = 1, title = "This is PiL", mbid = "5eadc95f-dc9f-458b-b0ed-56b0d64337fd" },
+  { n = 2, title = "One Drop", mbid = "e829fcbb-a31d-45e9-9f37-081286ca80f5" },
+  { n = 3, title = "Deeper Water", mbid = "a2940c70-0112-4bd4-acb5-f5bd873b9d02" },
+  { n = 4, title = "Terra-Gate", mbid = "a8ccf688-2ead-470f-8903-535c2413d4fc" },
+  { n = 5, title = "Human", mbid = "2d71b975-0d09-4e89-82ff-8360a1efa23d" },
+  { n = 6, title = "i Must Be Dreaming", mbid = "a2fed400-b15b-46f3-9b04-60e5322067c9" },
+  { n = 7, title = "it Said That", mbid = "ed4ee7d0-36e4-4ade-8485-a585d839dee6" },
+  { n = 8, title = "The Room i Am iN", mbid = "88951899-73fa-4584-ab78-1cde1e757947" },
+  { n = 9, title = "Lollipop Opera", mbid = "3df67270-6122-4a24-9a73-f1ccdf433b96" },
+  { n = 10, title = "Fool", mbid = "fc8e5f65-1f25-4bbb-ab04-e123dd330f8e" },
+  { n = 11, title = "Reggie Song", mbid = "77194d21-9775-42b7-8576-8102c1f80e29" },
+  { n = 12, title = "Out of the Woods", mbid = "c4600b3b-ee38-4e32-b98e-418cc1b638ed" },
+]
+
+[[release]]
+mbid = "0279f195-ce61-4b7b-b3ac-6071f50c05ae"
+title = "Reggie Song / Out of the Woods"
+type = "single"
+date = "2012-10-01"
+tracks = [
+  { n = 1, title = "Reggie Song", mbid = "09dae4a8-f57b-4510-8b4d-f06a33345cc1" },
+  { n = 2, title = "Out of the Woods", mbid = "9d40ad6b-2f86-4142-8147-a42abdee82f3" },
+  { n = 3, title = "Psychopath (live from NYC 2010)", mbid = "fac93386-c34a-48d7-b3d3-4ad80701f11d" },
+  { n = 4, title = "USLS1 (live from NYC 2010)", mbid = "2aff30b5-be72-4957-8757-91336372bbb9" },
+  { n = 5, title = "Warrior (live from NYC 2010)", mbid = "1e21a2ea-f3c4-4d23-a371-b8a8132cddec" },
+  { n = 6, title = "4 Enclosed Walls (live from NYC 2010)", mbid = "3020700d-cfa9-4d41-84f7-b52c439b3222" },
+  { n = 7, title = "Disappointed (live from NYC 2010)", mbid = "55e0ab75-c2d0-4b91-b83b-551f9e4f4f54" },
+  { n = 8, title = "Reggie Song", mbid = "f538baf7-a227-4d1c-b92f-3273e5565b6a" },
+]
+
+[[release]]
+mbid = "edcb81d2-327c-40f0-8c65-1d4cd06bc2be"
+title = "What the World Needs Now…"
+type = "album"
+date = "2015-09-02"
+tracks = [
+  { n = 1, title = "Double Trouble", mbid = "fa512c01-9313-4d3b-9fcc-1a877d8a0aeb" },
+  { n = 2, title = "Know Now", mbid = "e1f96fe0-08d9-42f4-9e19-25ff2a5e318a" },
+  { n = 3, title = "Bettie Page", mbid = "b9b17bad-48a9-44ca-998c-c1253954f1ed" },
+  { n = 4, title = "C’est la vie", mbid = "f0dd173e-164f-4b3c-8c88-01d9692c0cd6" },
+  { n = 5, title = "Spice of Choice", mbid = "2bfcd0f2-9416-4a67-93bd-16dfc02daf11" },
+  { n = 6, title = "The One", mbid = "aa0ff70e-abe9-43d5-ab2d-485ac0c4b896" },
+  { n = 7, title = "Big Blue Sky", mbid = "10e8a105-9f13-4924-b391-18b073845515" },
+  { n = 8, title = "Whole Life Time", mbid = "b919f7fa-4bc7-46d8-ba74-6afaf42d24af" },
+  { n = 9, title = "I’m Not Satisfied", mbid = "50caa17f-dc4d-4b49-bdc0-8bae6795dd92" },
+  { n = 10, title = "Corporate", mbid = "843dc6bd-98f7-45ff-80a7-79db98bc632e" },
+  { n = 11, title = "Shoom", mbid = "26770359-96fc-44e0-b806-8224627a9c1e" },
+  { n = 12, title = "Turkey Tits", mbid = "906ca75e-059e-4553-b4a3-545f83f0795c" },
+]
+
+[[release]]
+mbid = "69a860ef-bbe4-497b-99ea-35d19681d99b"
+title = "Hawaii"
+type = "single"
+date = "2023-01-09"
+tracks = [
+  { n = 1, title = "Hawaii", mbid = "f1b6fd50-f3ce-47ff-b75c-d8a617208276" },
+]
+
+[[release]]
+mbid = "af42af7d-a676-44d1-adbd-098a061783b3"
+title = "End of World"
+type = "album"
+date = "2023-08-11"
+spotify = "5P7qtegvoQBNRVnooNCdoI"
+tracks = [
+  { n = 1, title = "Penge", mbid = "b42f362c-e2fc-44b2-9022-416975cd371e" },
+  { n = 2, title = "End of the World", mbid = "a24c4d9c-da48-4012-bd7d-7e260a65488c" },
+  { n = 3, title = "Car Chase", mbid = "2e34c2f4-3196-4c2d-ba39-eda2f52ebfdb" },
+  { n = 4, title = "Being Stupid Again", mbid = "64e30b4c-1734-4e46-901c-4c00b3fa4a32" },
+  { n = 5, title = "Walls", mbid = "574db5e0-4a61-4d18-b5a0-5b9786f448e0" },
+  { n = 6, title = "Pretty Awful", mbid = "6d283d7b-14e9-48b0-8a7e-4ce3ac671b3b" },
+  { n = 7, title = "Strange", mbid = "babca159-bff0-4ddf-87b5-ff3810641d8a" },
+  { n = 8, title = "Down on the Clown", mbid = "11b8547f-f3d6-4c46-ba59-082cb692ad60" },
+  { n = 9, title = "Dirty Murky Delight", mbid = "4b0b8ab5-f740-49b6-8ed9-d624ec6edefc" },
+  { n = 10, title = "The Do That", mbid = "c63a480e-55d9-4391-bf6f-6b22784e2078" },
+  { n = 11, title = "L F C F", mbid = "f0bb3a56-5367-41a2-bf9f-16e6f228929a" },
+  { n = 12, title = "North West Passage", mbid = "dfb4f054-d91a-4037-9b5a-432d38f7c799" },
+  { n = 13, title = "Hawaii", mbid = "f1b6fd50-f3ce-47ff-b75c-d8a617208276" },
+]
