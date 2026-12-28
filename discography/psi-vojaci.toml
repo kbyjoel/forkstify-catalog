@@ -99,6 +99,29 @@ tracks = [
 ]
 
 [[release]]
+mbid = "c47dc2fd-322f-3fe3-b03e-ed07fd575d29"
+title = "Národ psích vojáků"
+type = "album"
+date = "1996"
+by_hand = true
+tracks = [
+  { n = 1, title = "Russian mystic pop op. IV.", mbid = "a822d731-6a79-4f25-bd5f-550beffd8473" },
+  { n = 2, title = "Protínání", mbid = "f010a9d9-cf01-4fad-af23-94ebbd8db0b6" },
+  { n = 3, title = "Černý sedlo", mbid = "3dd095ab-12b0-4396-ab88-098bfe144246" },
+  { n = 4, title = "Chce se mi spát", mbid = "72aa941a-3cb9-4407-984b-9550a949ebb7" },
+  { n = 5, title = "Žiletky", mbid = "5d571263-c120-4d58-bce5-e43774e07211" },
+  { n = 6, title = "Žiju", mbid = "7d2125ef-fb59-457d-9a64-6950e7c7db7d" },
+  { n = 7, title = "Thunblues", mbid = "41cb2597-49a3-477f-9288-d53a1564a995" },
+  { n = 8, title = "Marilyn Monroe", mbid = "91802a64-79b8-412c-94ce-7f81fa3263d6" },
+  { n = 9, title = "Hospoda", mbid = "84ee71a1-9af7-47f6-9be9-1cd554edd17f" },
+  { n = 10, title = "I'm lucky", mbid = "7ff49a27-9af6-458b-a582-e3697f38214f" },
+  { n = 11, title = "Kruhy", mbid = "4dab6724-98d9-4c74-a378-e55b1dbd18a4" },
+  { n = 12, title = "Nebe je zatažený", mbid = "679677f1-4091-41f0-893e-6e816f6fcffe" },
+  { n = 13, title = "Sbohem a řetěz", mbid = "fc7627ca-e6cb-4572-82c1-5ebb8a0aad21" },
+  { n = 14, title = "Psí vojáci", mbid = "bc42ca59-3efe-40c0-88e4-cf0b05b9ce44" },
+]
+
+[[release]]
 mbid = "ed6feafd-548c-3ec2-a90a-d5f330d8075d"
 title = "Hořící holubi"
 type = "album"
