@@ -10,3 +10,5 @@ last = "2026-12-22"
 [tops."That's My People"]
 plays = 1.0
 last = "2026-10-10"
+liked = true
+albums = ["Suprême NTM"]

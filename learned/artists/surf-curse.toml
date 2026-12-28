@@ -1,12 +1,42 @@
 plays = 1.9198382235751414
 last = "2026-10-19"
 weight = 1.0
+unliked = true
 added = true
+starts = 1
 
 [tops.Disco]
 plays = 1.0
 last = "2026-09-27"
 
+[tops.Freaks]
+liked = true
+albums = ["Buds"]
+
 [tops."Lost Honor"]
 plays = 1.0
 last = "2026-10-19"
+
+[links.ekkstacy]
+strength = 4
+how = "similar"
+why = ["Fast, reverbed guitars and lo-fi post-punk drive under lonely, youthful melodies."]
+added_on = "2026-12-28"
+
+[links.mac-demarco]
+strength = 3
+how = "similar"
+why = ["Wobbly, clean guitars and homemade 2010s indie with a wistful slacker mood."]
+added_on = "2026-12-28"
+
+[links.the-strokes]
+strength = 3
+how = "influence"
+why = ["Tight, interlocking guitars and terse garage-rock hooks over driving, straight drums."]
+added_on = "2026-12-28"
+
+[links.weezer]
+strength = 3
+how = "influence"
+why = ["Awkward teenage heartache turned into crunchy, singalong power-pop choruses."]
+added_on = "2026-12-28"

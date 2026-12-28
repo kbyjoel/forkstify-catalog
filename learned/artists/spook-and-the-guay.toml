@@ -16,3 +16,15 @@ last = "2026-11-10"
 plays = 3.6314157619218235
 last = "2026-11-10"
 liked = true
+
+[albums."Vida sonora"]
+liked = true
+liked_on = "2026-12-28"
+
+[links.improvisators-dub]
+strength = 3
+added_on = "2026-12-28"
+
+[links.zebda]
+strength = 3
+added_on = "2026-12-28"
