@@ -106,6 +106,7 @@ mbid = "698ab6b3-89a6-368f-b03b-865a5537e009"
 title = "Fleur de yeux"
 type = "album"
 date = "1993-10-15"
+spotify = "0UaC5GlxvXe50MvkzbssQG"
 tracks = [
   { n = 1, title = "Dame !", mbid = "dfa539b5-0423-45aa-8173-eaff98533d06" },
   { n = 2, title = "Les Papiers", mbid = "c8e939af-234f-42b0-89e4-59ff116bb8a6" },
