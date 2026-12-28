@@ -1,0 +1,421 @@
+format = 1
+
+[[release]]
+mbid = "78c8556a-f955-3e5b-8d4e-f12a6fa7728d"
+title = "Andělové z nebe"
+type = "album"
+date = "2001-09-01"
+tracks = [
+  { n = 1, title = "Cestou do Jenkovic", mbid = "d97c6151-551e-4e03-93b5-4e4af4aebf74" },
+  { n = 2, title = "Dnes v noci nad světy", mbid = "890459c9-4fd7-427c-aab8-16fbaeeeaadd" },
+  { n = 3, title = "Sedím tiše", mbid = "ffc3e6bd-5670-4994-a257-129951cee1cb" },
+  { n = 4, title = "Co mě to bolí", mbid = "0f0a8c41-0bff-4a94-9063-9a1d6337db9b" },
+  { n = 5, title = "Autobus", mbid = "2276855d-7b3a-4803-a78b-39bdd2d40f1b" },
+  { n = 6, title = "Svítí slunko, svítí", mbid = "f15197a3-e8c7-445f-8776-e265aa676d0a" },
+  { n = 7, title = "Bíla hlína", mbid = "828d2020-af61-497e-ba0e-6173f7529907" },
+  { n = 8, title = "Ráno", mbid = "3dc76bd4-b3fc-4dac-b12a-50c50523edba" },
+  { n = 9, title = "Do Afriky", mbid = "325cb532-2991-479b-8ead-3658cdb36927" },
+  { n = 10, title = "Stojí kámen, stojí", mbid = "f5a35885-5590-49a3-8c1f-971c0b3f6463" },
+  { n = 11, title = "Nahoru, dolu", mbid = "8df3ab78-a25a-4027-93ab-4a98bf62421b" },
+  { n = 12, title = "Leden, je leden", mbid = "480a9f1b-30ca-451b-9fc2-0b6854f5c9d2" },
+  { n = 13, title = "Lišák", mbid = "bd6c0b8e-773d-4d6b-8dc4-a188e835eb42" },
+  { n = 14, title = "Jednou to pomine", mbid = "c026aded-d0fa-4065-a88b-029b253d401e" },
+  { n = 15, title = "Tracyho tygr", mbid = "7f725495-e5a3-447c-a798-6d02f51e0f02" },
+  { n = 16, title = "Andělové z nebe", mbid = "ff6721a1-7000-4ebd-915b-9e97f69aeb38" },
+]
+
+[[release]]
+mbid = "7f4072c9-9e84-3e46-a737-95b57a61b6fd"
+title = "… při mně stůj"
+type = "album"
+date = "2003-04-18"
+tracks = [
+  { n = 1, title = "Jedem", mbid = "0a92625c-ccdc-43a5-82cd-60a36a47ace1" },
+  { n = 2, title = "Žlutý gladioly", mbid = "716de470-f860-412b-a852-4766fe20d614" },
+  { n = 3, title = "Oh, madame", mbid = "9a995df7-be0d-4627-9157-4bcd1748a661" },
+  { n = 4, title = "Mikuláš", mbid = "3eb00309-3e80-4cd4-828f-e5347e581ab0" },
+  { n = 5, title = "Studený nohy", mbid = "9a1bdd39-5da0-48c0-a7fc-500c1c793e20" },
+  { n = 6, title = "Půjdu, kam chci", mbid = "54db2d84-ea6c-4ab7-908a-4d4e31516578" },
+  { n = 7, title = "Větře můj", mbid = "23e166c8-d9fd-4eba-9b29-94830967578d" },
+  { n = 8, title = "Krahujci", mbid = "88562fd3-caa0-4cc3-aca9-b41b4e9f9b88" },
+  { n = 9, title = "Na koníčka vyskočím", mbid = "607da881-0164-434d-9c44-926d4a49630a" },
+  { n = 10, title = "Orel", mbid = "2ea03d3f-8bae-4ab1-a3d1-888e9605b6ef" },
+  { n = 11, title = "Bremen", mbid = "cd1e28f3-389a-4a32-8506-12ddfa142211" },
+  { n = 12, title = "Tam, pod Ještědem", mbid = "eb46a28a-cd06-4959-8445-26ecea0e34c8" },
+  { n = 13, title = "Až kočka zapřede", mbid = "02d4b7b8-3f38-4448-a5b2-a05e5eddaef6" },
+  { n = 14, title = "Polož mě", mbid = "6a50e69e-3114-45bb-b558-6eb9d5827181" },
+  { n = 15, title = "Zvony", mbid = "248230ab-cc60-4233-a4ef-60548889e4b8" },
+  { n = 16, title = "Ať není mi líto", mbid = "26c54518-f91d-4b52-8753-d3d92b9804d2" },
+]
+
+[[release]]
+mbid = "0fbc63ab-faba-3055-a3d7-3712d5ec7086"
+title = "V hoře"
+type = "album"
+date = "2005-04-10"
+tracks = [
+  { n = 1, title = "Dědek s cibulí", mbid = "96d09c1e-91e9-4bc3-8c79-75475e957c70" },
+  { n = 2, title = "Nebe-peklo-ráj", mbid = "c3bc982f-d89b-4cd1-a86b-6ba317c625e2" },
+  { n = 3, title = "Bylo nebylo", mbid = "b0d2c7c9-9aa7-411e-b6ec-9de09d7db56e" },
+  { n = 4, title = "Sněží", mbid = "3d81ea7b-582d-4c0f-acf9-c6c26708240b" },
+  { n = 5, title = "Blondýnka", mbid = "85286b2b-dc66-45d7-b329-9f64076d27f4" },
+  { n = 6, title = "Pandora", mbid = "91c5d7d2-9e08-42a0-8d5d-ec4b4c84e94b" },
+  { n = 7, title = "De Nîmes", mbid = "62884e77-db27-4f64-9d4b-40232629fe64" },
+  { n = 8, title = "V hoře", mbid = "5c4d25fe-92a5-4b33-9a6c-4a5cc311a63e" },
+  { n = 9, title = "Una cartolina (pohlednice)", mbid = "6c353b02-25da-4288-abf8-ee4a47a0df65" },
+  { n = 10, title = "Teď, když spíš", mbid = "0c690ddc-3e28-4b8f-96f7-6d028fd0ae1b" },
+  { n = 11, title = "Plachta - Парус", mbid = "2fd2ea96-bde4-43f2-b373-d1391e845838" },
+  { n = 12, title = "Papierosy", mbid = "6896feea-c64c-46a7-b0cd-cf8af09059a0" },
+  { n = 13, title = "Vojáček z cínové lodi", mbid = "19947d05-535a-44d2-bd50-166be079586f" },
+  { n = 14, title = "Čutora", mbid = "2a8d0f67-15d9-493d-90bf-45cb0ba28d82" },
+  { n = 15, title = "Mulhouse", mbid = "5fedc352-635c-4476-90d6-502f6eec3d14" },
+  { n = 16, title = "Na sever (Forde)", mbid = "2835421c-6614-4fa5-bf20-b898ff3e5253" },
+  { n = 17, title = "Zahrály housličky", mbid = "9f1cbfb5-f7e5-494e-a81b-cdeb045bb41a" },
+  { n = 18, title = "Vše je jedním", mbid = "f6478c6e-3aac-4ab5-87e3-5ff7f10ff601" },
+  { n = 19, title = "Zas oči moje", mbid = "c3fe273a-ff62-418c-be24-2ff0e8d3767c" },
+  { n = 20, title = "Tuti-boty-ré", mbid = "1948fd1b-91dc-4e2b-817b-c2997248f7cd" },
+  { n = 21, title = "David", mbid = "35403792-233c-4796-8da0-41bcf5266ff5" },
+]
+
+[[release]]
+mbid = "8088e2a9-b20f-3d6e-900f-1c356c49adeb"
+title = "V salonu barokních dam"
+type = "album"
+date = "2007"
+tracks = [
+  { n = 1, title = "Zářivý prostor", mbid = "6d7b873a-5a3a-47e4-bcb1-b65729ba1498" },
+  { n = 2, title = "V salonu barokních dam", mbid = "aaaeec06-08c5-4f1e-956f-086b72b64a34" },
+  { n = 3, title = "Vařič a mapa", mbid = "17b7d4f3-2d6a-4e92-b31a-cd129070711b" },
+  { n = 4, title = "Můj počerný anděli", mbid = "6d643bac-2d3e-4951-8531-d0f7e6c2c888" },
+  { n = 5, title = "Moře pod Smyrnou", mbid = "0857e9c1-1e38-438a-b354-709ca7f970bc" },
+  { n = 6, title = "Něžně a mistrně", mbid = "66a50e15-1d05-4f0d-801a-2930d34541ac" },
+  { n = 7, title = "Za obzor", mbid = "1325fc66-b6c0-418b-a763-41cd59725fbc" },
+  { n = 8, title = "Písně kosmické", mbid = "2001ca3f-b8e9-4b8c-b889-0de057b0ed2f" },
+  { n = 9, title = "Dopis Taťáně", mbid = "507fcde7-3233-4c87-9cf9-b0fa04206e03" },
+  { n = 10, title = "Kráčím", mbid = "f28c085e-f4bc-44e1-b078-6fe3b6c49beb" },
+  { n = 11, title = "Celé noci tě volám", mbid = "7cccfd72-4f32-4a3e-8dfc-fad250f0bc6e" },
+  { n = 12, title = "Na stolku u hodin", mbid = "8adfb894-4175-4bf1-87cf-2ea7106feaf4" },
+  { n = 13, title = "Pevný úder", mbid = "53bbec12-f018-4566-9182-120d579e78c5" },
+  { n = 14, title = "Ma phuč mandar", mbid = "17e8ce50-91d9-42ee-82db-82a315fa7e6d" },
+]
+
+[[release]]
+mbid = "7c8a79aa-4487-4d95-9a2d-7d86fd169e9e"
+title = "Miluju vás"
+type = "album"
+date = "2010"
+tracks = [
+  { n = 1, title = "Na sudá a na lichá", mbid = "721d84bf-7149-498e-845c-dbe2c07560e3" },
+  { n = 2, title = "Prostři stůl", mbid = "2da72209-ef25-4f48-8716-b0ff10ebae68" },
+  { n = 3, title = "Rixum pix", mbid = "ff87306f-ad61-4407-9c7b-4585508d2713" },
+  { n = 4, title = "Jako zázrakem spíš", mbid = "246fb7c0-3eeb-40e0-9f4e-612da4b7b478" },
+  { n = 5, title = "Du du du", mbid = "799c2015-5332-4f42-9792-1b7178098a41" },
+  { n = 6, title = "Ještě poseď, starej brachu", mbid = "acaf0034-d538-464c-af3a-cf9ce8165e7f" },
+  { n = 7, title = "Až půjdu po úbočí", mbid = "d5d15988-0721-4eaa-84c6-172bfaef1c9f" },
+  { n = 8, title = "Ale že musím", mbid = "b5ce3f50-70ec-41fd-a523-7c31d796ed9c" },
+  { n = 9, title = "Chci oplakat to dobře", mbid = "f8e1323b-34d7-4db5-9882-ab76aa8f10f3" },
+  { n = 10, title = "Čokoláda", mbid = "3f50e870-70a0-40da-8dcb-9bb2a346b4c9" },
+  { n = 11, title = "Když zaduly žestě", mbid = "cd7e579b-11be-438c-b927-125caebdf9ce" },
+  { n = 12, title = "Na Dříň", mbid = "b6e096d1-70c8-486c-9a0f-2a9120466dad" },
+  { n = 13, title = "Ocelový břit", mbid = "b60d192e-2a8d-4360-a25b-91dec5d81da7" },
+  { n = 14, title = "Už břízy zlátnou", mbid = "f5333b7d-fce9-4354-9bd4-382bc419492e" },
+  { n = 15, title = "Křídlovky", mbid = "e4290163-562a-402c-8e88-8421dcec86a9" },
+  { n = 16, title = "Do mandorly", mbid = "bbf2d7c3-89ca-4d8f-8068-3ce0006142be" },
+  { n = 17, title = "Miluju vás", mbid = "30718e6c-e749-40e3-b70a-2d79069d4dc8" },
+]
+
+[[release]]
+mbid = "cb649728-47ae-4a1a-a8ff-83a3fe1c602b"
+title = "Ocelový město"
+type = "album"
+date = "2012-09-01"
+tracks = [
+  { n = 1, title = "Až hory se převalí", mbid = "aa07fc23-c1ca-45dc-a4e1-003aed50a70e" },
+  { n = 2, title = "Lvi ještě spí", mbid = "a41378e2-ba8f-4de6-90b2-b31f321fcb80" },
+  { n = 3, title = "Jsou", mbid = "717c7fc0-ea36-45fb-a169-17b03e844065" },
+  { n = 4, title = "O polednách", mbid = "a633c2da-98fc-4809-abed-caa4975bc5d6" },
+  { n = 5, title = "Do mandorly", mbid = "584cf465-05d9-46a8-93fd-9a3131ed980b" },
+  { n = 6, title = "Smrky", mbid = "d687c0da-e174-4eef-bcfd-a9f9bf0719e9" },
+  { n = 7, title = "Odyssea", mbid = "56c583a8-a95c-41c5-a617-134ad02dfc2f" },
+  { n = 8, title = "Žalm 22", mbid = "f3289608-18e8-4b23-a28b-5913f64c483d" },
+  { n = 9, title = "Ocelový město", mbid = "edc978a9-23e0-40f7-b1bd-6aab3dbb2112" },
+  { n = 10, title = "Jsem vlk", mbid = "b9eed367-7ad2-4ac3-99b6-4a9a2173b918" },
+  { n = 11, title = "Střípky vitráží", mbid = "df94d61c-4b1e-4427-b0df-9b163be46abe" },
+  { n = 12, title = "Hördöm", mbid = "c9f2235c-7fdf-48df-9c60-c08766753912" },
+  { n = 13, title = "Bože, Ty víš", mbid = "fb5d45cf-9790-4e17-a863-ef4041c9574e" },
+  { n = 14, title = "Mulanje wanga", mbid = "cb579055-1d54-4f5d-966e-6f563777226f" },
+  { n = 15, title = "Květy protěží", mbid = "dcc98871-5517-4013-9199-e43241b2a527" },
+  { n = 16, title = "Vrána k vráně", mbid = "9c4adeae-63e5-4fba-82f7-55802c3242ae" },
+  { n = 17, title = "Lodivod", mbid = "8ed4b724-0037-457d-8352-16cd724d319a" },
+]
+
+[[release]]
+mbid = "6157e976-5a2b-4533-a44a-e67d75c39798"
+title = "Gaia"
+type = "album"
+date = "2014-03-07"
+tracks = [
+  { n = 1, title = "Gaia", mbid = "840d31a3-61ed-4e5b-9273-a840434745a4" },
+  { n = 2, title = "Nomádský stan", mbid = "218d9dfa-cab5-45d4-a329-8a22e5a68e3d" },
+  { n = 3, title = "Tulák po hvězdách", mbid = "bce9a104-75f9-4d6b-9101-993c3c79cd24" },
+  { n = 4, title = "Skalák", mbid = "60149b23-095a-415c-86a2-34ed9db04bf2" },
+  { n = 5, title = "Tenhle svět není jen pro silný", mbid = "fcc6cab7-46c0-4a9a-a9af-057f446a4451" },
+  { n = 6, title = "Babylónská věž", mbid = "8c2d88a0-e177-405e-a837-9b2949f35e0f" },
+  { n = 7, title = "Duhový drak", mbid = "3ec74d25-3db2-47ef-a84d-75c29e70c0c1" },
+  { n = 8, title = "Amulet", mbid = "b4471a7d-7bc3-4766-b2d4-c606293a701a" },
+  { n = 9, title = "Poslední cestující", mbid = "6cb84675-3522-4731-a3f0-620973700877" },
+  { n = 10, title = "Panna Orleánská", mbid = "be95a0b5-2b1d-48e1-a97c-4177af3cabe9" },
+  { n = 11, title = "Ptáče", mbid = "4a833969-74c0-41fe-966e-45ef7859f03f" },
+  { n = 12, title = "Tenkrát v ráji", mbid = "7187447d-cd6a-400d-997c-3858b14cee57" },
+]
+
+[[release]]
+mbid = "9aa48ef6-9c5e-42b0-9105-96d2ec7526dc"
+title = "Marathon, příběh běžce"
+type = "album"
+date = "2015-08-05"
+tracks = [
+  { n = 1, title = "Marathon", mbid = "896b042d-5bc5-43ef-b052-0beb3c50270a" },
+  { n = 2, title = "Jeannine", mbid = "04c9e345-0d2b-4dfd-a2f7-bb4fd218c68d" },
+  { n = 3, title = "Bloody Joe", mbid = "0d0f348e-2627-4010-a23e-2fd8f4f2a93e" },
+  { n = 4, title = "Matka", mbid = "e68011b6-4f8f-4cf9-a6e5-592a0b333f59" },
+  { n = 5, title = "Verbují chlapce", mbid = "6563b8e2-16a5-4e06-826a-87b39000c8a2" },
+  { n = 6, title = "Josefína", mbid = "0d0e4e88-5120-422c-a67d-afa896cff41a" },
+  { n = 7, title = "La finestra", mbid = "afe55831-3f18-416a-982e-7d7d023ca392" },
+  { n = 8, title = "Šípková růže", mbid = "d9046610-680b-4f39-8a4d-d060e6c9c549" },
+  { n = 9, title = "Král vysílá svoje vojsko", mbid = "ef9ed262-c425-47d9-a452-3d07b52201c9" },
+  { n = 10, title = "Wounded knee", mbid = "24565e28-7e74-4966-a488-ce092776306a" },
+  { n = 11, title = "Madeleine", mbid = "7f5e4a55-4161-49c8-92e9-cd1807758172" },
+  { n = 12, title = "Miguelito", mbid = "e0618f90-f5df-4394-bab5-1dd9ce01270a" },
+  { n = 13, title = "Mamayev kurgarn", mbid = "5cec816e-a22c-43c7-8fe9-badd3d476a3c" },
+  { n = 14, title = "Der Hupfertrauermarsch", mbid = "af074c3c-62b4-47f9-a326-126549dea07c" },
+  { n = 15, title = "Grétka", mbid = "02619a13-b4e6-4a1e-a583-d3a0d3f8e3d2" },
+  { n = 16, title = "Láska v čase soumraku", mbid = "0c384004-5e55-4ca3-89dd-432c2764a8a1" },
+  { n = 17, title = "Prolog", mbid = "5de9c12f-3dbf-4883-b5ce-9d08157e44d9" },
+  { n = 18, title = "Bitva u Marathonu", mbid = "15dc67a8-d0db-461f-849c-c9f6b80e4808" },
+  { n = 19, title = "Intermezzo 1", mbid = "9f5e140a-eaf2-4b01-9ecc-ccd5f36a365e" },
+  { n = 20, title = "Jana z Arcu", mbid = "73b6b43b-ecde-4c88-9dba-557360288e60" },
+  { n = 21, title = "Intermezzo 2", mbid = "dfb75f03-37e2-4fb3-b298-85b82ce58bad" },
+  { n = 22, title = "Bloody Joe", mbid = "d62b5c95-b397-416f-b729-6c4bd9082415" },
+  { n = 23, title = "Intermezzo 3", mbid = "a965a3d6-885c-45bf-904d-760ff593598a" },
+  { n = 24, title = "Matka", mbid = "d7401f41-7b75-4acb-ab1e-780379bf7f49" },
+  { n = 25, title = "Intermezzo 4", mbid = "cec49e2f-8ec8-470d-879d-01cd590acd8a" },
+  { n = 26, title = "Doktor Krysa", mbid = "0451969b-fe74-45bf-b1b9-d23a2a2b0be9" },
+  { n = 27, title = "Intermezzo 5", mbid = "fa57d0bd-81e3-4250-903b-d6e7e7be59d1" },
+  { n = 28, title = "Anito, má lásko", mbid = "bc63ced3-f828-4847-9b09-a49a0c36f7ee" },
+  { n = 29, title = "Intermezzo 6", mbid = "6805f127-3b92-40f4-bea2-63d9d0b19e05" },
+  { n = 30, title = "Black Arrow", mbid = "d0e8ba72-7453-436f-99fd-5ab0fc7e6c4e" },
+  { n = 31, title = "Intermezzo 7", mbid = "22248b6a-376b-4a83-9f97-569dfc8687cc" },
+  { n = 32, title = "Madeleine", mbid = "59132be6-6d3b-425a-bed3-5c10f3a4eb9e" },
+  { n = 33, title = "Intermezzo 8", mbid = "3d146d17-a971-48ff-a734-957bb0bcf850" },
+  { n = 34, title = "Miguelito", mbid = "b01d0617-33a8-4096-8680-83bfa7f20c41" },
+  { n = 35, title = "Intermezzo 9", mbid = "8be2cdaa-37b4-49ae-9613-078275be2ca2" },
+  { n = 36, title = "Blecha", mbid = "08df625c-460c-48d2-a5d1-91fcacfd79a4" },
+  { n = 37, title = "Epilog", mbid = "48dcd0d5-2601-42e5-9bf5-408586143334" },
+]
+
+[[release]]
+mbid = "dd8c7416-7feb-4c5c-bc21-306ee44aa93d"
+title = "Tenkrát v ráji"
+type = "album"
+date = "2016-10-05"
+tracks = [
+  { n = 1, title = "Nad skalami", mbid = "7161a63f-411f-4997-9d5c-cecfc3aba8f3" },
+  { n = 2, title = "Stín orlice", mbid = "2510a7dc-150d-45c7-abd0-053d09089ff9" },
+  { n = 3, title = "Komu srdce tluče v synkopách", mbid = "3c110d2e-0af0-48ba-aee4-9bc14f5ddab1" },
+  { n = 4, title = "Zvuky ticha", mbid = "3cb12b04-e782-4926-b35b-677575a2bfde" },
+  { n = 5, title = "Poslední cesta", mbid = "2dbe8e41-e66e-4694-b995-53cf4f5d11b6" },
+  { n = 6, title = "Dívka v jezeře", mbid = "d7837d3b-1e6f-4b2b-b270-769499939b4d" },
+  { n = 7, title = "Útěk lesem", mbid = "08a29ea1-f2dc-4c67-b4dc-f24037950a29" },
+  { n = 8, title = "Pád", mbid = "0e6e3252-845e-4770-bde4-78f5b6c43f1f" },
+  { n = 9, title = "Pojď, děvče, blíž", mbid = "144f086d-fe16-440f-b63a-b43d9b1fd1d2" },
+  { n = 10, title = "Záblesk vzpomínky", mbid = "a2ca151c-41c3-487b-b15b-1098ed1cca9c" },
+  { n = 11, title = "Trosky domu č. 26", mbid = "818e920f-7a94-44c1-ba6a-1af18e8d4cbc" },
+  { n = 12, title = "Tam v naší aleji", mbid = "1006139b-b349-4074-b60c-f806bf0a32b5" },
+  { n = 13, title = "Silueta v mlze", mbid = "dbb586bb-38ad-4494-b3e1-bae4adb5e574" },
+  { n = 14, title = "Loučení", mbid = "4ded68c8-3494-4f5f-8249-292f6e66bcc3" },
+  { n = 15, title = "Terezín", mbid = "e7e19064-7173-4731-aaa1-178317fb4cfb" },
+  { n = 16, title = "Vlastina věž", mbid = "769aa5d2-5fa9-415a-b326-9bfc50d84805" },
+  { n = 17, title = "Tenkrát v ráji", mbid = "1858b62e-08b5-4108-b2ac-4b7847d1f763" },
+]
+
+[[release]]
+mbid = "af87ff5e-005d-427f-8788-2b988626c9fd"
+title = "Studna v poušti"
+type = "album"
+date = "2017-09-27"
+tracks = [
+  { n = 1, title = "Studna v poušti", mbid = "6bba85bb-7c40-4b36-867a-46545b59c6da" },
+  { n = 2, title = "Ježíš byl taky chudej", mbid = "c918165a-fd0e-4256-a61e-bcaabea5683b" },
+  { n = 3, title = "Honzíček", mbid = "e007546f-5ef9-4ff8-b784-443e818874ae" },
+  { n = 4, title = "Ej, dej nám, dobrý Bože", mbid = "c2dcd81d-e350-41a4-aaef-82ef5841ea92" },
+  { n = 5, title = "Jako ten strom", mbid = "6a6e0289-1b27-4a4e-8843-0c3fa9691ef3" },
+  { n = 6, title = "Hoši, hola", mbid = "3035f355-375e-4159-bc14-3c0e3fe48b06" },
+  { n = 7, title = "Josefovi", mbid = "c11e2397-a598-4e60-a338-b7abf21f3b3d" },
+  { n = 8, title = "Putovali tři králové", mbid = "fedb1628-6d86-4b3e-95c1-756447774ca2" },
+  { n = 9, title = "Madona a Botticelli", mbid = "9e91909b-999d-4e60-9f4f-8451146ad232" },
+  { n = 10, title = "Mates", mbid = "2779e9a2-217b-4d97-aace-fc258672825b" },
+  { n = 11, title = "Až budeš pyšný tát, člověče", mbid = "677b8540-94e8-4ae5-ad10-5968916099a3" },
+  { n = 12, title = "A hlavně na činel", mbid = "d1c11180-d052-4973-aece-c16c88ad8c51" },
+  { n = 13, title = "Pro Marii", mbid = "1f233542-8ea5-4b35-ba9d-a4886b53061e" },
+  { n = 14, title = "S vánočním časem", mbid = "9451f738-e817-4e61-abd3-63531bb3ccc1" },
+]
+
+[[release]]
+mbid = "d1d0892b-3f76-40d1-9138-595909436d91"
+title = "Muž s bílým psem"
+type = "album"
+date = "2018-10-05"
+tracks = [
+  { n = 1, title = "Zvedni na pozdrav ruku", mbid = "961d4e88-befd-49f7-aff7-c99a595628cd" },
+  { n = 2, title = "John Wood", mbid = "182be96d-4099-47cc-8d30-07bf08539c46" },
+  { n = 3, title = "Někdy nastane čas", mbid = "0a9c91f0-ae2c-48a8-9dfa-0819a8c5afa8" },
+  { n = 4, title = "Ben Joe", mbid = "ee126158-b1a5-4c35-86d1-9c3edb1dd0d4" },
+  { n = 5, title = "Blues 106 oken", mbid = "85b65682-babf-4f60-9c95-8222907db2c7" },
+  { n = 6, title = "Za Cukrovou horou (Big Rock Candy Mountain)", mbid = "802b4fb5-3de5-42e3-ab78-22850f8cd74d" },
+  { n = 7, title = "Kde nebe si kleká", mbid = "c8a158e6-282c-4da9-86c5-cd51edf8aa92" },
+  { n = 8, title = "Tainkwa (song)", mbid = "2aa5b608-fb3c-4132-ae59-93cb93149b3a" },
+  { n = 9, title = "Kéž vrátí se z hor", mbid = "536e7550-b1b1-480c-89f0-9c69ccc079f3" },
+  { n = 10, title = "U starý Mary", mbid = "e45a7e31-64d7-4b7e-adcd-55cb635c4e13" },
+  { n = 11, title = "Ostří a střenka", mbid = "5f21b009-f91c-4eab-a945-1900f6ac7476" },
+  { n = 12, title = "Dívka z hor", mbid = "854fbd19-6dce-4484-9a42-f19a2db1133e" },
+  { n = 13, title = "Hejnem havranů", mbid = "c574d9e2-717c-451a-ae8b-4f68af5488bd" },
+  { n = 14, title = "Táta pravdu měl", mbid = "c06a5c23-601f-4656-9b1b-a9d4c000c01a" },
+  { n = 15, title = "Shenandoah (Oh, Shenandoah)", mbid = "8bd9c4b6-1642-49d0-b739-f16e3913d0f4" },
+  { n = 16, title = "Slýchám, jak vítr hvízdá", mbid = "4abc7bc4-b47e-4e32-b648-3399cd872f7c" },
+]
+
+[[release]]
+mbid = "c838576c-3403-4b5c-b6dd-15c71b0198a1"
+title = "Kupředu plout"
+type = "album"
+date = "2020-10-30"
+tracks = [
+  { n = 1, title = "Modrým prostorem", mbid = "8ced4f8d-8e55-4c35-a3c5-625819a9e493" },
+  { n = 2, title = "Kam mohou mořští orli", mbid = "26074f85-a370-483a-ab4a-625926dc1b06" },
+  { n = 3, title = "Kupředu plout", mbid = "681f474c-01af-4871-9636-b43fd24db83e" },
+  { n = 4, title = "Kapitán Garibaldi", mbid = "c16ad057-87db-491d-a8a6-3192c2d18c9f" },
+  { n = 5, title = "Siamo i figli del mare", mbid = "4441a1c3-71d7-4003-a0d4-e313123d2813" },
+  { n = 6, title = "Tržiště", mbid = "e93e59c7-f931-42f2-a0b3-8de5eb2e565d" },
+  { n = 7, title = "Tanec na tržišti", mbid = "efb1c857-b3da-4205-af0a-8af892379c44" },
+  { n = 8, title = "Všechny dívky", mbid = "a11cae22-bbee-4600-9f35-3b6b9ada8d4c" },
+  { n = 9, title = "Musíš být moje", mbid = "a2df5e24-7292-4109-9424-c5f006d27cae" },
+  { n = 10, title = "Tu deves ser minha", mbid = "db85d64d-c92a-4659-bc33-5e35602b79b6" },
+  { n = 11, title = "Bitva u Imbituby", mbid = "5d46b857-6084-4e7b-b984-a0dd7ac6991d" },
+  { n = 12, title = "Střet s brazilskou flotilou", mbid = "c4f64c3c-39f9-477a-bbae-68f8b27ee455" },
+  { n = 13, title = "12. leden 1840", mbid = "2b6ef1bb-91b6-4965-afcf-4d5729d68d53" },
+  { n = 14, title = "Snad pro tu cigaretu", mbid = "947ba48a-ba92-4a7c-b074-749e7e057db9" },
+  { n = 15, title = "Konec je blízko", mbid = "a1f98f65-3099-43dd-8607-800ad404878a" },
+  { n = 16, title = "Prales", mbid = "4b407b7f-a598-49fd-8fa0-d4ca3b4cd44d" },
+  { n = 17, title = "Beránky", mbid = "11544117-a19c-40d0-bf01-bf4197b536c9" },
+  { n = 18, title = "Do Mandriole", mbid = "f2fd4b54-1b25-40f4-ae04-720f909c8abd" },
+  { n = 19, title = "La finestra", mbid = "ec760538-c689-46b8-835a-1512294baf3b" },
+  { n = 20, title = "Nemoc a smrt Anity", mbid = "c4b42136-4549-442d-93c6-3b475c5c2349" },
+  { n = 21, title = "I kdybych z nebe ti snesl", mbid = "00a00f06-a30a-476e-92af-402c6c9b56f7" },
+  { n = 22, title = "Chci se vrátit", mbid = "c6f58ea8-b27b-4c67-9e93-1627c0e1323d" },
+  { n = 23, title = "Nunca mais (Nikdy víc)", mbid = "0600416f-c1a6-4654-8eb4-99c2a02e6d71" },
+]
+
+[[release]]
+mbid = "7745068a-cc28-4b7d-bfc1-150401ca51c4"
+title = "Nebe je odemčené"
+type = "album"
+date = "2022-03-11"
+tracks = [
+  { disc = 1, n = 1, title = "Fides, spes, caritas", mbid = "71652b22-31f0-4da7-9dd8-78341367b7df" },
+  { disc = 1, n = 2, title = "Nebe je odemčené", mbid = "8e9504d4-36e5-4d94-a32b-d81741bfd3b2" },
+  { disc = 1, n = 3, title = "Balada pro Villona", mbid = "0c05d4f4-8d8c-423a-995e-5c6fba3c73bd" },
+  { disc = 1, n = 4, title = "K australským břehům (My Bonnie Lies over the Ocean)", mbid = "a75882cb-39b7-4e92-86cb-6903bf5fafdf" },
+  { disc = 1, n = 5, title = "Keplerovy zákony", mbid = "bc78fd5e-257c-4333-bc01-4dba652a140e" },
+  { disc = 1, n = 6, title = "Aladin", mbid = "acd99bce-36f8-4e55-b347-47370863abec" },
+  { disc = 1, n = 7, title = "Svatební košile", mbid = "3a8f01a3-77cf-4dd8-805f-efbaad65fa48" },
+  { disc = 1, n = 8, title = "Leif Ericsson", mbid = "008e2d71-38f0-4916-be0b-fa42db47ad40" },
+  { disc = 1, n = 9, title = "Mary a Betty", mbid = "669191c6-55c0-4f5d-a6a9-2f733041652d" },
+  { disc = 1, n = 10, title = "Červená Karkulka", mbid = "23409c9d-9d36-4692-a00e-a04ae5d4b419" },
+  { disc = 1, n = 11, title = "Těžký věci", mbid = "bbd33138-f67c-48a7-8471-9cdefa61ed80" },
+  { disc = 1, n = 12, title = "Rosie Mclaine", mbid = "5efd3f3e-7647-4447-9d15-817eed5d5afa" },
+  { disc = 1, n = 13, title = "Magdaléno", mbid = "36c734a3-7b23-442a-acf4-10d60a6bb46f" },
+  { disc = 1, n = 14, title = "Za Jordán (The Wayfaring Stranger)", mbid = "d9042dbf-6c02-42bd-9c65-d7e7d0898995" },
+  { disc = 1, n = 15, title = "Svatý Václave", mbid = "667e6579-7da1-4a0e-8878-523df790391b" },
+  { disc = 2, n = 1, title = "Mraky jdou", mbid = "28031526-5eaa-4b88-9ce5-672f0664e3ae" },
+  { disc = 2, n = 2, title = "Všeho moc", mbid = "3ff9a6bc-30df-4177-9aac-3b966362dbaa" },
+  { disc = 2, n = 3, title = "Blues vrhačova nože", mbid = "a6d1eb7a-2aee-4cfe-b543-3003f2dcd43f" },
+  { disc = 2, n = 4, title = "Stříbrná dýka (Silver Dagger)", mbid = "ef7eb423-6832-4971-b8a6-b71159fe6823" },
+  { disc = 2, n = 5, title = "Bojím se potmě spát", mbid = "82a2e621-2a1d-4bb1-9712-4a1df39e50bc" },
+  { disc = 2, n = 6, title = "Je mi líto", mbid = "64fbeeb1-7c76-48dd-a078-f94a9e37d8f4" },
+  { disc = 2, n = 7, title = "Quand tu m'as dit", mbid = "dcd0e466-fbad-4387-95bf-c5a51859d5e8" },
+  { disc = 2, n = 8, title = "Jsou", mbid = "ab7a45bb-e02c-4f4a-a770-724357f7a0ed" },
+  { disc = 2, n = 9, title = "Zlatý kolovrat", mbid = "cfa584d2-fdd3-47b6-b384-5667e4621f80" },
+  { disc = 2, n = 10, title = "Šťastné slunce (That Lucky Old Sun)", mbid = "b83e1f7b-31b1-4b7d-bea4-3b00f1c26f39" },
+  { disc = 2, n = 11, title = "Nezhasínej", mbid = "652d77dc-6e4e-4b7a-8179-ae0a848ce603" },
+  { disc = 2, n = 12, title = "Zatočme se v kole (Ajde Jano)", mbid = "6035d947-dfc5-416c-aa17-bdf2d900cf04" },
+  { disc = 2, n = 13, title = "Dobrý lidi", mbid = "ad21afaa-b091-4472-92e7-c5033995e237" },
+]
+
+[[release]]
+mbid = "50ca246a-c6cc-4921-b11c-9c964232347e"
+title = "Bylo nebylo"
+type = "album"
+date = "2023-10-20"
+tracks = [
+  { disc = 1, n = 1, title = "Bylo nebylo", mbid = "ad60dbad-74fe-4be4-96fc-f41cb7e3376f" },
+  { disc = 1, n = 2, title = "Cestou do Jenkovic", mbid = "5bcd1382-7d8b-42f0-be4a-e6e2f484ad3c" },
+  { disc = 1, n = 3, title = "Dnes v noci nad světy", mbid = "c244f80f-2a73-43c9-a65d-4b8a6ca87d1c" },
+  { disc = 1, n = 4, title = "Větře můj", mbid = "7b755dd7-4294-4894-b3af-1b730495d62b" },
+  { disc = 1, n = 5, title = "Žlutý gladioly", mbid = "e813cf6c-b09e-44d8-9df1-7b000bce27a9" },
+  { disc = 1, n = 6, title = "Dědek s cibulí", mbid = "59d78d1e-8034-4536-ae9a-7c5686769468" },
+  { disc = 1, n = 7, title = "Ať není mi líto", mbid = "b0bf09e9-2033-4f27-8f2e-e549782835bb" },
+  { disc = 1, n = 8, title = "Na sever", mbid = "d1386f79-516f-44dc-9f04-970c9d8a6a92" },
+  { disc = 1, n = 9, title = "Jednou to pomine", mbid = "39b05285-6a12-4168-af4c-38a79897d2a2" },
+  { disc = 1, n = 10, title = "Zvony", mbid = "62482432-da7b-4ade-81e3-34e4525030a3" },
+  { disc = 1, n = 11, title = "Mikuláš", mbid = "2080b40d-c382-4189-8960-b94b2e6cf6cf" },
+  { disc = 1, n = 12, title = "De Nîmes", mbid = "539f9241-7f0e-4f6d-8df8-ce21bd891fe9" },
+  { disc = 1, n = 13, title = "Vše je jedním", mbid = "9648c689-b154-41a9-972b-c0fedf89762b" },
+  { disc = 1, n = 14, title = "Čutora", mbid = "235ddd55-bbde-426b-9ae4-44c03dc70030" },
+  { disc = 1, n = 15, title = "Něžně a mistrně", mbid = "a1198603-50e9-4bd2-9252-3d9449647f35" },
+  { disc = 1, n = 16, title = "Žalm 22", mbid = "c01b0c1a-21c0-4a82-818f-dc976d109c95" },
+  { disc = 1, n = 17, title = "Prostři stůl", mbid = "55804782-ccde-40ca-a33c-25faacec7f74" },
+  { disc = 1, n = 18, title = "Jako zázrakem spíš", mbid = "7f021454-066d-4e57-bc82-67f057b617ed" },
+  { disc = 1, n = 19, title = "Křídlovky", mbid = "18181226-544d-4c42-8b10-56f2645631a7" },
+  { disc = 1, n = 20, title = "Do mandorly", mbid = "1a76c360-268d-489d-9e05-eef399989139" },
+  { disc = 1, n = 21, title = "Miluju vás", mbid = "14c2735d-e931-4f9e-bf43-e4921078dc8d" },
+  { disc = 1, n = 22, title = "Střípky vitráží", mbid = "fe972baa-c62a-4f5f-9103-09939a44d232" },
+  { disc = 2, n = 1, title = "Ještě poseď, starej brachu", mbid = "7d85c602-b608-4a8d-bf86-d89f7b2f5be8" },
+  { disc = 2, n = 2, title = "Lodivod", mbid = "4e19b200-a317-4f3c-b246-652c3b301ee2" },
+  { disc = 2, n = 3, title = "Nomádský stan", mbid = "edc13870-7cab-4414-babc-c15c9203ff55" },
+  { disc = 2, n = 4, title = "Tulák po hvězdách", mbid = "e0668d26-7b5c-49a7-8a91-1bf04ad0ba22" },
+  { disc = 2, n = 5, title = "Skalák", mbid = "214ff03f-85c6-4930-b45a-1dd6f39f001d" },
+  { disc = 2, n = 6, title = "Babylónská věž", mbid = "286a0928-7d6e-4b80-919c-4d4b417c2595" },
+  { disc = 2, n = 7, title = "Tenkrát v ráji", mbid = "58ea8811-247c-422c-9e2f-a76508e51ea6" },
+  { disc = 2, n = 8, title = "Jeannine", mbid = "3d89aea9-840d-4e97-82d9-28085846e0ef" },
+  { disc = 2, n = 9, title = "Bloody Joe", mbid = "350066ce-4184-43ed-9e95-e2425417f37c" },
+  { disc = 2, n = 10, title = "Madeleine", mbid = "3ecf3b9a-3aee-48c0-80d3-27c1e94a8b63" },
+  { disc = 2, n = 11, title = "A hlavně na činel", mbid = "de1ff38b-68af-41b4-88d2-66e9012d45a5" },
+  { disc = 2, n = 12, title = "Madona a Botticelli", mbid = "551c1f38-a8d6-4a9c-8de7-fea39d222086" },
+  { disc = 2, n = 13, title = "Za Cukrovou horou (Big Rock Candy Mountain)", mbid = "9640d54c-435b-4194-83f4-1864f380482e" },
+  { disc = 2, n = 14, title = "Někdy nastane čas", mbid = "07a04fdf-ad63-4d0f-9ebf-c51a75b75bb5" },
+  { disc = 2, n = 15, title = "Dívka z hor", mbid = "3e15b867-40bc-481e-b661-2a531a24ebf4" },
+  { disc = 2, n = 16, title = "Král vysílá svoje vojsko", mbid = "647b2c79-68e1-4760-bb12-7135f8b4ba7b" },
+  { disc = 2, n = 17, title = "Až hory se převalí", mbid = "07ec941a-5dc9-4106-b4be-a4d1ca13cd5a" },
+  { disc = 2, n = 18, title = "Dobrý lidi", mbid = "7b68fe9f-2bd2-4641-8668-6dcefc6a6f7e" },
+]
+
+[[release]]
+mbid = "1849195b-54e6-4477-a82c-b1821f882b9e"
+title = "A žili šťastně až do smrti..."
+type = "album"
+date = "2024-10-25"
+tracks = [
+  { n = 1, title = "Marie vanilku váží", mbid = "271e6e3f-199b-493f-8a2f-2e7e73d6ddd9" },
+  { n = 2, title = "Ježíškovo děkování", mbid = "1775d31c-cd46-4932-aeb4-17aec1156bf1" },
+  { n = 3, title = "Hudlickej kostelíček", mbid = "89d1a862-2837-455c-bf1f-41306f35ad31" },
+  { n = 4, title = "Mechanický betlém", mbid = "b1e9dc2e-2c15-4f9e-89ed-e851e237ee94" },
+  { n = 5, title = "Cukr, káva, limonáda", mbid = "664d3bbe-af8a-4e7b-b0d2-eda0f4e2e7cf" },
+  { n = 6, title = "Spí panna Maria", mbid = "fd175feb-8283-4523-a628-b7f0cc17ce11" },
+  { n = 7, title = "Zimní příběh", mbid = "a5d8d0a3-69c9-4464-9832-7ef78c8b4384" },
+  { n = 8, title = "Když chodil svatý Josef po zemi", mbid = "f0b520e4-21ae-4647-bc81-67d195df5004" },
+  { n = 9, title = "Lidi, to vám zima bylo", mbid = "8e373654-739b-4ab9-8bee-2b749a4f2f01" },
+  { n = 10, title = "Jahody pro pannu Marii", mbid = "33257266-3412-4029-9a6b-4a43674b38b5" },
+  { n = 11, title = "Povězte, matičko, povězte", mbid = "447d558a-872d-412f-bfb2-f73610779e59" },
+  { n = 12, title = "A žili šťastně až do smrti…", mbid = "34ad6621-d598-4f20-91dd-4444163ae7d9" },
+]
