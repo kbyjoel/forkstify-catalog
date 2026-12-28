@@ -1,0 +1,27 @@
+format = 1
+name = "Out Hud"
+mbid = "3e7b2266-5a73-4ead-91c9-a73cf9d4b2b4"
+spotify = "5CUQPbbOibUHRBIw9sU2wi"
+begin = "1996"
+end = "2005"
+origin = "Sacramento"
+
+tags = ["dance-punk", "post-punk-revival", "electronic", "dub", "us", "90s"]
+
+tops = [
+  "It's for You",
+  "One Life to Leave",
+  "How Long",
+  "Dad, There's a Little Phrase Called Too Much Information",
+  "This Bum's Paid",
+  "The L Train Is a Swell Train and I Don't Want to Hear You Indies Complain",
+  "Old Nude",
+  "The Song So Good They Named It Thrice",
+]
+
+links = [
+  { to = "the-rapture", type = "scene", proximity = 4, note = "New York dance-punk of the same years, with the same meeting of post-punk guitars and club beats." },
+  { to = "lcd-soundsystem", type = "scene", proximity = 4, note = "Same early 2000s New York moment when indie rock moved to the dance floor." },
+  { to = "esg", type = "influence", proximity = 3, note = "Their bare, bass-led funk is a clear ancestor of Out Hud's grooves." },
+  { to = "liquid-liquid", type = "influence", proximity = 3, note = "The percussive downtown New York groove that this generation of dance-punk took up again." },
+]

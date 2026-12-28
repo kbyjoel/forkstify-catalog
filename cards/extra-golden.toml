@@ -1,0 +1,23 @@
+format = 1
+name = "Extra Golden"
+mbid = "c39b100f-0e43-4e39-b244-a33d6dcb09a0"
+spotify = "4LeVaL7Sv7POzswXsHd6p5"
+begin = "2004"
+origin = "Nairobi"
+
+tags = ["benga", "afro-rock", "us", "2000s"]
+
+tops = [
+  "Ok-Oyot System",
+  "It's Not Easy",
+  "Ilando Gima Onge",
+  "Hera Ma Mono",
+  "Obama",
+  "Jakolando",
+  "Anyango",
+  "Thank You Very Quickly",
+]
+
+links = [
+  { to = "d-o-misiani-and-shirati-jazz", type = "influence", proximity = 4, note = "The great Luo benga band, whose interlaced guitars are the base of Extra Golden's sound." },
+]

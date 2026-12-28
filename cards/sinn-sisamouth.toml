@@ -1,0 +1,22 @@
+format = 1
+name = "ស៊ីន ស៊ីសាមុត"
+latin = "Sinn Sisamouth"
+mbid = "96be6ed7-2a30-4be8-ae8c-d219c806c7f9"
+spotify = "5Vp49PDKCSLwmRI1qhb0oa"
+begin = "1932"
+end = "1976"
+origin = "Stueng Traeng [Stœ̆ng Trêng]"
+
+tags = ["psychedelic-rock", "garage-rock", "ballad", "bolero", "kh"]
+
+tops = [
+  "Yup Yuon Toun Soriye (Ramvong)",
+  "Loeuk Day Loeung Roam (Ramvong)",
+]
+
+links = [
+  { to = "ros-serey-sothea", type = "scene", proximity = 5, note = "His most famous duet partner and the other great voice of Phnom Penh's golden age." },
+  { to = "pen-ran", type = "scene", proximity = 5, note = "A star of the same Cambodian rock scene who recorded many duets with him." },
+  { to = "yol-aularong", type = "scene", proximity = 4, note = "The garage rock side of the same early 1970s Phnom Penh scene." },
+  { to = "dengue-fever", type = "influence", proximity = 4, note = "A Californian band built on the Cambodian pop and rock of his era." },
+]
