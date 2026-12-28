@@ -1,0 +1,10 @@
+plays = 0.0
+weight = 1.0
+added = true
+
+[tops."Monsieur craindrait les demoiselles - Version Remasterisée 2021"]
+liked = true
+albums = ["A Bird on a Poire"]
+
+[albums."A Bird on a Poire"]
+liked = true
