@@ -126,6 +126,7 @@ mbid = "b1589a5f-18c9-3ad6-8662-d9e225a0730b"
 title = "Le Bout du toit"
 type = "album"
 date = "1996"
+spotify = "6nqg2xEzHPTyiBouvXbz0F"
 tracks = [
   { n = 1, title = "St Vincent", mbid = "83f17667-dcb4-45ff-a216-3747d02969ea" },
   { n = 2, title = "Les Bouquets", mbid = "2abf1b81-a468-40c4-8c66-b10de18dd87d" },
