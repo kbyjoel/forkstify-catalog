@@ -49,6 +49,7 @@ mbid = "ae934b9a-efeb-458a-ad5f-32519a90940f"
 title = "Gradual Unfolding of a Conscious Mind - part 3"
 type = "album"
 date = "2010"
+spotify = "2ucWbkm2cTDjHfv884DMc9"
 tracks = [
   { n = 1, title = "Bright Days (intro)", mbid = "a74577f2-2b34-47c1-b075-a5bf7b04d55c" },
   { n = 2, title = "Run to Hide", mbid = "be29b398-1775-495c-8190-2c4099a943aa" },
