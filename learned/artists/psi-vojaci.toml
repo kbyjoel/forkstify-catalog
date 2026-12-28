@@ -5,3 +5,7 @@ added = true
 [tops."Žiletky"]
 liked = true
 albums = ["Národ Psích Vojáků"]
+
+[albums."Národ psích vojáků"]
+liked = true
+liked_on = "2026-12-28"
