@@ -152,6 +152,7 @@ mbid = "89261b2b-2bba-30bf-a552-1eeea3c52fc2"
 title = "Chamboultou"
 type = "album"
 date = "1998"
+spotify = "5ueC7LEY9D3opBa4oU8VfK"
 tracks = [
   { n = 1, title = "Du boulot", mbid = "4878af9f-3f15-4803-8e63-290dffeae083" },
   { n = 2, title = "Les Hirondelles", mbid = "15c1b240-7af3-4a5b-beb1-45e1138ae8bd" },
