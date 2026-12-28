@@ -2,3 +2,13 @@ plays = 0.0
 weight = 1.0
 added = true
 added_on = "2026-12-27"
+
+[tops.Represent]
+liked = true
+albums = ["A Lo Cubano"]
+
+[links.buena-vista-social-club]
+strength = 2
+
+[links.los-fabulosos-cadillacs]
+strength = 3
