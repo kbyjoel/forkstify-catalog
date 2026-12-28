@@ -1,9 +1,10 @@
 plays = 0.0
 weight = 1.0
+unliked = true
 added = true
 
 [tops.Kiss]
 liked = true
 
-[connections]
-soko = 4
+[links.soko]
+strength = 4

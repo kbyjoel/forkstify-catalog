@@ -1,4 +1,9 @@
 plays = 0.0
 weight = 1.0
+unliked = true
 added = true
 added_on = "2026-12-23"
+
+[tops."Sea Song"]
+liked = true
+albums = ["Rock Bottom"]

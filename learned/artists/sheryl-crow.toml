@@ -1,8 +1,10 @@
 plays = 1.0
 last = "2026-09-12"
 weight = 1.0
-added = true
+withdrawn = true
 
 [tops."All I Wanna Do"]
 plays = 1.0
 last = "2026-09-12"
+liked = true
+albums = ["Tuesday Night Music Club"]
