@@ -1,6 +1,50 @@
 format = 1
 
 [[release]]
+mbid = "61b2b994-df4b-4416-85a1-4726681cfe27"
+title = "Electrified (Best-of 2009 - 2022)"
+type = "album"
+date = "2002-08-26"
+by_hand = true
+tracks = [
+  { disc = 1, n = 1, title = "Migas 2000", mbid = "dfbb3534-c802-4b73-a0da-57645d8e6d39" },
+  { disc = 1, n = 2, title = "I'm Dead", mbid = "3d0cd0c3-b842-46ce-a0c1-b68bde678ffb" },
+  { disc = 1, n = 3, title = "Je ne suis pas très drogue", mbid = "96e44926-0cc2-4aaf-9460-972913b0a1cc" },
+  { disc = 1, n = 4, title = "Down Underground", mbid = "835aae74-3a04-4907-bafa-0a057c302056" },
+  { disc = 1, n = 5, title = "Je suis une gogo girl", mbid = "783e8ff3-4ea7-4d59-a919-4ac47b9fe881" },
+  { disc = 1, n = 6, title = "La fille de la ligne 15", mbid = "2eecd9a4-6489-4d30-a4c3-0bec405e9ab2" },
+  { disc = 1, n = 7, title = "Je m'en vais", mbid = "ad11268b-48c7-494c-9ca9-4bf6e5b669ce" },
+  { disc = 1, n = 8, title = "Salvation", mbid = "3c95af2c-23dd-49a0-9c9f-7142b7c78205" },
+  { disc = 1, n = 9, title = "Votre côté yéyé m'emmerde", mbid = "7b117d87-ff0e-4a1d-abc3-fe10110aa265" },
+  { disc = 1, n = 10, title = "Cold Was the Ground", mbid = "16934124-0d0c-43ec-a912-3751e00daef6" },
+  { disc = 1, n = 11, title = "My Black Sabbath", mbid = "252abe87-ddb8-4a5e-b07a-eee70ee4e11c" },
+  { disc = 1, n = 12, title = "Carnival of Souls", mbid = "41db2c81-fc92-4671-8367-7c52b849e20c" },
+  { disc = 2, n = 1, title = "Shadow People", mbid = "9f78eabb-b2f5-40c6-b1da-f5e93956df86" },
+  { disc = 2, n = 2, title = "Dimanche", mbid = "77bb0305-8064-4f54-bac1-f3c180da11b6" },
+  { disc = 2, n = 3, title = "One Blood Circle", mbid = "376a77a1-d8e2-4401-82d8-7e42fac0885e" },
+  { disc = 2, n = 4, title = "Calentita", mbid = "da375dec-8ae7-4ce3-9292-ad3bca2f8882" },
+  { disc = 2, n = 5, title = "Saul", mbid = "9cea5641-9911-48b3-b838-086115319f5c" },
+  { disc = 2, n = 6, title = "El Beach", mbid = "6c8b7714-56e3-4ff8-b707-b2a16cebdbef" },
+  { disc = 2, n = 7, title = "Prisunic", mbid = "63c9410f-ba2d-4da6-8fa5-ad571e623e67" },
+  { disc = 2, n = 8, title = "Dahlia Rouge", mbid = "d8767a8e-c6f6-4341-87e2-0f95b0ebb15d" },
+  { disc = 2, n = 9, title = "Garden of Love", mbid = "cce09e8c-282b-495c-b1ad-2b8fb7de4f6a" },
+  { disc = 2, n = 10, title = "Istanbul Is Sleepy", mbid = "185c7b29-d7b5-4c6f-adef-9dfe966d999d" },
+  { disc = 2, n = 11, title = "The Gift", mbid = "785932fe-80e4-4fd7-ab44-73d26871bb4c" },
+  { disc = 3, n = 1, title = "Hey I'm Going Down", mbid = "d1cbd1bc-3a25-4a5d-b21c-28c5c3f5e4a5" },
+  { disc = 3, n = 2, title = "She's on My Track", mbid = "4d2c1ecb-b0b0-4b4c-984d-b1ccb0d16b56" },
+  { disc = 3, n = 3, title = "A Dream that Sleeps", mbid = "6a76a053-9778-4208-804f-20885f4f2ebe" },
+  { disc = 3, n = 4, title = "Electrified", mbid = "508bb04c-9cf3-4842-9da8-bc272be55ade" },
+  { disc = 3, n = 5, title = "You Got My Soul", mbid = "434119a3-8767-4d1e-b569-ab699475c612" },
+  { disc = 3, n = 6, title = "USA Motorbike", mbid = "4b537ce8-5243-4d41-bcaa-a2b40448f0fa" },
+  { disc = 3, n = 7, title = "Drown", mbid = "939222e9-1d7e-4660-a6e5-26a161a507aa" },
+  { disc = 3, n = 8, title = "La Musique", mbid = "8f810110-6a1a-4ab5-b311-973ff84bf7ba" },
+  { disc = 3, n = 9, title = "Belladelic", mbid = "7861614a-b774-4083-a536-20f878326b30" },
+  { disc = 3, n = 10, title = "Les hommes et les ombres", mbid = "66949c7a-4961-423b-82ed-61ff8a5e64ae" },
+  { disc = 3, n = 11, title = "Domino", mbid = "7f563e9e-c21d-44a6-87bd-9ba704b9754c" },
+  { disc = 3, n = 12, title = "Pulsing", mbid = "aa258525-cf23-4f19-b4f0-ba1790d0e0c0" },
+]
+
+[[release]]
 mbid = "e1395987-a2c4-44f5-bded-8910d6c47291"
 title = "I'm Dead / Migas 2000"
 type = "single"
