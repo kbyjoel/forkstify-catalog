@@ -328,6 +328,7 @@ mbid = "db4f7f1f-2b02-4b1d-a559-b64ae7c9cd60"
 title = "Les Terriens"
 type = "album"
 date = "2014-02-17"
+spotify = "1LX57o16cnvlSKipqo1KE2"
 tracks = [
   { n = 1, title = "Alice", mbid = "ef6993c9-8668-453e-9ce1-0b00427a4181" },
   { n = 2, title = "Moderato", mbid = "ffecd9c1-12ce-42be-a10b-e20e92dc98f3" },
