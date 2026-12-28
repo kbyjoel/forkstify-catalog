@@ -6,3 +6,6 @@ added_on = "2026-12-27"
 [tops."La Tristitude"]
 liked = true
 albums = ["Le monde est beau"]
+
+[links.les-v-r-p]
+strength = 3

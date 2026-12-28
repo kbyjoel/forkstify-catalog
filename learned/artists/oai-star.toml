@@ -7,3 +7,7 @@ added = true
 plays = 2.66157010607617
 last = "2026-11-07"
 liked = true
+
+[links.zebda]
+strength = 3
+how = "scene"
