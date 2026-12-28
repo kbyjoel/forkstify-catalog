@@ -1,4 +1,35 @@
 plays = 0.0
-weight = 1.0
+weight = 1.4285714626312256
 added = true
 added_on = "2026-12-27"
+starts = 1
+
+[tops."Liebe zu dritt"]
+liked = true
+albums = ["Musique automatique"]
+
+[tops."Wir tanzen im 4-eck"]
+liked = true
+albums = ["Musique automatique"]
+
+[albums."Musique automatique"]
+liked = true
+liked_on = "2026-12-28"
+
+[links.grauzone]
+strength = 3
+how = "influence"
+why = ["Naive German-language new wave built on primitive synths and minimal, danceable beats."]
+added_on = "2026-12-28"
+
+[links.la-femme]
+strength = 4
+how = "similar"
+why = ["Retro synths, surf guitar and deadpan French vocals over yé-yé and new wave."]
+added_on = "2026-12-28"
+
+[links.the-liminanas]
+strength = 3
+how = "similar"
+why = ["Fuzzy garage minimalism, spoken French and a shared love of sixties Gainsbourg pop."]
+added_on = "2026-12-28"

@@ -1,7 +1,12 @@
 plays = 1.0
 last = "2026-10-05"
 weight = 1.0
+unliked = true
 added = true
+
+[tops.Lee]
+liked = true
+albums = ["2nd Round"]
 
 [tops.Whistle]
 plays = 1.0
