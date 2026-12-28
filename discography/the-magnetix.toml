@@ -1,0 +1,99 @@
+format = 1
+
+[[release]]
+mbid = "d75bcb43-b4da-4cdb-8fc7-285d78ea725d"
+title = "Magnetic Reaction"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "No Brain No Pain", mbid = "ccae9001-e97e-4aa6-b3ce-1662f7d8ae88" },
+  { n = 2, title = "So Long", mbid = "08e9acd8-3894-4def-8fff-4379bfc3d8b7" },
+  { n = 3, title = "Drive My Car (I Can't)", mbid = "98154325-9f96-48ef-9e50-5fd8eb9a8bca" },
+  { n = 4, title = "Jack Hyde", mbid = "aea23498-a2bc-4df9-8c86-09f24fd31612" },
+  { n = 5, title = "Finest Girl", mbid = "52e56276-4f88-4356-bd9a-3204329fc0bd" },
+  { n = 6, title = "Something To Say", mbid = "95d19465-05c0-4394-b6a3-2d610ce7fb6c" },
+  { n = 7, title = "Strong Like A Rock", mbid = "ef310c2d-2f77-4397-a363-b118a7244c0f" },
+  { n = 8, title = "Brain Out...", mbid = "f6ac72dc-b0a3-47b4-8d88-416838a8dc88" },
+  { n = 9, title = "Fragula's Walk", mbid = "942c5cb3-aa1e-4eac-8a7b-b8f11ef53fec" },
+  { n = 10, title = "Vietnam", mbid = "87f985da-5d0a-4dbb-a0ae-7894730a2da0" },
+  { n = 11, title = "Tell Me Why", mbid = "c9a54922-0537-44b0-8cad-33ffd8832334" },
+  { n = 12, title = "Mister Rapper", mbid = "b051bcc9-9be4-4fec-80f8-cf6d8e4dbd88" },
+  { n = 13, title = "Get You!!!", mbid = "b8ccd066-92a3-4323-b20f-26db4e4cbd79" },
+  { n = 14, title = "Lawn Mowers Attack", mbid = "a87190b6-476c-40e6-898d-ae7e53ab8cb7" },
+  { n = 15, title = "On The Radio", mbid = "fc7d9db8-a8e4-4722-bdb9-db25a6f8672a" },
+  { n = 16, title = "Before You Die", mbid = "b9644de7-3beb-4962-8226-8901177a9d25" },
+  { n = 17, title = "Ballad Of The Bone", mbid = "4814c8a5-d6fe-4f20-a47a-af490271824c" },
+]
+
+[[release]]
+mbid = "b9862fa9-dfa4-3db0-a0f6-cdeae6ca4a27"
+title = "Flash"
+type = "album"
+date = "2003"
+tracks = [
+  { n = 1, title = "Break Up the Phone", mbid = "f4d87a30-cc18-4513-a1e9-a2e0e3b86658" },
+  { n = 2, title = "Growin Up", mbid = "5c449f59-63cb-4f65-97e7-e31241ecdda1" },
+  { n = 3, title = "Feel High (When I Die)", mbid = "f769d0b0-68e4-489b-959e-13ceaf3942d4" },
+  { n = 4, title = "What You Want (You Can Do)", mbid = "a3d35acc-88f4-4dca-8cd9-8dec56cc92e4" },
+  { n = 5, title = "The Whistler", mbid = "4a2e5211-7272-46bb-96ae-7e5e0e5584d6" },
+  { n = 6, title = "Who Know", mbid = "c55b24f2-b793-46d7-a50c-cae4ab5c9f70" },
+  { n = 7, title = "Vega 2000", mbid = "72f7ba4f-e563-466f-ad72-88124c961ff2" },
+  { n = 8, title = "Keeper Shop", mbid = "c473624b-09aa-45c5-a84e-a8d80d262587" },
+  { n = 9, title = "Fishin' My Heart", mbid = "a95477c8-90ce-4249-ae6f-60aaf927b41b" },
+  { n = 10, title = "Grasstrack", mbid = "e3e5d88b-0a24-48f0-8469-90f3bb2ce473" },
+  { n = 11, title = "More I See You", mbid = "5ea49e72-e8c0-4467-9561-784473f50e64" },
+]
+
+[[release]]
+mbid = "7c0d1226-e909-4ce3-b9a2-56bc87532a1d"
+title = "Magnetix"
+type = "album"
+date = "2007"
+tracks = [
+  { n = 1, title = "Time After Time", mbid = "b205d433-c684-4909-a4f7-965b844d0268" },
+  { n = 2, title = "Tell Me Why", mbid = "22fab17f-ac10-470f-bcb1-f7226d4ed487" },
+  { n = 3, title = "Fishin' My Heart", mbid = "2e03a318-53cf-48e9-bbd5-4e0c7f287cc4" },
+  { n = 4, title = "Look Out", mbid = "1db86adf-fd8b-48a9-801b-ca3376bc9b0c" },
+  { n = 5, title = "Fiend of Time", mbid = "f460d43c-1b8a-4051-8d7c-6e3f1161f4b9" },
+  { n = 6, title = "Feel High", mbid = "8f224159-7db9-4114-b8e9-de1a2a2f196d" },
+  { n = 7, title = "New Dance", mbid = "e2c9db48-e75b-4d40-ab8e-b5bd6840ace1" },
+  { n = 8, title = "Get You", mbid = "1899967d-563d-4ab3-857b-d1e92c7f9672" },
+]
+
+[[release]]
+mbid = "27e872fd-409d-4962-a3ef-3b2073f26798"
+title = "Positively Negative"
+type = "album"
+date = "2008-12-24"
+tracks = [
+  { n = 1, title = "Living in a Box", mbid = "8727caf3-922a-4fa3-abbc-bb615356d52b" },
+  { n = 2, title = "Stranger in a Dark", mbid = "5882d31e-a470-42bc-b2a5-f02652f63482" },
+  { n = 3, title = "Stop to Think", mbid = "56cd0f7d-943c-4e59-aab1-cf8d5b2fe44c" },
+  { n = 4, title = "Mort Clinique", mbid = "7b4d7e3f-0281-4fe0-9d44-4edbd41eb8cc" },
+  { n = 5, title = "Positively Negative", mbid = "3d99dea7-3b61-48d5-ac08-9e2355688fc2" },
+  { n = 6, title = "Head Off", mbid = "128361d4-6d10-4b8b-9c5b-4e3bafb26a81" },
+  { n = 7, title = "Third Eye", mbid = "1afb1eb4-1a10-4afe-934c-817034cb422b" },
+  { n = 8, title = "Real Man", mbid = "14352d3a-610b-46bd-8cb2-a93beb3fb751" },
+  { n = 9, title = "HTA-TNT", mbid = "0223684e-f23f-496d-b3b0-42607ca79b0d" },
+  { n = 10, title = "Hand's Lines", mbid = "c562f3e3-0208-4056-9073-b1ec7c87a905" },
+  { n = 11, title = "Trop Tard", mbid = "74ab473d-da6b-4deb-ab22-46a52183b4ad" },
+  { n = 12, title = "Nonsense", mbid = "f6d2c84a-650e-4828-9fd4-556a8abcbe10" },
+]
+
+[[release]]
+mbid = "cc4c0421-5922-4937-92d2-3fc795fe1501"
+title = "Drogue électrique"
+type = "album"
+date = "2011"
+tracks = [
+  { n = 1, title = "Drogue électrique", mbid = "d9442102-504d-4584-bf15-f3ea52870c45" },
+  { n = 2, title = "Green Light", mbid = "8c878209-d89a-4dc1-b010-70dd5496d73e" },
+  { n = 3, title = "60's Ball", mbid = "3ba38216-18bb-4764-b427-faecd3bbdfd4" },
+  { n = 4, title = "Comme de bêtes", mbid = "1e1fa7fd-07c7-4c90-bb81-5a8ff919aad9" },
+  { n = 5, title = "Darktide", mbid = "29650020-cda8-4bfa-9ce6-5d471b21fdf6" },
+  { n = 6, title = "I Drink", mbid = "71016b6e-dcb2-49ec-9a13-90865c30f0ff" },
+  { n = 7, title = "Spider in the Corner", mbid = "3b9a8156-3778-4f5d-b9b2-ac7b457eba5d" },
+  { n = 8, title = "Lr 6", mbid = "9dc9cd4b-70fd-44a3-8efd-70f124ce9dcd" },
+  { n = 9, title = "Rest of My Life", mbid = "7b292505-2f85-4a87-8abf-3b9f6f13f2a5" },
+  { n = 10, title = "Velvet Eyes", mbid = "ae19921a-9c25-4479-8261-e191639523bd" },
+]
