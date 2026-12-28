@@ -2,3 +2,14 @@ plays = 0.0
 weight = 1.0
 added = true
 added_on = "2026-12-27"
+
+[albums.NoLand]
+liked = true
+
+[links.la-femme]
+strength = 3
+how = "similar"
+why = ["Retro synths, coldwave pulse and nonchalant French vocals turned into playful pop."]
+
+[links.odezenne]
+strength = 3
