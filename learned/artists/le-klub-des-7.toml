@@ -1,3 +1,9 @@
 plays = 0.0
 weight = 1.0
 added = true
+
+[links.grems]
+strength = 3
+
+[links.stupeflip]
+strength = 3

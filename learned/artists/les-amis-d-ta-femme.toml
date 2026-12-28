@@ -1,4 +1,7 @@
 plays = 0.0
 weight = 1.0
-added = true
-added_on = "2026-12-27"
+withdrawn = true
+
+[tops.Cayenne]
+liked = true
+albums = ["Lave-toi la bouche !"]
