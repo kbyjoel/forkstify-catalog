@@ -1,4 +1,29 @@
-plays = 0.0
+plays = 1.0
+last = "2026-12-28"
 weight = 1.0
+unliked = true
 added = true
 added_on = "2026-12-27"
+starts = 1
+
+[tops.Ghost]
+plays = 1.0
+last = "2026-12-28"
+liked = true
+albums = ["Can Be Late"]
+
+[links.naive-new-beaters]
+strength = 4
+how = "scene"
+why = ["French festival bands of the same years, singing in English over party-minded dance-rock."]
+added_on = "2026-12-28"
+
+[links.nasser]
+strength = 3
+how = "similar"
+why = ["French dance-punk where rock energy and electronic beats drive English-language choruses."]
+added_on = "2026-12-28"
+
+[links.stuck-in-the-sound]
+strength = 3
+added_on = "2026-12-28"

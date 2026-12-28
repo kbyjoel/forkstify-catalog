@@ -1,4 +1,33 @@
 plays = 0.0
 weight = 1.0
+unliked = true
 added = true
 added_on = "2026-12-27"
+
+[tops."Toy Boy"]
+liked = true
+albums = ["Nevermind the Living Dead"]
+
+[links.arctic-monkeys]
+strength = 4
+how = "similar"
+why = ["Wiry, fast 2000s indie rock with nervous guitars and big shouted choruses."]
+added_on = "2026-12-28"
+
+[links.foals]
+strength = 4
+how = "similar"
+why = ["Taut interlocking guitars, danceable drums and high-strung vocals that build to release."]
+added_on = "2026-12-28"
+
+[links.the-rapture]
+strength = 3
+how = "similar"
+why = ["Yelping high vocals over jagged post-punk revival guitars and driving rhythms."]
+added_on = "2026-12-28"
+
+[links.weezer]
+strength = 3
+how = "similar"
+why = ["Loud, fuzzy guitars carrying bittersweet, instantly singable melodies."]
+added_on = "2026-12-28"

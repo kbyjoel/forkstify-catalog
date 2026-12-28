@@ -10,3 +10,7 @@ albums = ["Nowa Aleksandria"]
 [albums."Nowa Aleksandria"]
 liked = true
 liked_on = "2026-12-28"
+
+[links.the-cure]
+strength = 3
+added_on = "2026-12-28"
