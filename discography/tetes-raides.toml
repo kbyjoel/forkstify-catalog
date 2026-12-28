@@ -47,6 +47,7 @@ mbid = "a4d447c7-32d5-3ce5-b64e-a05967b459d5"
 title = "Mange tes morts"
 type = "album"
 date = "1991"
+spotify = "4ZrEQ3MUQpGAFxvOGGOTyN"
 tracks = [
   { n = 1, title = "Les Clampettes", mbid = "ea678361-0485-47d0-aae0-404ca8f2f699" },
   { n = 2, title = "Fuckingham Palace", mbid = "e0fb8980-a6dd-43f5-9d3a-14597bb3c577" },
