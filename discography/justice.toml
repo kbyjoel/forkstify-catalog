@@ -1,0 +1,613 @@
+format = 1
+
+[[release]]
+mbid = "826c9f35-3eb4-4cbd-8269-a2da132319c8"
+title = "Never Be Alone / Steamulation / Anything Is Possible (Chateau Flight remix)"
+type = "ep"
+date = "2003-06"
+tracks = [
+  { n = 1, title = "Never Be Alone", mbid = "fede3efa-0698-4626-a0ba-e2c6f4980635" },
+  { n = 2, title = "Steamulation", mbid = "f382ff3e-5b80-4af9-a83f-1a21b7b94f85" },
+  { n = 3, title = "Anything Is Possible (Chateau Flight remix)", mbid = "13ddde38-1b7c-4491-b1b9-77a3c5977cf1" },
+  { n = 4, title = "Anything Is Possible (Chateau Flight bonus beats)", mbid = "85b44c0f-2284-471d-aea0-24305ff14f5c" },
+]
+
+[[release]]
+mbid = "2299161d-6ca4-345d-afc1-ec262b600f27"
+title = "Never Be Alone"
+type = "single"
+date = "2004-06-28"
+tracks = [
+  { n = 1, title = "Never Be Alone", mbid = "fede3efa-0698-4626-a0ba-e2c6f4980635" },
+  { n = 2, title = "Never Be Alone (DJ Hell’s Bavarian Gigolo mix)", mbid = "242a4878-3a88-481e-9288-b68d324a3b27" },
+]
+
+[[release]]
+mbid = "775cbcdf-65ff-3ec6-8d47-97afe3f24aaa"
+title = "Waters of Nazareth"
+type = "ep"
+date = "2005-09-19"
+tracks = [
+  { n = 1, title = "Waters of Nazareth", mbid = "9e26490a-fddb-4b45-95f3-f744549f754f" },
+  { n = 2, title = "Let There Be Light (demo version)", mbid = "17d4fda1-788b-4ab4-bd0b-22f1c7178929" },
+  { n = 3, title = "Carpates", mbid = "305b2385-af2e-4a6b-9b84-06439760468d" },
+]
+
+[[release]]
+mbid = "e1c11b21-2792-3244-9b29-6061f5448be9"
+title = "We Are Your Friends"
+type = "single"
+date = "2006-03"
+tracks = [
+  { n = 1, title = "We Are Your Friends", mbid = "d952ffc5-9053-44ad-9860-c21f71d0a64a" },
+  { n = 2, title = "We Are Your Friends (Edison radio mix)", mbid = "3da29769-988f-4a0b-bf2a-08e5cd1e6857" },
+]
+
+[[release]]
+mbid = "ea4855e4-de44-4a17-9400-85f7e5d96a0d"
+title = "Steamulation"
+type = "single"
+date = "2006-11-20"
+spotify = "4v0HvMyM1SJy54931zLy07"
+tracks = [
+  { n = 1, title = "Steamulation", mbid = "f128aaa4-bc8c-4e05-86a7-e414723c18ea" },
+]
+
+[[release]]
+mbid = "6eda1f19-e0e6-4511-8686-930c557483bc"
+title = "Phantom"
+type = "single"
+date = "2006-12"
+tracks = [
+  { n = 1, title = "Phantom", mbid = "c35d8d66-6d0f-4a1b-a9da-9e16c6bb6c36" },
+  { n = 2, title = "D.A.N.C.E", mbid = "873e992b-e6e4-40af-8d11-99e0474e02cc" },
+]
+
+[[release]]
+mbid = "dc51af2f-ced9-366c-84e7-4c22df793f8c"
+title = "D.A.N.C.E"
+type = "single"
+date = "2007-04-23"
+spotify = "6NoxMV7uP6UBYVFqlEK42t"
+tracks = [
+  { n = 1, title = "D.A.N.C.E (radio edit)", mbid = "2667cfc5-6ebf-4b82-8a97-515d736260f7" },
+  { n = 2, title = "B.E.A.T (extended)", mbid = "4b022bdc-f26d-44d6-9b6b-0ff39c307c06" },
+  { n = 3, title = "Phantom", mbid = "e0bc2ebe-3ee2-4ee1-8bcb-9e95c0547b1f" },
+  { n = 4, title = "D.A.N.C.E (extended)", mbid = "fde84475-3a90-4a11-a3ca-5a5fc4f92b16" },
+]
+
+[[release]]
+mbid = "867d4882-4e8e-3acd-8134-66f19bcca915"
+title = "✝"
+type = "album"
+date = "2007-06-06"
+spotify = "4GGazqHvuKwxBjWLFaJkDL"
+tracks = [
+  { disc = 1, n = 1, title = "Genesis", mbid = "a405352d-6f33-482c-a1be-0b5b2c966b63" },
+  { disc = 1, n = 2, title = "Let There Be Light", mbid = "5e10ccfe-eb20-4c51-95cb-b5edc143556e" },
+  { disc = 1, n = 3, title = "D.A.N.C.E.", mbid = "d18a1284-d6a1-42d9-b0c1-b247e9f27b80" },
+  { disc = 1, n = 4, title = "Newjack", mbid = "b63614d4-cea7-4cb3-85e6-047a1e60735f" },
+  { disc = 1, n = 5, title = "Phantom", mbid = "e0bc2ebe-3ee2-4ee1-8bcb-9e95c0547b1f" },
+  { disc = 1, n = 6, title = "Phantom, Pt II", mbid = "8da1caed-9b21-49a7-a95f-f328f26e66de" },
+  { disc = 2, n = 1, title = "Valentine", mbid = "6ad051b4-6d12-4545-9f4f-54fa36e04fa4" },
+  { disc = 2, n = 2, title = "Tthhee Ppaarrttyy", mbid = "88d1915a-5a30-48d3-9b4f-da0ccb21b790" },
+  { disc = 2, n = 3, title = "DVNO", mbid = "c19a4565-62ca-4926-b91c-e650612b963b" },
+  { disc = 2, n = 4, title = "Stress", mbid = "6662c57d-240c-471a-b360-fcba24b03142" },
+  { disc = 2, n = 5, title = "Waters of Nazareth", mbid = "358f0172-3efe-4b09-84aa-7c0b060c9941" },
+  { disc = 2, n = 6, title = "One Minute to Midnight", mbid = "a359ce7b-39b0-493a-8aee-0e1cb60ac0ec" },
+]
+
+[[release]]
+mbid = "c31422f3-3227-38da-892b-3a9aa3f811d4"
+title = "Phantom II"
+type = "single"
+date = "2007-11-26"
+spotify = "6MHD2sNvgowqI4zmQEN0GR"
+tracks = [
+  { n = 1, title = "Phantom", mbid = "e0bc2ebe-3ee2-4ee1-8bcb-9e95c0547b1f" },
+  { n = 2, title = "Phantom, Pt II", mbid = "8da1caed-9b21-49a7-a95f-f328f26e66de" },
+  { n = 3, title = "Phantom, Pt II (Soulwax remix)", mbid = "7021359a-c0ac-46ff-9e64-37072cffb35a" },
+  { n = 4, title = "Phantom, Pt II (Boys Noize remix)", mbid = "2fdecd6f-5dc3-4988-b0da-79fd2e176408" },
+]
+
+[[release]]
+mbid = "de73b522-b9f9-349d-8e69-54c71240d4af"
+title = "DVNO"
+type = "single"
+date = "2008-03-24"
+spotify = "10y4ioZQOQoIEkFOMxElJr"
+tracks = [
+  { n = 1, title = "DVNO (radio edit)", mbid = "d77b2ebc-0218-4f88-9ecc-60cf61ed77f9" },
+  { n = 2, title = "DVNO (Justice remix)", mbid = "3b3b7353-6baa-46d5-a5be-ea2fd85e6385" },
+  { n = 3, title = "DVNO (Surkin remix)", mbid = "144e4e9a-8934-4666-bad0-50d7a6247516" },
+  { n = 4, title = "DVNO (Todd Edwards Sunshine Brothers remix)", mbid = "0ad91473-83c3-40e9-9832-2bb1e3c6a5b1" },
+  { n = 5, title = "DVNO (LA Riot remix)", mbid = "916ae68e-b006-4d16-bb13-a1318ebdba23" },
+  { n = 6, title = "DVNO (Petits Pilous remix)", mbid = "529efea7-f741-4662-b59e-f9b227f4eddf" },
+]
+
+[[release]]
+mbid = "07265146-1747-353c-ad43-330829248f5b"
+title = "Planisphere"
+type = "ep"
+date = "2008-07-08"
+spotify = "4j8UWYk7Ytc2HqkW7EnUTw"
+tracks = [
+  { n = 1, title = "Planisphère, Part 1", mbid = "bc5f98cb-c7ba-463d-adac-b8841b88b55f" },
+  { n = 2, title = "Planisphère, Part 2", mbid = "0e2c6b10-fb5b-4449-ad86-117bc2684e2c" },
+  { n = 3, title = "Planisphère, Part 3", mbid = "c6d83839-b560-4ab2-938c-7e7f27526ec0" },
+  { n = 4, title = "Planisphère, Part 4: Final", mbid = "07b45e72-17be-4bff-9b1d-27359a1e90c7" },
+]
+
+[[release]]
+mbid = "9026171f-a771-492f-bea2-b75cdcffc5d1"
+title = "Tthhee Ppaarrttyy"
+type = "single"
+date = "2009-02-24"
+spotify = "0tYbc2JlCgPUdCnBhVRl2R"
+tracks = [
+  { n = 1, title = "Tthhee Ppaarrttyy (radio edit)", mbid = "bb2521ce-0cfe-4ac7-99a8-8f30f01fb65d" },
+  { n = 2, title = "Tthhee Ppaarrttyy (live)", mbid = "24654392-a307-4f2b-85fa-a64d3efa3086" },
+]
+
+[[release]]
+mbid = "00a81864-83bf-4eca-9345-27a7774bee62"
+title = "Civilization"
+type = "single"
+date = "2011-03-30"
+tracks = [
+  { n = 1, title = "Civilization", mbid = "3f194ade-0f84-46c4-bc6a-3495a9ba1282" },
+]
+
+[[release]]
+mbid = "8aa569c4-fc44-4ef4-942b-44028bcfc59c"
+title = "Civilization"
+type = "ep"
+date = "2011-06-06"
+tracks = [
+  { n = 1, title = "Civilization", mbid = "be6f4e92-1ddc-462b-8399-650b7839b819" },
+  { n = 2, title = "Civilization (demo version)", mbid = "378155e6-1d54-4f42-a45e-d480f58451ad" },
+  { n = 3, title = "Civilization (Mr. Oizo remix)", mbid = "6a3943e6-95d3-4393-a4bf-b4d6bfb2666b" },
+  { n = 4, title = "Civilization (The Fucking Champs remix)", mbid = "cd686e68-7147-4f3e-b531-dfe599055b22" },
+]
+
+[[release]]
+mbid = "7ad51b27-a073-4e52-b706-ebcb5c239567"
+title = "Audio, Video, Disco"
+type = "single"
+date = "2011-09-21"
+spotify = "5v2f0iSD402wsQ9fovbeoc"
+tracks = [
+  { n = 1, title = "Audio, Video, Disco (radio edit)", mbid = "8d33895a-d3fb-46de-8d12-0c03bd966188" },
+  { n = 2, title = "Audio, Video, Disco (Para One remix)", mbid = "b91b7e01-b5ba-40fb-8fae-5fe1d6873b02" },
+  { n = 3, title = "Audio, Video, Disco (Mickey Moonlight remix)", mbid = "7c1b7711-2ec1-4798-8b79-65156d838ad6" },
+]
+
+[[release]]
+mbid = "c3f7093d-5a86-45ed-afa6-2413538074c2"
+title = "Audio, Video, Disco."
+type = "album"
+date = "2011-10-07"
+spotify = "0dLnnm4PjeyqM4CoHqo6DI"
+tracks = [
+  { n = 1, title = "Horsepower", mbid = "33edc966-a433-41a6-9b11-64be179a6582" },
+  { n = 2, title = "Civilization", mbid = "7c500588-315f-4335-8fc8-df1a19aac46a" },
+  { n = 3, title = "Ohio", mbid = "4ca45e17-3695-4e10-ba51-c7b487299165" },
+  { n = 4, title = "Canon (primo)", mbid = "e43dfe8a-1ec5-4fa1-8dc5-6a0775e22f05" },
+  { n = 5, title = "Canon", mbid = "998aa4b9-21ab-499d-87d2-37a9f4df18ab" },
+  { n = 6, title = "On’n’On", mbid = "0e5d05c8-f89d-4420-99a7-f4e9a0c68fff" },
+  { n = 7, title = "Brianvision", mbid = "b3355f2b-f8bc-4c30-a3d9-8ab9edd38b92" },
+  { n = 8, title = "Parade", mbid = "d7b6c912-0323-4a15-9596-602fed0ab26f" },
+  { n = 9, title = "New Lands", mbid = "025c4072-c5ec-4167-8b3e-9fa8cd4ad32f" },
+  { n = 10, title = "Helix", mbid = "2c93639e-f741-4bd8-8da7-098eeb0afecb" },
+  { n = 11, title = "Audio, Video, Disco. / Presence", mbid = "3d75620d-6797-4c49-9947-af5c6d80c929" },
+]
+
+[[release]]
+mbid = "0537e990-932e-4044-8691-d7042483f999"
+title = "On’n’On"
+type = "single"
+date = "2011-10-07"
+spotify = "48OWliy7BoXi34qUVurfBL"
+tracks = [
+  { n = 1, title = "On’n’On", mbid = "0e5d05c8-f89d-4420-99a7-f4e9a0c68fff" },
+  { n = 2, title = "On’n’On (ruined by Rick Rubin)", mbid = "998d3350-8e20-4673-8fe1-c2cdd920515d" },
+  { n = 3, title = "Canon (Erol Alkan’s extended rework)", mbid = "29e57378-ee44-4e6b-891b-b0e2341b027d" },
+  { n = 4, title = "Canon (Tiga remix)", mbid = "9d3e90e8-9647-4bf6-ae49-764bda122408" },
+  { n = 5, title = "On’n’On (Brodinski remix)", mbid = "0a26ceb7-830a-408b-912a-b7564a4c237f" },
+  { n = 6, title = "On’n’On (Video Village remix)", mbid = "a4a2b0ad-7df6-41e0-8b8d-e97992a03e18" },
+]
+
+[[release]]
+mbid = "e031db53-f2ba-416f-ba78-feb47daf2b03"
+title = "New Lands"
+type = "single"
+date = "2012-06-22"
+tracks = [
+  { n = 1, title = "New Lands (Falcon remix)", mbid = "b984aedc-0ae4-4b0c-aaab-715aebec8128" },
+  { n = 2, title = "New Lands (live version)", mbid = "ebf675bd-e9ac-4a67-80d4-790d3d480e51" },
+  { n = 3, title = "New Lands (A-Trak remix)", mbid = "97083d2b-f536-4da7-8ac2-e4682041e554" },
+  { n = 4, title = "New Lands (SebastiAn remix)", mbid = "fd785c10-578e-42b9-91cf-44688f1b3248" },
+]
+
+[[release]]
+mbid = "651329e1-db8d-4152-8b7c-f5a31b18c5c0"
+title = "Helix"
+type = "ep"
+date = "2013-01-07"
+spotify = "6eBYtM0UvlNlOz2CZf61DH"
+tracks = [
+  { n = 1, title = "Helix (extended)", mbid = "11db0ea5-7cef-4cb3-a85d-1a7d1fe70a5f" },
+  { n = 2, title = "Presence", mbid = "3d63d612-3dad-4923-9228-c4f8f409989e" },
+  { n = 3, title = "Ohio", mbid = "4ca45e17-3695-4e10-ba51-c7b487299165" },
+  { n = 4, title = "Helix (Gesaffelstein Vision remix)", mbid = "bcda9d84-220a-45d1-ac14-304f04b310bf" },
+  { n = 5, title = "Helix (Domenico Torti’s Headspin remix)", mbid = "8e87d0f5-6d20-4e8c-a1b1-0f2e391953f2" },
+]
+
+[[release]]
+mbid = "29c6bfa6-d258-4daf-a74b-1a788f6970ad"
+title = "Safe and Sound"
+type = "single"
+date = "2016-07-13"
+tracks = [
+  { n = 1, title = "Safe and Sound", mbid = "ee32d5e1-89c7-4cb2-84de-bbde2538084a" },
+]
+
+[[release]]
+mbid = "97bfe162-64c6-4a21-abc5-8c3b27c8d1d7"
+title = "Randy"
+type = "single"
+date = "2016-09-14"
+spotify = "3oL6pPrhrCjux0mZtOvuJc"
+tracks = [
+  { n = 1, title = "Randy", mbid = "70bfad34-f57f-425a-819a-e2cb3c6bcc01" },
+]
+
+[[release]]
+mbid = "93359548-606f-4446-932f-cd35f22ab88e"
+title = "Fire"
+type = "single"
+date = "2016-11-18"
+spotify = "2aj3qcKsnIGH9Ff25H13Q0"
+tracks = [
+  { n = 1, title = "Fire (Radio Edit)", mbid = "342ad20c-175c-49c7-91b2-eed6070d9223" },
+]
+
+[[release]]
+mbid = "e295b8f2-a86c-49fb-8668-aaba1c9f9e4a"
+title = "Woman"
+type = "album"
+date = "2016-11-18"
+spotify = "23EaoI8dXfDGfxF54sd1DP"
+tracks = [
+  { n = 1, title = "Safe and Sound", mbid = "ee32d5e1-89c7-4cb2-84de-bbde2538084a" },
+  { n = 2, title = "Pleasure", mbid = "bc79d781-1dd8-4719-8db4-2f99da00854b" },
+  { n = 3, title = "Alakazam!", mbid = "d95cfb7d-5edf-4c8c-91bc-60c700137e5c" },
+  { n = 4, title = "Fire", mbid = "5f76e10d-f4d1-4638-b387-da96a9290d7f" },
+  { n = 5, title = "Stop", mbid = "727d170a-7c6a-4aec-b280-a516089a7c19" },
+  { n = 6, title = "Chorus", mbid = "298b0a39-3e63-4890-b5fc-d4334eccf4e7" },
+  { n = 7, title = "Randy", mbid = "70bfad34-f57f-425a-819a-e2cb3c6bcc01" },
+  { n = 8, title = "Heavy Metal", mbid = "04c8e31f-9a80-4468-b925-27b9d9cf94f5" },
+  { n = 9, title = "Love S.O.S.", mbid = "26729ea2-26a4-4df6-99a2-89f33616eefe" },
+  { n = 10, title = "Close Call", mbid = "2b3507cb-8c60-44e4-a764-14895c3db59c" },
+]
+
+[[release]]
+mbid = "53e5567f-2dae-4dad-9ab1-9d46fa54fd2c"
+title = "Stop (WWW)"
+type = "single"
+date = "2018-05-07"
+tracks = [
+  { n = 1, title = "Stop (WWW) (radio edit)", mbid = "51f4f3f5-8564-4a57-ba96-b1766ba268f5" },
+]
+
+[[release]]
+mbid = "a55847d7-9b23-4efb-89f4-556a7d24ef9f"
+title = "D.A.N.C.E. x Fire x Safe and Sound (WWW)"
+type = "single"
+date = "2018-06-22"
+tracks = [
+  { n = 1, title = "D.A.N.C.E. x Fire x Safe and Sound (WWW)", mbid = "d5649c3b-b477-4b5d-b6e5-e2aad72642f6" },
+]
+
+[[release]]
+mbid = "9fbc04fc-d86e-43b1-864e-78ba26d45e0e"
+title = "Chorus (WWW)"
+type = "single"
+date = "2018-08-17"
+tracks = [
+  { n = 1, title = "Chorus (WWW)", mbid = "da9bd4d6-955d-43ef-84f7-01393fa9b509" },
+]
+
+[[release]]
+mbid = "79397fc2-611e-4680-814f-be8b12a1ebee"
+title = "D.A.N.C.E. (Logic Reprise)"
+type = "single"
+date = "2022-12-08"
+spotify = "4E9hJCYmee24KVYymC1SFQ"
+tracks = [
+  { n = 1, title = "D.A.N.C.E. (Logic Reprise)", mbid = "53b36d8e-d9ca-414b-b2fd-eec8eab41634" },
+  { n = 2, title = "D.A.N.C.E.", mbid = "d18a1284-d6a1-42d9-b0c1-b247e9f27b80" },
+]
+
+[[release]]
+mbid = "5bc47712-b844-402d-9a1e-934c2e5d4df4"
+title = "One Night/All Night"
+type = "single"
+date = "2024-01-23"
+spotify = "3ISYaclw23kCz3IZtn7koK"
+tracks = [
+  { n = 1, title = "One Night/All Night", mbid = "99731ec6-0fe9-45bb-9b18-16d2e552ac0a" },
+]
+
+[[release]]
+mbid = "538b8b57-d450-4994-ac30-43f2c0946486"
+title = "One Night/All Night | Generator"
+type = "single"
+date = "2024-01-24"
+spotify = "7wnTMEroi4M4hofOhMO5Ys"
+tracks = [
+  { n = 1, title = "One Night/All Night", mbid = "99731ec6-0fe9-45bb-9b18-16d2e552ac0a" },
+  { n = 2, title = "Generator", mbid = "9e961922-f3da-45fd-8ffa-2ecc05fff46c" },
+]
+
+[[release]]
+mbid = "9ae7e94b-2bb1-41d3-9974-c8b4f1c1bd17"
+title = "Generator"
+type = "single"
+date = "2024-02-14"
+spotify = "5jHLmyfDPcRvKqiz2xxXeC"
+tracks = [
+  { n = 1, title = "Generator", mbid = "b9ac53c5-61e7-42ec-b8ca-c2acfd66a4df" },
+]
+
+[[release]]
+mbid = "247d6d75-ff4d-49e9-ba66-bc007c2b29bd"
+title = "Incognito"
+type = "single"
+date = "2024-03-06"
+spotify = "5S2mpgI8SRO5apKCEFSHET"
+tracks = [
+  { n = 1, title = "Incognito", mbid = "54d2d741-a93c-4394-8079-a921c2b62b41" },
+  { n = 2, title = "One Night/All Night", mbid = "99731ec6-0fe9-45bb-9b18-16d2e552ac0a" },
+  { n = 3, title = "Generator", mbid = "9e961922-f3da-45fd-8ffa-2ecc05fff46c" },
+]
+
+[[release]]
+mbid = "c0dcc0fa-192d-4743-8281-f9ab6c247246"
+title = "Saturnine"
+type = "single"
+date = "2024-03-20"
+spotify = "5KACYEEsH7cZAaBOr2eiKo"
+tracks = [
+  { n = 1, title = "Saturnine", mbid = "60cc3136-1bfe-46fb-a89e-c64e93d7efac" },
+  { n = 2, title = "Incognito", mbid = "54d2d741-a93c-4394-8079-a921c2b62b41" },
+  { n = 3, title = "One Night/All Night", mbid = "99731ec6-0fe9-45bb-9b18-16d2e552ac0a" },
+  { n = 4, title = "Generator", mbid = "9e961922-f3da-45fd-8ffa-2ecc05fff46c" },
+]
+
+[[release]]
+mbid = "0e10a460-97cc-4f77-8e17-61b366297504"
+title = "Neverender"
+type = "single"
+date = "2024-04-25"
+spotify = "6UGnOHEJZT6AkVXrtgcP0u"
+tracks = [
+  { n = 1, title = "Neverender", mbid = "aadeced3-ae64-4ef7-afce-2d72cfddfd80" },
+]
+
+[[release]]
+mbid = "08110ae5-16bc-4baf-900c-9ce04c9a9e40"
+title = "Hyperdrama"
+type = "album"
+date = "2024-04-26"
+spotify = "6ooBxhsOVedpX4zPTCyL86"
+tracks = [
+  { n = 1, title = "Neverender", mbid = "aadeced3-ae64-4ef7-afce-2d72cfddfd80" },
+  { n = 2, title = "Generator", mbid = "9e961922-f3da-45fd-8ffa-2ecc05fff46c" },
+  { n = 3, title = "Afterimage", mbid = "58789cc6-673e-4c33-b53b-7008e5bd1404" },
+  { n = 4, title = "One Night/All Night", mbid = "99731ec6-0fe9-45bb-9b18-16d2e552ac0a" },
+  { n = 5, title = "Dear Alan", mbid = "f3c027d7-b43c-4043-8f36-fcab873dce41" },
+  { n = 6, title = "Incognito", mbid = "54d2d741-a93c-4394-8079-a921c2b62b41" },
+  { n = 7, title = "Mannequin Love", mbid = "fa803d2d-e960-4556-9ee6-40be7671aadc" },
+  { n = 8, title = "Moonlight Rendez-vous", mbid = "26c567a0-dd3d-437f-be87-9c8d149e598f" },
+  { n = 9, title = "Explorer", mbid = "6f8f3d8f-fc38-4a3b-b873-1d9a5c63dd33" },
+  { n = 10, title = "Muscle Memory", mbid = "1f5efec1-7c47-4300-b3a6-07cceb63a964" },
+  { n = 11, title = "Harpy Dream", mbid = "aa726cea-be92-4c97-86bc-f6ae81a04d5c" },
+  { n = 12, title = "Saturnine", mbid = "60cc3136-1bfe-46fb-a89e-c64e93d7efac" },
+  { n = 13, title = "The End", mbid = "4f0a69d3-20b7-40ce-b4c2-6b07facb6e6a" },
+]
+
+[[release]]
+mbid = "dbc7bd3d-d415-4d68-acfc-c092fc7af7bb"
+title = "Neverender (Remixes)"
+type = "ep"
+date = "2024-09-27"
+spotify = "166m4twTzvOpUzPD2SUbwL"
+tracks = [
+  { n = 1, title = "Neverender", mbid = "aadeced3-ae64-4ef7-afce-2d72cfddfd80" },
+  { n = 2, title = "Neverender (radio edit)", mbid = "294823aa-6a07-4a4a-ac87-3dcb61c834b1" },
+  { n = 3, title = "Neverender (extended)", mbid = "ce704a9f-e065-4a1b-8b93-266fbfa41592" },
+  { n = 4, title = "Neverender (Kaytranada remix)", mbid = "15c99690-3639-4266-b0b4-7f2f630b12ad" },
+  { n = 5, title = "Neverender (Rampa remix)", mbid = "bc789ee0-07e3-427c-9172-5ed5dc43bc50" },
+]
+
+[[release]]
+mbid = "0f6086a5-6d81-4e4e-96e0-80e7e567b67f"
+title = "Wake Me Up (Single Version)"
+type = "single"
+date = "2025-01-29"
+spotify = "0cLXqY56lwJjG7QNG2mzu7"
+tracks = [
+  { n = 1, title = "Wake Me Up (single version)", mbid = "f253273d-0a83-4626-80ae-5ab63715f949" },
+]
+
+[[release]]
+mbid = "60ea7405-575a-45af-9b0c-f1569d87411d"
+title = "Afterimage (Remixes)"
+type = "ep"
+date = "2025-04-30"
+spotify = "7uuWzEg1GMdxjzQ8dZLq05"
+tracks = [
+  { n = 1, title = "Afterimage", mbid = "58789cc6-673e-4c33-b53b-7008e5bd1404" },
+  { n = 2, title = "Afterimage (Justice remix)", mbid = "841e4ab9-006c-4438-8e9b-5b61e4e138ac" },
+  { n = 3, title = "Afterimage (Jersey remix)", mbid = "48253568-95de-4232-ac41-eb9adc6518f7" },
+  { n = 4, title = "Afterimage (Laurence Guy remix)", mbid = "73453684-6766-43d5-84b8-889b36fb4b0a" },
+  { n = 5, title = "Afterimage (Paranoid London remix)", mbid = "61e4ba8b-fbba-4ad0-9c21-a2839f8aa471" },
+]
+
+[[release]]
+mbid = "e8088332-25f8-47a5-8de6-553b566a54e0"
+title = "Mannequin Love (Remixes)"
+type = "ep"
+date = "2025-07-16"
+spotify = "68qU0XereqRiNWCzANogYI"
+tracks = [
+  { n = 1, title = "Mannequin Love", mbid = "fa803d2d-e960-4556-9ee6-40be7671aadc" },
+  { n = 2, title = "Mannequin Love (The Dare remix)", mbid = "aa9108ec-e123-4556-a9e9-529c559d1391" },
+  { n = 3, title = "Mannequin Love (Braxe + Falcon remix)", mbid = "242a4e50-475b-486b-8d57-e5e9bdaf74ed" },
+  { n = 4, title = "Mannequin Love (Hudson Mohawke remix)", mbid = "893ce728-9248-4133-8d3f-b520a0615121" },
+]
+
+[[release]]
+mbid = "fbb30a58-02a5-4473-bd5c-72302df3ba34"
+title = "What You Want"
+type = "single"
+date = "2026-02-27"
+spotify = "0PWDYw8t6pEp4n8sFHZzOj"
+tracks = [
+  { n = 1, title = "What You Want", mbid = "08b0ae35-ab1e-421d-b4f3-74fe4fb4c1c0" },
+]
+
+[[release]]
+mbid = "ff346c66-de17-4a5e-b6df-100880ee0d35"
+title = "Flower in a Hurricane"
+type = "single"
+date = "2026-10-15"
+spotify = "1V8Qu6CwkBfYucnCWxynq8"
+tracks = [
+  { n = 1, title = "Flower in a Hurricane", mbid = "a410643c-4172-4021-bbb8-e93caacc7a77" },
+]
+
+[[release]]
+mbid = "4fe90814-0c28-49b2-aac2-5e3f8bc57378"
+title = "Pusher"
+type = "single"
+date = "2026-10-29"
+spotify = "6T1v6phBadT4WrAHWaybkZ"
+tracks = [
+  { n = 1, title = "Pusher", mbid = "dba2aefe-bbdc-434a-852f-589d20a1ada8" },
+  { n = 2, title = "Flower in a Hurricane", mbid = "a410643c-4172-4021-bbb8-e93caacc7a77" },
+]
+
+[[release]]
+mbid = "19f91b0a-2670-4b8d-84c8-f54199c8b66d"
+title = "Starting From Zero"
+type = "single"
+date = "2026-11-20"
+spotify = "5TZmF4xF98fss6CqT3oCSh"
+tracks = [
+  { n = 1, title = "Starting From Zero", mbid = "8db17fc5-700c-44ae-86a9-f506a848ddc3" },
+  { n = 2, title = "Flower in a Hurricane", mbid = "a410643c-4172-4021-bbb8-e93caacc7a77" },
+]
+
+[[release]]
+mbid = "5d4bbdf1-89ab-4654-a5ff-ae9de0df110a"
+title = "Ambulance Ride | Speedboat Sunset"
+type = "single"
+date = "2026-12-03"
+spotify = "1mLK1urHtYqoLtGTIbXV7y"
+tracks = [
+  { n = 1, title = "Ambulance Ride", mbid = "75b5bb45-6e5c-43e2-a226-d8721ba9e137" },
+  { n = 2, title = "Speedboat Sunset", mbid = "ab4b92a8-4a9d-44f1-98a8-3956dfd63af1" },
+  { n = 3, title = "Flower in a Hurricane", mbid = "a410643c-4172-4021-bbb8-e93caacc7a77" },
+]
+
+[[release]]
+mbid = "3a9c4875-8eee-4515-9bfa-24c83f81b8a2"
+title = "Checked Out"
+type = "single"
+date = "2026-12-11"
+spotify = "6171fuxOSiwu3N84myXd6F"
+tracks = [
+  { n = 1, title = "Checked Out", mbid = "6eceef36-3300-44ed-ac19-09f09689cd7a" },
+  { n = 2, title = "Flower in a Hurricane", mbid = "a410643c-4172-4021-bbb8-e93caacc7a77" },
+]
+
+[[release]]
+mbid = "75d55a17-e338-4c48-9f81-e4233fb59a15"
+title = "Grand Theft Auto VI: Original Score"
+type = "album"
+date = "2026-12-11"
+spotify = "3G4n0KMaVN3qVpUpk5Ln9B"
+tracks = [
+  { n = 1, title = "Starting From Zero", mbid = "8db17fc5-700c-44ae-86a9-f506a848ddc3" },
+  { n = 2, title = "Prologue", mbid = "c3fb8c64-1559-4ff5-b0b2-8a6cefda2ab8" },
+  { n = 3, title = "Good Cop / Bad Cop", mbid = "66d76982-9ffd-49fb-8548-1db64a43844b" },
+  { n = 4, title = "The Night’s Coming", mbid = "a13cbd1a-78ce-457c-8b92-edf27973126b" },
+  { n = 5, title = "Wake Up", mbid = "5a46f718-12fe-4b06-86f8-e2e381b88195" },
+  { n = 6, title = "Wheelchair", mbid = "3b93af3d-ef8a-46a1-87f9-b43fdd22926a" },
+  { n = 7, title = "Ambulance Ride", mbid = "75b5bb45-6e5c-43e2-a226-d8721ba9e137" },
+  { n = 8, title = "Checked In", mbid = "f9d151e2-35c6-4eec-a21e-d2dbbb8eaf9e" },
+  { n = 9, title = "Checked Out", mbid = "6eceef36-3300-44ed-ac19-09f09689cd7a" },
+  { n = 10, title = "Getaway Driver", mbid = "7b4d5519-911c-48c3-add4-5455303cca5e" },
+  { n = 11, title = "Pineapples", mbid = "95d321bb-dce8-4fdb-a346-08a0dabe1451" },
+  { n = 12, title = "Speedboat Sunset", mbid = "ab4b92a8-4a9d-44f1-98a8-3956dfd63af1" },
+  { n = 13, title = "Eyes Down Hands Up (I)", mbid = "98b68ac5-7a6f-4197-8e4e-7b79cf44a61d" },
+  { n = 14, title = "Eyes Down Hands Up (II)", mbid = "c0dbb2a3-b35f-469c-abd9-00dcea2a4c5b" },
+  { n = 15, title = "Eyes Down Hands Up (III)", mbid = "5d736b10-5ec1-4206-b22e-17cf5366d382" },
+  { n = 16, title = "Eyes Down Hands Up (IV)", mbid = "cdad1f5f-76e3-405a-a31d-27d8383fc477" },
+  { n = 17, title = "Eyes Down Hands Up (V)", mbid = "698bf46b-51ff-448a-a0e5-b0bd5c86457f" },
+  { n = 18, title = "Pusher", mbid = "dba2aefe-bbdc-434a-852f-589d20a1ada8" },
+  { n = 19, title = "Pilot Pete", mbid = "fd25f10d-19b5-4922-b8d1-9c6fb400cf06" },
+  { n = 20, title = "Payday (IV)", mbid = "14037ccb-e177-427b-afc5-2f94f3979a36" },
+  { n = 21, title = "Cartel Heist (I)", mbid = "1a62f32f-5498-43bb-bce1-e2ac2ba24c15" },
+  { n = 22, title = "Cartel Heist (II)", mbid = "ddeb73ee-7b40-4336-ba6f-99c895688851" },
+  { n = 23, title = "Party Down", mbid = "9cced239-bae5-40f5-9240-21393a0af032" },
+  { n = 24, title = "From the Vault", mbid = "61e1d8c3-ef0c-47c8-9cc7-1d7ee6a4ad63" },
+  { n = 25, title = "Escort", mbid = "0e3b1eb4-50dc-4da8-8cac-c48496af82cc" },
+  { n = 26, title = "Megamundo", mbid = "8f457fb4-bfca-4b48-8daf-23ee44a98dfa" },
+  { n = 27, title = "Party Hard", mbid = "056f653e-1604-4ba3-8cb3-228c038be2be" },
+  { n = 28, title = "Kidnap", mbid = "82193842-b97b-4e50-aaec-2b06eff7a3af" },
+  { n = 29, title = "Rafa", mbid = "5aa7f7b0-4dc2-4153-8738-c0ae57cf8f4d" },
+  { n = 30, title = "Train Wreck", mbid = "9ab51717-9754-4165-a27e-6aa2075925ec" },
+  { n = 31, title = "The Trauma Room", mbid = "7009f0a0-c769-4d1c-bcd7-40a7f5b21eb0" },
+  { n = 32, title = "Heavy Lifting", mbid = "bd464a4b-9b38-4e73-a5c4-85413aa4cc8c" },
+  { n = 33, title = "Security Check", mbid = "b580de3e-30d0-475f-8801-5b6aed394f0b" },
+  { n = 34, title = "VCIA Takedown", mbid = "2697b03d-2b8c-4fb8-8def-00f2a5666ceb" },
+  { n = 35, title = "Emergency Landing", mbid = "7364debd-3641-4d6b-bf9a-8ef73350fe9c" },
+  { n = 36, title = "Flower in a Hurricane", mbid = "a410643c-4172-4021-bbb8-e93caacc7a77" },
+  { n = 37, title = "La mano de la suerte", mbid = "b3b240a1-e7d4-454f-beb2-ea8e77572211" },
+  { n = 38, title = "Death Ambush", mbid = "e7fb3d97-f7a2-4ad8-81dc-76597aed617d" },
+  { n = 39, title = "Bird in the Hand (I)", mbid = "79b5abb6-a073-4cff-a77d-a5492c702767" },
+  { n = 40, title = "Bird in the Hand (II)", mbid = "0f1b7b4d-67a7-4391-b5a5-3e492bea7ec7" },
+  { n = 41, title = "Bird in the Hand (III)", mbid = "16745d01-93fe-4158-b50b-152f33ce2123" },
+  { n = 42, title = "Savage Glory", mbid = "31a1770f-9e86-4b09-895c-e27ea525f4da" },
+  { n = 43, title = "Precinct (I)", mbid = "82edac6a-f538-481d-9280-33eb20dffe8f" },
+  { n = 44, title = "Precinct (II)", mbid = "b49c7f33-4029-49f3-876b-3df0189d9abe" },
+  { n = 45, title = "Precinct (III)", mbid = "1a8e716b-c9fb-46fe-9da7-9a54ec29af6e" },
+  { n = 46, title = "We Run This Town", mbid = "8cc58150-b4d9-4287-8299-12c30341d40f" },
+  { n = 47, title = "Penthouse (I)", mbid = "20e32c7b-f691-4b79-9cb4-111092083e6e" },
+  { n = 48, title = "Penthouse (II)", mbid = "8ee7c089-1ff7-49e8-b9b6-839966c13bbd" },
+  { n = 49, title = "Penthouse (III)", mbid = "296ce627-bb8b-4b52-b5da-6b8d7e710de3" },
+  { n = 50, title = "Penthouse (Finale)", mbid = "5073c557-62e6-43c3-84d2-5d2ee4c25bc2" },
+]
+
+[[release]]
+mbid = "959b15d2-9fe8-4c23-9ef0-cbbea5e9cc96"
+title = "My Only Vice"
+type = "single"
+date = "2026-12-11"
+spotify = "45njppkfSKl8oSeC8FDWQs"
+tracks = [
+  { n = 1, title = "My Only Vice", mbid = "450f25cf-445d-4976-ab24-c56901158379" },
+]
+
+[[release]]
+mbid = "275bff3e-6925-4ae5-88c5-147d29ee0b55"
+title = "The Night’s Coming"
+type = "single"
+date = "2026-12-11"
+spotify = "3nRpJCvzVTKPeZAC42JblK"
+tracks = [
+  { n = 1, title = "The Night’s Coming", mbid = "a13cbd1a-78ce-457c-8b92-edf27973126b" },
+]
