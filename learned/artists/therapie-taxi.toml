@@ -1,8 +1,11 @@
 plays = 1.0
 last = "2026-09-06"
 weight = 1.0
+unliked = true
 added = true
 
 [tops."Hit Sale"]
 plays = 1.0
 last = "2026-09-06"
+liked = true
+albums = ["Hit Sale"]
