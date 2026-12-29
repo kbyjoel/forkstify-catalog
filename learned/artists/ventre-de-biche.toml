@@ -1,12 +1,15 @@
 plays = 1.0
 last = "2026-10-15"
 weight = 1.4285714626312256
+unliked = true
 added = true
 
 [tops."La vie est un long fleuve de merde"]
 plays = 1.0
 last = "2026-10-15"
 
-[connections]
-cheveu = 3
-la-femme = 3
+[links.cheveu]
+strength = 3
+
+[links.la-femme]
+strength = 3

@@ -2,6 +2,7 @@ plays = 1.0
 last = "2026-09-17"
 weight = 1.0
 added = true
+starts = 3
 
 [tops."Désir, désir, Part 1"]
 liked = true

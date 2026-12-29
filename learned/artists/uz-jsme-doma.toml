@@ -1,0 +1,15 @@
+plays = 0.0
+weight = 1.0
+added = true
+
+[tops.Jassica]
+liked = true
+albums = ["Hollywood"]
+
+[tops."Nemilovaný svět"]
+liked = true
+albums = ["Nemilovaný svět"]
+
+[tops."Uši"]
+liked = true
+albums = ["Uši"]
