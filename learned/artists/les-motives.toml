@@ -1,8 +1,13 @@
-plays = 0.0
+plays = 1.0
+last = "2026-12-29"
 weight = 1.0
 added = true
 added_on = "2026-12-27"
 starts = 1
+
+[tops."Bella Ciao"]
+plays = 1.0
+last = "2026-12-29"
 
 [tops."Hasta Siempre"]
 liked = true
@@ -11,6 +16,22 @@ albums = ["Motivés ! Chants de lutte"]
 [tops."Motivés, le chant des partisans"]
 liked = true
 albums = ["Motivés ! Chants de lutte"]
+
+[links.berurier-noir]
+strength = 3
+added_on = "2026-12-29"
+
+[links.les-negresses-vertes]
+strength = 3
+how = "similar"
+why = ["Acoustic party music joining French popular song with Mediterranean and Latin rhythms."]
+added_on = "2026-12-29"
+
+[links.manu-chao]
+strength = 4
+how = "similar"
+why = ["Acoustic, multilingual protest songs mixing Latin, reggae and street-party energy."]
+added_on = "2026-12-29"
 
 [links.zebda]
 strength = 4
