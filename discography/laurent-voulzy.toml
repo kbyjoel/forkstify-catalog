@@ -219,6 +219,7 @@ title = "Belle‐Île‐en‐Mer 1977–1988"
 type = "album"
 date = "1989-05-11"
 by_hand = true
+spotify = "3t7Px1E95fR5PXNt4GtIRl"
 tracks = [
   { n = 1, title = "Rockollection", mbid = "1ae33e49-a43a-43b1-9587-26e10f1bca16" },
   { n = 2, title = "Bubble Star", mbid = "efc9dd65-6a66-402b-b776-aac7933152a6" },
