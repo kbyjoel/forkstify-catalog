@@ -26,6 +26,31 @@ tracks = [
 ]
 
 [[release]]
+mbid = "b8548b3d-5369-3c7b-acd9-621354b25266"
+title = "Wer ist das?"
+type = "album"
+date = "1999"
+by_hand = true
+tracks = [
+  { n = 1, title = "Le Déserteur", mbid = "f62e29cc-7867-41ae-adcc-f6bf8c6d11aa" },
+  { n = 2, title = "Freilachs", mbid = "38c554c3-1ad2-4140-877f-1332aca3f390" },
+  { n = 3, title = "Alabama Jubilee", mbid = "25c471bc-3bf2-4e6f-9a17-c2e51c19925f" },
+  { n = 4, title = "Jolie Blonde", mbid = "191f46cf-40c5-4ade-a472-5512c13eb746" },
+  { n = 5, title = "Ershter Tants", mbid = "2c01b2f7-f119-4b7f-89ff-cc01bef142c5" },
+  { n = 6, title = "Maxglaner", mbid = "6f5d5e1a-de9b-48ae-bb45-169a7a6c03f8" },
+  { n = 7, title = "Tarantella", mbid = "8dd0aa8d-d1b1-44ad-97af-edc98e273232" },
+  { n = 8, title = "Saragina Rumba", mbid = "63f0fbf2-f9fd-4a81-95d1-37c168b42413" },
+  { n = 9, title = "Niall’s", mbid = "7ef816ba-2eed-40c5-b3e2-f39a1cd18aaa" },
+  { n = 10, title = "Mandelay", mbid = "e4e29bf3-0d22-429d-bffe-a92a6d53388f" },
+  { n = 11, title = "Mustafa", mbid = "083cbb53-074f-4baa-8d9a-9ca025a0ea0a" },
+  { n = 12, title = "Ungarn-Walzer", mbid = "4b8ae8c8-bd16-4f31-a471-996264f2608e" },
+  { n = 13, title = "Zweutletscht", mbid = "aaebc1f9-bac0-4fc1-a7a2-9f16ed611c66" },
+  { n = 14, title = "Ukrainskyi tanietz", mbid = "f9e43119-3fa7-43e0-be2c-e29fa2b6bda1" },
+  { n = 15, title = "Chassidic Song", mbid = "dc807e5c-f668-4124-9189-0db8e3794a9f" },
+  { n = 16, title = "Broyges Tanz / Norwegian Wood (backward version)", mbid = "e52e2126-f578-4227-94d3-0e771a0e4dd3" },
+]
+
+[[release]]
 mbid = "25490cc6-85e9-47d0-8872-00cf86e39112"
 title = "Marlène"
 type = "single"
