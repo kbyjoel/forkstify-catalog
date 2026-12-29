@@ -1,0 +1,13 @@
+plays = 0.0
+weight = 1.0
+added = true
+added_on = "2026-12-29"
+starts = 1
+
+[tops."Le Dernier Jour du Disco"]
+liked = true
+albums = ["Brûler le feu"]
+
+[tops."L’Amour en solitaire"]
+liked = true
+albums = ["Petite Amie"]

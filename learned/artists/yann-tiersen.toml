@@ -2,6 +2,15 @@ plays = 4.46184135839228
 last = "2026-12-09"
 weight = 1.0
 added = true
+starts = 2
+
+[tops."Break Up"]
+liked = true
+albums = ["Le Phare"]
+
+[tops."Comptine d’un autre été: L’après midi"]
+liked = true
+albums = ["Le Fabuleux Destin d’Amélie Poulain"]
 
 [tops."Eusa: VIII. Penn Ar Lann"]
 plays = 1.0
@@ -14,3 +23,11 @@ last = "2026-12-09"
 [tops."La valse d'Amélie"]
 plays = 2.7778541645383847
 last = "2026-11-16"
+
+[tops.Monochrome]
+liked = true
+albums = ["Le Phare"]
+
+[albums."Le Phare"]
+liked = true
+liked_on = "2026-12-29"
