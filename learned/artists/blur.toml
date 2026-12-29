@@ -1,12 +1,16 @@
 plays = 16.223626351110745
 last = "2026-12-10"
-weight = 1.0
+weight = 1.4285714626312256
 added = true
 
 [tops."Charmless Man"]
 plays = 3.628548072047865
 last = "2026-11-02"
 liked = true
+
+[tops."Coffee & TV"]
+liked = true
+albums = ["13"]
 
 [tops."Country House"]
 plays = 1.9482160191351572
@@ -24,10 +28,18 @@ last = "2026-12-02"
 [tops.Parklife]
 plays = 2.0
 last = "2026-10-08"
+liked = true
+albums = ["Parklife"]
 
 [tops."Song 2"]
 plays = 3.439996750990164
 last = "2026-12-10"
+liked = true
+albums = ["Blur"]
+
+[tops.Tender]
+liked = true
+albums = ["13"]
 
 [tops."To the End (La Comedie) - 2012 Remaster"]
 skipped = 1
