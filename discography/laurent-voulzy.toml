@@ -457,6 +457,34 @@ tracks = [
 ]
 
 [[release]]
+mbid = "579ab646-2767-4fb7-b32d-cfd9892f58d1"
+title = "Collection (Inédit & Raretés)"
+type = "album"
+date = "2025-10-10"
+by_hand = true
+spotify = "6EXi4eWDoI7cWaeX3PCMH6"
+tracks = [
+  { n = 1, title = "Le soleil donne (Père & Fils)", mbid = "c38b26ec-713e-48ff-91e2-e937324d1658" },
+  { n = 2, title = "L'amour est un oiseau", mbid = "68d376e7-2d8e-4530-bcfe-12d3468b5a26" },
+  { n = 3, title = "La maison à croquer (Ca sera bien)", mbid = "e5624353-3e3b-4ab4-8c55-6e247b66bf74" },
+  { n = 4, title = "La Sorcière", mbid = "13715cee-db4d-48eb-a3c8-441f742c23b6" },
+  { n = 5, title = "Milady", mbid = "81da19fb-d24d-4cc8-ae7d-74eaf5e237c7" },
+  { n = 6, title = "La fille en papier", mbid = "e5398721-8d13-4b7e-8e06-0fac6b13b35b" },
+  { n = 7, title = "Les radios qui chantent", mbid = "c9e35f8a-2735-4cce-bb77-eb209ba28ca0" },
+  { n = 8, title = "Peggy - Bye Bye", mbid = "cb62b98d-80bc-4d36-9147-c6474dcbf080" },
+  { n = 9, title = "Corazon granadin (Le Cœur Grenadine - version Espagnole)", mbid = "4fcacbee-d572-4b37-95aa-bb63918d7d97" },
+  { n = 10, title = "Rockollection (Version anglaise)", mbid = "eb006e0a-075a-470c-a14f-780695231daa" },
+  { n = 11, title = "Rockollection (Version espagnole)", mbid = "ba138d99-e11d-4b41-8785-b5f375e6b20b" },
+  { n = 12, title = "Paris Strasbourg", mbid = "3c5ffd78-47e0-4fd8-846e-83f5885a1b5a" },
+  { n = 13, title = "Des larmes et des larmes", mbid = "86c77938-6d83-4ca4-9af8-ec16184df366" },
+  { n = 14, title = "Désir désir pt. 2", mbid = "93bf5da8-c3ea-41e4-bab8-0ffc8baf37bc" },
+  { n = 15, title = "J'étais comme ça", mbid = "3d4167dc-b126-4889-8a23-ba9e3f6fade3" },
+  { n = 16, title = "Catherine Part", mbid = "0fb23c65-2def-453d-ab89-581a67479813" },
+  { n = 17, title = "Two to Tango (Full mix)", mbid = "fa5272f0-861e-4c2d-99fd-e44bc4cdbabe" },
+  { n = 18, title = "Le train de 3h14 - (Full mix)", mbid = "34dbbdec-80d5-4e4c-9ea4-21df04592ddd" },
+]
+
+[[release]]
 mbid = "9f2bec7e-56dd-4578-97a7-f9ec53f7044c"
 title = "Pop English"
 type = "album"
