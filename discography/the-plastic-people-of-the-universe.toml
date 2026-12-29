@@ -1,0 +1,217 @@
+format = 1
+
+[[release]]
+mbid = "27d1bc10-a62d-309c-920d-fb74936fe824"
+title = "Egon Bondy's Happy Hearts Club Banned"
+type = "album"
+date = "1978"
+tracks = [
+  { n = 1, title = "Twenty", mbid = "570a585b-8fa5-4646-94ed-464a7993bfd5" },
+  { n = 2, title = "Constipation", mbid = "7d0883c4-b5d9-4f1d-ad53-cc8c6fa6800e" },
+  { n = 3, title = "Toxic Chemicals", mbid = "9a67959a-2f1b-4ea6-904b-bf70850a51ed" },
+  { n = 4, title = "Magical Nights", mbid = "831eb54d-73c5-4e7c-80f5-09fc8796c1bf" },
+  { n = 5, title = "M.G.M.", mbid = "e3c9ac9c-0b8f-4c48-952e-7c4dbffc2bc1" },
+  { n = 6, title = "Around The Window", mbid = "26d7c26a-4b18-416b-ad4d-01332810b438" },
+  { n = 7, title = "Elegy", mbid = "2ca4a309-0bf0-48ac-9df5-bbb8a54e4cfb" },
+  { n = 8, title = "The Wondrous Mandrin", mbid = "eee8a9f6-77eb-47ed-ba11-86ba9d9e73ab" },
+  { n = 9, title = "Nobody", mbid = "96f1dfe8-d1ee-4934-9d87-138b1cbf5814" },
+  { n = 10, title = "Oh Yeah - How Nicely You Sleep", mbid = "dae9185f-3af3-4ec7-b433-fc58aa555325" },
+  { n = 11, title = "Me And Mike", mbid = "39748666-b416-4984-a613-f259b81319aa" },
+  { n = 12, title = "Early Bird", mbid = "b0f9e47c-27b8-4365-9f79-5c2ea47f6d3e" },
+  { n = 13, title = "Francovka", mbid = "b17b36c8-1116-4e38-beff-963f16f2d0ed" },
+  { n = 14, title = "By One Foot", mbid = "b92f0142-7838-4d11-92f6-666737fe6c9d" },
+  { n = 15, title = "Sofa Blues", mbid = "0da23894-1c96-4073-af44-fcdbc90bdd4a" },
+  { n = 16, title = "Apocalyptic Bird", mbid = "4b74f982-a943-46ac-8e70-c928598e88e2" },
+  { n = 17, title = "Conscript's Song", mbid = "5055265b-6d7c-42ba-9cc7-95a96b362c49" },
+]
+
+[[release]]
+mbid = "20791719-6635-330f-97ef-ff5681fcce9d"
+title = "Hovězí porážka"
+type = "album"
+date = "1997"
+spotify = "2dSOPX19yE3dMJ0ZOyObn7"
+tracks = [
+  { n = 1, title = "Šel pro krev", mbid = "28c249da-ea98-4991-b5f3-ae3136b42a18" },
+  { n = 2, title = "Prasinec", mbid = "f830874f-63d0-4fff-a9ff-c7654fde18c8" },
+  { n = 3, title = "Kanárek", mbid = "afbf7312-679f-4ef5-8a98-d44ad232fc08" },
+  { n = 4, title = "Nenávist vola k řeznickýmu psu", mbid = "b234f38c-7eff-4f78-ba91-580119a4255b" },
+  { n = 5, title = "Petřín", mbid = "f48b30b7-575f-449e-b599-6067e82fe913" },
+  { n = 6, title = "Moucha v ranním pivě", mbid = "ea95c523-f1bf-4113-ab84-530df7088e48" },
+  { n = 7, title = "Bleskem do hlavy", mbid = "7a5301e5-c71b-4738-b17d-6e5df4da3b0e" },
+  { n = 8, title = "Špatná věc", mbid = "b562a5cc-b38f-46f6-8968-ab981efc142b" },
+  { n = 9, title = "Papírový hlavy", mbid = "c5755a5e-b60a-44a9-87f9-d7b4309da23c" },
+]
+
+[[release]]
+mbid = "9d691a14-4631-3570-b7cd-522de4a9bf41"
+title = "Jak bude po smrti"
+type = "album"
+date = "1998"
+tracks = [
+  { n = 1, title = "Jak bude po smrti", mbid = "b46f6ec3-b840-4ccf-b496-a40f4f1323d8" },
+  { n = 2, title = "Slavná Nemesis", mbid = "842396c4-39b4-46e7-b3cf-1992d0d5f3aa" },
+  { n = 3, title = "Jsem absolutní vůle", mbid = "226a0cc5-e0c3-4fe8-b126-bf94a599228b" },
+]
+
+[[release]]
+mbid = "73328ae8-b12a-3a25-875c-acb8d2704cc7"
+title = "Pašijové hry velikonoční"
+type = "album"
+date = "1998-03-27"
+tracks = [
+  { n = 1, title = "Exodus 12", mbid = "d55562bf-dfc5-4bbb-bf87-ed5aacd66d9f" },
+  { n = 2, title = "Nebo jití jest Hospodinovo", mbid = "40dcbee7-d97d-4e05-8fd5-26f3a5dbc871" },
+  { n = 3, title = "Kázání na hoře", mbid = "4209afbf-1156-4cba-bf9b-6d31f6643ce3" },
+  { n = 4, title = "Nepotřebujeme krále", mbid = "374a02e8-edc5-43de-ba99-99165254a7b2" },
+  { n = 5, title = "Čist jsem od krve", mbid = "eb3d3389-9e94-4c09-a183-531bbfe8bf51" },
+  { n = 6, title = "Zhřešil jsem", mbid = "4aaaf45b-99d6-4906-a0b1-41421481ac41" },
+  { n = 7, title = "Trojjediná", mbid = "2be241db-1ec6-426d-95d4-06b54377e1fd" },
+  { n = 8, title = "Otče", mbid = "6dc28cb3-0d1f-4369-9353-a77fe8645b31" },
+  { n = 9, title = "Noc temná", mbid = "bc60b42e-c151-4c48-a327-abb8f34d0276" },
+]
+
+[[release]]
+mbid = "bd580fcb-1154-3f27-a5a3-076f21e5f245"
+title = "Kolejnice duní"
+type = "album"
+date = "2000"
+tracks = [
+  { n = 1, title = "100 bodů", mbid = "cebf6bc4-2759-4297-8f22-e694f9b96c53" },
+  { n = 2, title = "Dopis Magorovi", mbid = "1a2ec076-f730-4c52-8669-14555a20fb77" },
+  { n = 3, title = "Phil Esposito", mbid = "eab221b0-da9f-4f4a-be54-49fc334b5006" },
+  { n = 4, title = "Metastáze", mbid = "867d1c55-c050-41e6-80d1-cb58feb1a085" },
+  { n = 5, title = "Kolejnice duní", mbid = "26a60445-248b-4d28-b73a-79d1fa9dbeff" },
+  { n = 6, title = "Sociálně blízcí", mbid = "fd53ac97-7930-4240-aafd-2b6e456e3d84" },
+]
+
+[[release]]
+mbid = "c45c6661-2c24-381f-b363-1acba8e47e17"
+title = "Líně s tebou spím"
+type = "album"
+date = "2001"
+tracks = [
+  { n = 1, title = "II. Podzim", mbid = "277370dc-86e7-46c2-9f35-b650120c335e" },
+  { n = 2, title = "Bylo to nedávno", mbid = "9f4b0b7e-46d6-478c-9fe6-78f04e121a8b" },
+  { n = 3, title = "Ach líně, líně...", mbid = "1d43516b-accb-42be-b8d8-b7ea70e10202" },
+  { n = 4, title = "Teď už vím", mbid = "8e0c2977-9431-4bf7-8dad-566a1e2a3b0c" },
+  { n = 5, title = "V konečcích prstů", mbid = "5ac8f93b-c988-457b-880e-9522b87ad145" },
+  { n = 6, title = "Konec léta", mbid = "64fba8d7-177e-49b3-8ebb-a24465a1357c" },
+  { n = 7, title = "Sen o hadech", mbid = "05b3da4a-27a2-4f28-adf0-d78678f4dc61" },
+  { n = 8, title = "Pan K.", mbid = "f627016c-bd96-4bad-9508-b4c738ec97e3" },
+  { n = 9, title = "Spáč", mbid = "ac7e59e7-13be-4139-a422-cd67bbd06124" },
+  { n = 10, title = "Moc jsem si neužil", mbid = "035c14ce-6b85-478b-b062-4566eeee8148" },
+]
+
+[[release]]
+mbid = "65f41196-b8d3-33c0-b397-9505e4c08dbc"
+title = "Muž bez uší"
+type = "album"
+date = "2002"
+tracks = [
+  { n = 1, title = "The Universe Symphony and Melody About Plastic Doctor, Part 1", mbid = "9b2ec7ee-4e35-447b-9628-c2a2dd82c50c" },
+  { n = 2, title = "Muž bez uší", mbid = "57973263-d322-4987-99fd-2266ef66e3bf" },
+  { n = 3, title = "The Universe Symphony and Melody About Plastic Doctor, Part 2 (Fragment)", mbid = "ac313990-4e49-4052-9f31-c8c585b46ade" },
+  { n = 4, title = "The Sun (fragment)", mbid = "751ce682-5787-414a-8794-9fc09ec6e71b" },
+  { n = 5, title = "Rosie Rottencrotch", mbid = "7cd816d3-e6ec-47ff-b7f2-a94cbc38aa51" },
+  { n = 6, title = "The Song of Fafejta Bird About Two Unearthly Worlds", mbid = "e5c34921-c0af-4c19-a88f-b356ebf94e9f" },
+  { n = 7, title = "Magor umravňuje publikum ve Slivenci", mbid = "ec989550-b421-48a4-bd4f-8472de45c591" },
+  { n = 8, title = "Never Seek to Tell Thy Love", mbid = "7c0c816c-af4b-4270-a104-dbe46057d4c2" },
+  { n = 9, title = "Magor umravňuje publikum ve Zruči nad Sázavou", mbid = "6f1b3005-f719-488a-aebc-d262f6e64211" },
+  { n = 10, title = "Magor umravňuje publikum v Krči", mbid = "be43d04b-c117-425b-99cf-bf7d52d33e07" },
+  { n = 11, title = "Indian Hay", mbid = "f483e709-0c85-4965-8447-2f40f2840d15" },
+  { n = 12, title = "Růže a mrtví", mbid = "bc88c9b0-655c-4334-a5f5-2de3b5b841c6" },
+  { n = 13, title = "The Fairy Queen", mbid = "879921d7-ddfd-4ba0-ac8f-60ad408f7f57" },
+  { n = 14, title = "The Tyger", mbid = "9b649d2c-069e-4e46-ac2c-0b7600e6d54d" },
+  { n = 15, title = "Magor informuje o incidentu s PS VB", mbid = "bdf81592-33f3-486b-a4ab-633f178b7901" },
+  { n = 16, title = "Na sosnové větvi", mbid = "8b3441a4-772a-408d-be30-7bf2de4f7b2b" },
+  { n = 17, title = "Fuddle Duddle Osh Kosh", mbid = "5dfdfa9e-5b08-434d-9451-16cf21572943" },
+  { n = 18, title = "Magor se loučí s publikem", mbid = "e32b9dec-4be8-4c8a-bba1-77964e60fe26" },
+]
+
+[[release]]
+mbid = "42026aa5-b5d4-374d-865b-b6ee22889b1f"
+title = "Co znamená vésti koně"
+type = "album"
+date = "2002-10-23"
+tracks = [
+  { n = 1, title = "Co znamená vésti koně", mbid = "b3edbf60-d7f0-486a-b9bb-586324893d17" },
+  { n = 2, title = "Slovo má buben", mbid = "586015ff-f253-476e-8585-05c3d052f1dd" },
+  { n = 3, title = "Samson", mbid = "286b5b86-caf8-47d4-862b-6f3b15c7bb0c" },
+  { n = 4, title = "P.F.", mbid = "b3c8ffea-2eff-4679-a50d-4a21a2c38415" },
+  { n = 5, title = "Májová", mbid = "a5f08c08-af6f-44b0-bf9b-f756d62f4146" },
+  { n = 6, title = "Delirium", mbid = "bd6cc108-016a-4f54-aa89-7a3a4fd30468" },
+  { n = 7, title = "Fotopneumatická paměť", mbid = "09f9d6f2-ae84-4eaa-9ffe-ad8bbca63fdc" },
+  { n = 8, title = "Rozvaha neuškodí ani kuřeti", mbid = "852c4968-d337-4f04-96b3-0b49263d7eb6" },
+  { n = 9, title = "Mše", mbid = "41b1e40b-044e-4ffc-8e34-f71dc14ac6ca" },
+  { n = 10, title = "Osip", mbid = "3136e8f2-6881-43ee-8143-40f3c0ceb5b1" },
+]
+
+[[release]]
+mbid = "daa51257-c5c8-35e0-8b78-a312f380e18c"
+title = "Pašijové hry Velikonoční"
+type = "album"
+date = "2004"
+tracks = [
+  { n = 1, title = "Exodus 12", mbid = "7d3d6e64-b1ea-43d7-9ade-578299471ad4" },
+  { n = 2, title = "Nebo Jití jest Hospodinovo", mbid = "32eb885a-63c5-406c-83e6-d8977e31652f" },
+  { n = 3, title = "Kázání na hoře", mbid = "91f6c855-3d57-4dfe-96a1-63cb754624ec" },
+  { n = 4, title = "Nepotřebujeme krále", mbid = "df1462ff-44b8-46d9-b325-8afc43a1bd1a" },
+  { n = 5, title = "Čist jsem od krve", mbid = "bcc01524-effd-4e13-8fae-e71498d40f27" },
+  { n = 6, title = "Zhřešil jsem", mbid = "7ff9c36f-aa4e-41d6-98b6-287371111c2b" },
+  { n = 7, title = "Trojjediná", mbid = "69e0b802-9f2d-409e-a449-33434c2985a7" },
+  { n = 8, title = "Otče", mbid = "5c35b6bf-8a76-442c-8112-5be432628bb9" },
+  { n = 9, title = "Noc temná", mbid = "dc036961-c888-4be7-9e0d-c932ddad0c66" },
+]
+
+[[release]]
+mbid = "c8e2b77b-937e-3f6c-b84c-9770c840d82e"
+title = "Magor's Shem"
+type = "album"
+date = "2008"
+tracks = [
+  { n = 1, title = "Non-Stop Opera", mbid = "99c64791-8ff9-497d-8782-105da192e413" },
+  { n = 2, title = "Foggy Night", mbid = "d293c170-3edd-4191-ae32-149ff6b701ae" },
+  { n = 3, title = "Come On", mbid = "a8de6122-08f1-4663-864d-8cc29a1cfbaa" },
+  { n = 4, title = "The Television Idyll", mbid = "bcfa9787-9331-4408-b56f-9011b080b75d" },
+  { n = 5, title = "Mary, Wake Up", mbid = "717a82f4-657f-48fe-98b8-06378b973d2f" },
+  { n = 6, title = "Magor's Shem", mbid = "c5596031-de0f-497e-81bb-01fd1a1045ee" },
+]
+
+[[release]]
+mbid = "4891da78-1546-41b1-8499-2aa68ef39de8"
+title = "Obešel já polí pět - koncert na počest ladislava klímy"
+type = "album"
+date = "2009"
+tracks = [
+  { disc = 1, n = 1, title = "Dechovka I.", mbid = "c6db1e2a-7aaa-4db3-820e-7c4b0f439e2a" },
+  { disc = 1, n = 2, title = "Slavná nemesis", mbid = "3a196233-8151-4c6c-a058-81609c8d186d" },
+  { disc = 1, n = 3, title = "Eterna / K denici mluvící dryáda", mbid = "e42e9a87-93ee-4691-b9a1-c0b5c9d1d624" },
+  { disc = 1, n = 4, title = "Jak bude po smrti", mbid = "f900ddb8-c603-4387-80fd-152ccee74e93" },
+  { disc = 1, n = 5, title = "Jsem absolutní vůle", mbid = "bd84ed45-2cb6-4935-a55e-c7f000f40274" },
+  { disc = 1, n = 6, title = "Dechovka II.", mbid = "3dfaea59-2617-4d9f-bf51-43b09032e536" },
+  { disc = 2, n = 1, title = "Jak bude po smrti", mbid = "d056f51a-56f8-4540-8c17-e4c3c6075027" },
+  { disc = 2, n = 2, title = "Slavná nemesis", mbid = "2c152714-f767-4d16-b655-10964699dee8" },
+  { disc = 2, n = 3, title = "Jsem absolutní vůle", mbid = "1284f928-490b-483a-bdc7-da46a626b866" },
+]
+
+[[release]]
+mbid = "506b06d8-2c83-4dca-9bb3-e0c1fccf1ea4"
+title = "Maska za maskou"
+type = "album"
+date = "2009-12-23"
+tracks = [
+  { n = 1, title = "TV idylka", mbid = "9e9b93f3-4b5c-4cb4-989a-48256c894489" },
+  { n = 2, title = "Marie, vstávej", mbid = "7875271a-5940-4034-8d63-5932e26c2727" },
+  { n = 3, title = "Maska", mbid = "0d8739aa-9608-45ac-8dc2-bfaee4d6c9f8" },
+  { n = 4, title = "Cizí vlasy", mbid = "067d88f7-e0ec-49fb-ade9-6f0c9f67507d" },
+  { n = 5, title = "Non stop Opera", mbid = "9d7c345a-d73c-4949-9be5-c0e4b659d219" },
+  { n = 6, title = "Pojď", mbid = "ba208787-f50a-4de4-9466-9d3a9a9643b0" },
+  { n = 7, title = "Je večer mlha padá", mbid = "3adbdb8f-ba04-476a-a282-f79faafafa35" },
+  { n = 8, title = "Smrt", mbid = "f81e67c0-13a0-44d4-957e-a2d6ed372394" },
+  { n = 9, title = "Pod křížem zůstaly ženy", mbid = "8dd07c09-51e7-499c-967c-b55105ede380" },
+  { n = 10, title = "Magorův šém", mbid = "430c8749-f313-41a7-a98a-1cc45f6f9184" },
+  { n = 11, title = "Jednou nohou/Vůl hvězda ranní", mbid = "4a85bf6c-4b0e-4cc6-9d58-1cbe9237a420" },
+  { n = 12, title = "Přes práh hvězd…", mbid = "4f1c1993-710a-4bf7-b63d-627ed1199c10" },
+  { n = 13, title = "Tygr v Praze", mbid = "031c122b-e57a-4234-998a-6361936b6120" },
+]
