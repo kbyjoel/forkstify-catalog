@@ -214,6 +214,32 @@ tracks = [
 ]
 
 [[release]]
+mbid = "133e021e-37b7-303c-b8ae-d8abdac66835"
+title = "Belle‐Île‐en‐Mer 1977–1988"
+type = "album"
+date = "1989-05-11"
+by_hand = true
+tracks = [
+  { n = 1, title = "Rockollection", mbid = "1ae33e49-a43a-43b1-9587-26e10f1bca16" },
+  { n = 2, title = "Bubble Star", mbid = "efc9dd65-6a66-402b-b776-aac7933152a6" },
+  { n = 3, title = "Karin Redinger", mbid = "4ddea3b4-53f9-482a-b2eb-34532eff8cf1" },
+  { n = 4, title = "Cocktail chez Mademoiselle", mbid = "16e77836-5831-4d26-82c4-27c9599c2d04" },
+  { n = 5, title = "Grimaud", mbid = "88587908-04c9-497f-8b97-ad3e74ed4a7a" },
+  { n = 6, title = "Le Cœur grenadine", mbid = "96c99863-b50c-45f0-9823-26636f42b5d8" },
+  { n = 7, title = "Surfing Jack", mbid = "4637c04a-a08b-4e7a-b4ad-47d1abf6d3b6" },
+  { n = 8, title = "Idéal simplifié", mbid = "fe24da75-a006-4171-bda0-dc5e8456db9c" },
+  { n = 9, title = "Ricken", mbid = "a8b2c1d8-9278-4b24-b28a-5159738ad754" },
+  { n = 10, title = "Liebe", mbid = "bf78199d-0fc9-4e7c-b36f-21ea830e0704" },
+  { n = 11, title = "Bopper en larmes", mbid = "36febd07-c935-47de-a3b4-3bf2a2ca0262" },
+  { n = 12, title = "Mayenne", mbid = "f1c0254c-2833-4f32-912f-76b0d301d3ff" },
+  { n = 13, title = "Désir, désir", mbid = "55147e25-06c1-4ea2-b84a-393d7d7f9dbd" },
+  { n = 14, title = "Les Nuits sans Kim Wilde", mbid = "64531f86-e3c4-4d8c-9c61-1ccdd8592454" },
+  { n = 15, title = "Belle‐Île‐en‐Mer, Marie‐Galante", mbid = "efc69f80-eb20-4c92-b7e8-e7f4239c1feb" },
+  { n = 16, title = "My Song of You", mbid = "b75fa913-78d4-465e-978a-31cfa3926d08" },
+  { n = 17, title = "Le soleil donne", mbid = "387cc0ec-688a-484e-866b-b6b9ae1ee54b" },
+]
+
+[[release]]
 mbid = "b3d1db50-eca5-3b3c-b631-048d65b9b94c"
 title = "Caché derrière"
 type = "album"
