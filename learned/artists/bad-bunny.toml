@@ -6,14 +6,22 @@ added = true
 [tops."BAILE INoLVIDABLE"]
 plays = 1.9233384734244436
 last = "2026-10-02"
+liked = true
+albums = ["DeBÍ TiRAR MáS FOToS"]
 
 [tops.DtMF]
 plays = 2.479931583121034
 last = "2026-12-10"
 
+[tops."LO QUE LE PASÓ A HAWAii"]
+liked = true
+albums = ["DeBÍ TiRAR MáS FOToS"]
+
 [tops.NUEVAYoL]
 plays = 1.0
 last = "2026-10-02"
+liked = true
+albums = ["DeBÍ TiRAR MáS FOToS"]
 
 [tops."¿Quien Tu Eres?"]
 plays = 1.0

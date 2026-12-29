@@ -3,6 +3,18 @@ weight = 1.0
 unliked = true
 added = true
 
+[tops."Chem-cheminée - Live"]
+liked = true
+albums = ["Piano Solo"]
+
 [tops."Cool Jazz"]
 liked = true
 albums = ["Arthur H"]
+
+[tops."Cool Jazz - Live"]
+liked = true
+albums = ["Piano Solo"]
+
+[albums."Piano Solo"]
+liked = true
+liked_on = "2026-12-29"
