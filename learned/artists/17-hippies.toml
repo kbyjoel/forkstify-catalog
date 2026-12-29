@@ -2,3 +2,15 @@ plays = 0.0
 weight = 1.0
 added = true
 added_on = "2026-12-27"
+starts = 2
+
+[tops."Marlène"]
+liked = true
+albums = [
+    "Anatomy & Metamorphosis",
+    "Ifni",
+]
+
+[tops."Saragina Rumba"]
+liked = true
+albums = ["Anatomy & Metamorphosis"]
