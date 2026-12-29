@@ -4,6 +4,10 @@ weight = 1.0
 unliked = true
 added = true
 
+[tops."Je dis aime - Live"]
+liked = true
+albums = ["Le Tour de -M-"]
+
 [tops."Qui de nous deux"]
 plays = 1.0
 last = "2026-09-09"
@@ -21,6 +25,10 @@ liked = true
 liked_on = "2026-12-12"
 
 [albums."Labo -M-"]
+liked = true
+liked_on = "2026-12-29"
+
+[albums."Le Tour de -M-"]
 liked = true
 liked_on = "2026-12-29"
 

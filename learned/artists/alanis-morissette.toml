@@ -1,6 +1,7 @@
 plays = 3.123335529196353
 last = "2026-12-12"
 weight = 1.0
+unliked = true
 added = true
 starts = 4
 
@@ -19,3 +20,7 @@ last = "2026-09-12"
 [tops."Thank You"]
 plays = 1.0
 last = "2026-09-12"
+
+[tops."You Oughta Know"]
+liked = true
+albums = ["Jagged Little Pill"]
