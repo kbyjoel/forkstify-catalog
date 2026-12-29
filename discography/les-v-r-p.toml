@@ -1,0 +1,148 @@
+format = 1
+
+[[release]]
+mbid = "f65f11fb-45b3-4229-b7c0-f2a67904cef8"
+title = "Je n'en peux plus"
+type = "single"
+date = "1989"
+tracks = [
+  { n = 1, title = "Je n'en peux plus", mbid = "51e1e754-0974-48c9-a280-1e4daa70af82" },
+  { n = 2, title = "Le père Noël (il ne passera pas par moi)", mbid = "7d4f132c-03c0-4213-a0d0-026c26aae3bf" },
+]
+
+[[release]]
+mbid = "79d5c18e-80b3-30b8-aa43-4f66929529c6"
+title = "Remords et tristes pets"
+type = "album"
+date = "1989-12-18"
+tracks = [
+  { n = 1, title = "Le camp d'entraînement", mbid = "77b3ce5f-d2fe-4dab-8c88-3b9bce044b3b" },
+  { n = 2, title = "Le roi de la route", mbid = "a02623e6-6ebd-4e37-9d79-c44362dab924" },
+  { n = 3, title = "Le nain", mbid = "1b9356e7-4146-4f9f-9ed0-4ecf8099e118" },
+  { n = 4, title = "Jacques", mbid = "d5c1d610-c78a-45c8-9603-6a6aff4cd765" },
+  { n = 5, title = "Mardi Gras", mbid = "470055f8-1749-4421-9688-d0ac94ea8737" },
+  { n = 6, title = "Je n'en peux plus", mbid = "50091aff-ffe3-433a-ac9f-35e08705aa87" },
+  { n = 7, title = "Blues intestinal", mbid = "ca2bd701-379d-487b-baab-966251dbec0c" },
+  { n = 8, title = "Les livres de fesse", mbid = "a215d5ef-580c-4afc-bde1-ab33cddf5770" },
+  { n = 9, title = "Le viet", mbid = "f4c19e94-92ed-4fb8-9112-5e47b8206103" },
+  { n = 10, title = "V.R.P.", mbid = "c5d2d9a9-e662-448b-892f-ddc99f73dea7" },
+  { n = 11, title = "Alexandrie, Alexandra", mbid = "6c3069ff-5a79-402d-895c-bb8df6d506e6" },
+]
+
+[[release]]
+mbid = "448f456f-3038-470d-983a-21b0f17c618a"
+title = "Ramon Perez"
+type = "single"
+date = "1990"
+tracks = [
+  { n = 1, title = "Ramon Perez", mbid = "aa395c67-7f93-46c5-9a38-ac22fdeb05ab" },
+  { n = 2, title = "Le déménageur", mbid = "dd0092c5-dbe7-481b-8dd0-d02358ec0197" },
+]
+
+[[release]]
+mbid = "8a65a152-dd74-302d-afe3-c00d986479e4"
+title = "Retire les nains de tes poches"
+type = "album"
+date = "1990-09-17"
+tracks = [
+  { n = 1, title = "Les auréoles", mbid = "8aa2f9b3-50c3-4585-9d54-a46875e4aba7" },
+  { n = 2, title = "Ramon Perez", mbid = "aa395c67-7f93-46c5-9a38-ac22fdeb05ab" },
+  { n = 3, title = "Macramé les doigts", mbid = "5dae4084-216f-4f4a-a5b1-189eed6b82e2" },
+  { n = 4, title = "Affolement de naines", mbid = "68b8de4f-8c09-42af-b2de-a949389fc25c" },
+  { n = 5, title = "La misère des voix vulgaires", mbid = "b9078431-e396-44e4-9964-bffef9380229" },
+  { n = 6, title = "Ah! le Papayou", mbid = "47b8704f-8205-411e-949d-6ce04686e0eb" },
+  { n = 7, title = "Les nénés des nanas des nains", mbid = "4953b630-66bd-496f-a429-30863058dd29" },
+  { n = 8, title = "Nul à chier", mbid = "e79bd62e-fa1a-41dc-a173-cae591a6d8f3" },
+  { n = 9, title = "Sidney", mbid = "89d943f3-4b59-438f-8f52-c8ba633828c6" },
+  { n = 10, title = "Cannes", mbid = "6e4195bf-4e71-45c0-ac2d-df90b7c9d6e0" },
+  { n = 11, title = "La grande traversée", mbid = "c53f3fe7-a0a3-4318-adf9-5023f5926c3d" },
+  { n = 12, title = "Tabernacle!", mbid = "0dca3493-196b-4e40-b6a7-98300a3f914b" },
+  { n = 13, title = "Jean-René", mbid = "c1637188-89ab-46af-8bb2-231179dc5794" },
+  { n = 14, title = "Ta sœur", mbid = "db4d58d2-061c-4ba3-bffc-a9594f687c6b" },
+]
+
+[[release]]
+mbid = "9f94caa7-c8d7-4d0b-b02c-e23aeba9b11e"
+title = "Ta sœur"
+type = "single"
+date = "1991"
+tracks = [
+  { n = 1, title = "Ta sœur", mbid = "7a420ddf-0cae-4e17-a0fd-07063e2f45d0" },
+  { n = 2, title = "La misère des voix vulgaires (instrumental)", mbid = "0bafbb30-6c18-4259-9d2a-472aa074aa9c" },
+  { n = 3, title = "Frites moules (live)", mbid = "1692ce19-610b-4b1d-abf7-1bb20c5396be" },
+]
+
+[[release]]
+mbid = "97ce74e9-6f59-4536-b36e-1602c8a53afa"
+title = "Mémère"
+type = "single"
+date = "1992"
+tracks = [
+  { n = 1, title = "Mémère", mbid = "393d6238-d72d-43ff-b040-cd827c852c9a" },
+  { n = 2, title = "Le nain (remix japonais)", mbid = "f7d4501c-1e04-43ec-85a7-ab6402a19462" },
+  { n = 3, title = "Meurtre-opéra en rade de Brest", mbid = "74357c88-a83f-4f98-b249-86f4e9bd5968" },
+]
+
+[[release]]
+mbid = "31a426ca-890b-33ec-9810-18c2f8689f5c"
+title = "Vacances prolongées"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Une blague", mbid = "91ab62f2-ad76-4459-980e-c9921bbca5d9" },
+  { n = 2, title = "La grosse papille", mbid = "641b0a52-fed5-4acf-b104-a32364971ffa" },
+  { n = 3, title = "La Picardie", mbid = "cacda096-5d5c-4701-8f56-5de304812b40" },
+  { n = 4, title = "Léo", mbid = "1183698c-fdd7-47ef-94a8-328619771594" },
+  { n = 5, title = "L'écho rameur", mbid = "67f64fa6-8111-4f99-89b2-49cb381b9edc" },
+  { n = 6, title = "Bartek", mbid = "883665ac-891a-4aaa-9cd5-4ad76d4e52a8" },
+  { n = 7, title = "Sttelllamentable", mbid = "ae454591-208d-4eb6-9036-86cb38f9d7f3" },
+  { n = 8, title = "Tout pour le fric", mbid = "4ac1b7a8-be11-4d20-86b6-ef44f1fe18a0" },
+  { n = 9, title = "Abdul", mbid = "d0984f57-2da0-445b-82e3-f2d25f948a3a" },
+  { n = 10, title = "Aujourd'hui c'est dimanche", mbid = "65bedee2-caa2-40b5-a991-df9e84f3097f" },
+  { n = 11, title = "Partir", mbid = "4a8448b7-fd47-47f3-9cb2-86bcb4f0ec14" },
+  { n = 12, title = "Mémère", mbid = "393d6238-d72d-43ff-b040-cd827c852c9a" },
+  { n = 13, title = "Ma vache a grossi", mbid = "ef3f16cc-9968-4275-8d16-19d8135c51f0" },
+  { n = 14, title = "Salope", mbid = "74bd8416-b39d-4955-94ba-96ff802afa1f" },
+]
+
+[[release]]
+mbid = "d1361462-2837-3cd7-b776-ace8c38e17aa"
+title = "Les VRP"
+type = "single"
+tracks = [
+  { n = 1, title = "Cannes (Live)", mbid = "49f335ce-7f28-4983-994b-bef59c12c76c" },
+  { n = 2, title = "Ramon Perez (Live)", mbid = "eb9a35a2-6032-4149-9c9a-d9eef71c280e" },
+  { n = 3, title = "Pompidou part en vacances", mbid = "7f708383-1fab-42d6-93bd-774ad35993a2" },
+]
+
+[[release]]
+mbid = "4038c21a-59ff-3fc9-9978-9d9219a3798e"
+title = "Retire les nains de tes poches / Remords et tristes pets"
+type = "album"
+tracks = [
+  { n = 1, title = "Les auréoles", mbid = "8aa2f9b3-50c3-4585-9d54-a46875e4aba7" },
+  { n = 2, title = "Ramon Perez", mbid = "aa395c67-7f93-46c5-9a38-ac22fdeb05ab" },
+  { n = 3, title = "Macramé les doigts", mbid = "5dae4084-216f-4f4a-a5b1-189eed6b82e2" },
+  { n = 4, title = "Affolement de naines", mbid = "68b8de4f-8c09-42af-b2de-a949389fc25c" },
+  { n = 5, title = "La misère des voix vulgaires", mbid = "b9078431-e396-44e4-9964-bffef9380229" },
+  { n = 6, title = "Ah! le Papayou", mbid = "47b8704f-8205-411e-949d-6ce04686e0eb" },
+  { n = 7, title = "Les nénés des nanas des nains", mbid = "4953b630-66bd-496f-a429-30863058dd29" },
+  { n = 8, title = "Nul à chier", mbid = "e79bd62e-fa1a-41dc-a173-cae591a6d8f3" },
+  { n = 9, title = "Sidney", mbid = "89d943f3-4b59-438f-8f52-c8ba633828c6" },
+  { n = 10, title = "Cannes", mbid = "6e4195bf-4e71-45c0-ac2d-df90b7c9d6e0" },
+  { n = 11, title = "La grande traversée", mbid = "c53f3fe7-a0a3-4318-adf9-5023f5926c3d" },
+  { n = 12, title = "Tabernacle!", mbid = "0dca3493-196b-4e40-b6a7-98300a3f914b" },
+  { n = 13, title = "Jean-René", mbid = "c1637188-89ab-46af-8bb2-231179dc5794" },
+  { n = 14, title = "Ta sœur", mbid = "db4d58d2-061c-4ba3-bffc-a9594f687c6b" },
+  { n = 15, title = "Le camp d'entraînement", mbid = "77b3ce5f-d2fe-4dab-8c88-3b9bce044b3b" },
+  { n = 16, title = "Le roi de la route", mbid = "a02623e6-6ebd-4e37-9d79-c44362dab924" },
+  { n = 17, title = "Le nain", mbid = "1b9356e7-4146-4f9f-9ed0-4ecf8099e118" },
+  { n = 18, title = "Jacques", mbid = "d5c1d610-c78a-45c8-9603-6a6aff4cd765" },
+  { n = 19, title = "Mardi Gras", mbid = "470055f8-1749-4421-9688-d0ac94ea8737" },
+  { n = 20, title = "Je n'en peux plus", mbid = "50091aff-ffe3-433a-ac9f-35e08705aa87" },
+  { n = 21, title = "Blues intestinal", mbid = "ca2bd701-379d-487b-baab-966251dbec0c" },
+  { n = 22, title = "Les livres de fesse", mbid = "a215d5ef-580c-4afc-bde1-ab33cddf5770" },
+  { n = 23, title = "Le viet", mbid = "f4c19e94-92ed-4fb8-9112-5e47b8206103" },
+  { n = 24, title = "V.R.P.", mbid = "c5d2d9a9-e662-448b-892f-ddc99f73dea7" },
+  { n = 25, title = "Alexandrie Alexandra", mbid = "6c3069ff-5a79-402d-895c-bb8df6d506e6" },
+]
