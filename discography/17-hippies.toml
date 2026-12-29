@@ -291,6 +291,7 @@ title = "Anatomy & Metamorphosis"
 type = "album"
 date = "2016-01-15"
 by_hand = true
+spotify = "0gCFzVQsEffOlpYSQJIGOg"
 tracks = [
   { disc = 1, n = 1, title = "Son mystère", mbid = "ee22b752-5e4a-44f6-aa1e-a12f8aacd0e9" },
   { disc = 1, n = 2, title = "Uz", mbid = "5744f5e5-dde4-4ebd-9b1d-af1a3e1712b0" },
