@@ -6,15 +6,31 @@ added = true
 [tops.Bain]
 plays = 1.0
 last = "2026-10-15"
+liked = true
+albums = ["Cabadzi x Blier"]
 
 [tops.Bouche]
 plays = 1.9025350056933643
 last = "2026-11-11"
 liked = true
 
+[tops."D'en haut la ville est belle en bas"]
+liked = true
+albums = ["Des angles et des épines"]
+
+[tops.Grave]
+liked = true
+albums = ["Cabadzi x Blier"]
+
+[tops.Oui]
+liked = true
+albums = ["Cabadzi x Blier"]
+
 [tops."Polaroïd"]
 plays = 1.0
 last = "2026-11-06"
+liked = true
+albums = ["Cabadzi x Blier"]
 
 [tops."Un deux trois"]
 plays = 1.9811888466490064

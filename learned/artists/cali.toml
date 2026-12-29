@@ -1,0 +1,20 @@
+plays = 0.0
+weight = 1.0
+added = true
+starts = 1
+
+[tops."C'est quand le bonheur"]
+liked = true
+albums = ["L’Amour parfait"]
+
+[tops."Pensons à l’avenir"]
+liked = true
+albums = ["L’Amour parfait"]
+
+[tops."Tes désirs font désordre"]
+liked = true
+albums = ["L’Amour parfait"]
+
+[albums."L’Amour parfait"]
+liked = true
+liked_on = "2026-12-29"

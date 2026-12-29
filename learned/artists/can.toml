@@ -10,6 +10,10 @@ liked = true
 plays = 1.0
 last = "2026-09-11"
 
+[tops.Mushroom]
+liked = true
+albums = ["Tago Mago"]
+
 [tops.Paperhouse]
 plays = 1.9025350056933643
 last = "2026-10-19"

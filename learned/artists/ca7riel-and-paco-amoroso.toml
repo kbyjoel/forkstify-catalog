@@ -1,4 +1,33 @@
 plays = 0.0
 weight = 1.0
+unliked = true
 added = true
 added_on = "2026-12-27"
+
+[tops."La que puede, puede"]
+liked = true
+albums = ["Baño María"]
+
+[links.bad-bunny]
+strength = 4
+how = "similar"
+why = ["Latin trap and reggaeton bent into playful, genre-hopping pop with irreverent humour."]
+added_on = "2026-12-29"
+
+[links.childish-gambino]
+strength = 4
+how = "similar"
+why = ["Elastic live funk, falsetto soul and rap delivered with theatrical, tongue-in-cheek swagger."]
+added_on = "2026-12-29"
+
+[links.molotov]
+strength = 3
+how = "influence"
+why = ["Spanish-language rap over heavy funk-rock bass, driven by provocation and crude humour."]
+added_on = "2026-12-29"
+
+[links.outkast]
+strength = 3
+how = "influence"
+why = ["A flamboyant duo of contrasting voices, rapping over rubbery funk and psychedelic soul."]
+added_on = "2026-12-29"
