@@ -3,6 +3,14 @@ last = "2026-11-02"
 weight = 1.0
 added = true
 
+[tops."Ball and Biscuit"]
+liked = true
+albums = ["Elephant"]
+
+[tops."I Just Don’t Know What to Do With Myself"]
+liked = true
+albums = ["Elephant"]
+
 [tops."Seven Nation Army"]
 plays = 1.0
 last = "2026-11-02"

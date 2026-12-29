@@ -1,0 +1,12 @@
+plays = 0.0
+weight = 1.0
+added = true
+
+[tops."Swing Easy"]
+liked = true
+albums = ["Ball of Fire"]
+
+[links.17-hippies]
+strength = 3
+how = "influence"
+added_on = "2026-12-29"

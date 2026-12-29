@@ -1,9 +1,22 @@
 plays = 2.735630032610703
 last = "2026-11-30"
 weight = 1.0
+unliked = true
 added = true
+
+[tops."Is This It"]
+liked = true
+albums = ["Is This It"]
 
 [tops."Psycho Shit"]
 plays = 2.735630032610703
 last = "2026-11-30"
 liked = true
+
+[tops.Someday]
+liked = true
+albums = ["Is This It"]
+
+[albums."Is This It"]
+liked = true
+liked_on = "2026-12-29"
