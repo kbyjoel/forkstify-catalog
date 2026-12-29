@@ -1,0 +1,115 @@
+format = 1
+
+[[release]]
+mbid = "f3a4740a-6691-35dc-9ae1-0a1bc7e68b6b"
+title = "Caribe"
+type = "album"
+date = "1992"
+tracks = [
+  { n = 1, title = "Son desangrado", mbid = "ac86403f-cddd-4933-8973-7e4453441b8e" },
+  { n = 2, title = "Y decídete mi amor", mbid = "5f968b59-73a7-4103-ab65-e331945e8a5d" },
+  { n = 3, title = "Contigo aprendí", mbid = "41e2f280-55e8-4573-b422-10e80c3c3614" },
+  { n = 4, title = "Buenos días América", mbid = "f3eb96d4-8554-4775-9e5c-659553cf6afd" },
+  { n = 5, title = "Crin hirusta", mbid = "5007a335-245f-442e-8d4b-4a3e7f14c870" },
+  { n = 6, title = "Tú, mi delirio", mbid = "df683599-dbc6-472f-95c8-eff93167f24f" },
+  { n = 7, title = "Sembrando para ti", mbid = "2345fd50-bf92-491b-924a-fd6e06db9d74" },
+  { n = 8, title = "No te empeñes más", mbid = "6ed0429d-fa02-4e7b-bb79-8ce447c8c454" },
+  { n = 9, title = "Ya ves", mbid = "26800fbd-7290-425c-80c2-f8174b099816" },
+  { n = 10, title = "Ámame como soy", mbid = "f32da7a7-1507-4439-9e38-4fc9362c1a6c" },
+  { n = 11, title = "Rabo de nube", mbid = "7f741b0d-43e3-4a18-adf5-1226f9b545db" },
+]
+
+[[release]]
+mbid = "a31d4d22-0b03-42ea-bd00-ee2bf373ffba"
+title = "Tres"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "La Violencia", mbid = "5ed49e2c-a9d8-4c54-9389-0abac04d21c8" },
+  { n = 2, title = "Jaruška", mbid = "98ec066c-f0a4-47c4-80a2-29a8c0020bbd" },
+  { n = 3, title = "El viejito barbudo", mbid = "f6366de9-56a4-4905-9998-66705cfa700a" },
+  { n = 4, title = "América", mbid = "5449d6c1-953f-477d-9162-b0248fc3dcfa" },
+  { n = 5, title = "Sonrisa frágil", mbid = "bcb17472-0bd5-4766-8e21-6a76401e9a7a" },
+  { n = 6, title = "Vísperas", mbid = "2abbf355-922e-41a1-99f2-562d7d09d919" },
+  { n = 7, title = "En cantar", mbid = "9d7c6d4a-2ba9-4c16-9852-247d368c35fc" },
+  { n = 8, title = "Angélica", mbid = "e2ee1103-1ffe-43fb-8750-7763192c3ddd" },
+  { n = 9, title = "Siendo fuego", mbid = "561d5c2c-722b-4517-b47a-e0c9401109d0" },
+  { n = 10, title = "Caña de azúcar", mbid = "c8e1ab8a-fd15-4000-ba5a-e98160efb87c" },
+  { n = 11, title = "Aguja del sol", mbid = "ce56bee9-ab96-44a3-b8c3-6331f29f5afa" },
+]
+
+[[release]]
+mbid = "47058e5e-8826-3c61-a106-616edc572d12"
+title = "Skleněná vrba"
+type = "album"
+date = "1999-04"
+tracks = [
+  { n = 1, title = "Lajla tóv (Dobrou noc)", mbid = "4e9d82e0-2aa7-495a-99bb-24eb57e12e4c" },
+  { n = 2, title = "Horas que caen sin verte", mbid = "65adda98-9321-4798-8e29-fb7089c7e239" },
+  { n = 3, title = "Andělská", mbid = "a404a4e2-a903-40b7-b44e-cafe1964f72c" },
+  { n = 4, title = "Dia azul", mbid = "8b0e5946-e10e-4426-a6a4-7494a1bbec7e" },
+  { n = 5, title = "Nechoď nikam", mbid = "40d9d6de-1e73-4e5b-9a2b-dc061cca9292" },
+  { n = 6, title = "Caa lluvia", mbid = "c0a39517-df70-40f8-b9f6-92c2fc7fc33a" },
+  { n = 7, title = "Námořnická", mbid = "dec64b6d-2146-4260-8414-61768c9eacc8" },
+  { n = 8, title = "Kateřina", mbid = "961d11fb-88e3-4a5e-ba02-e10a7e9ee40f" },
+  { n = 9, title = "Bolero", mbid = "9067c93b-21c2-4b4d-a281-8982d6434836" },
+  { n = 10, title = "Sauce de crital", mbid = "c48effd1-26f0-412b-a34f-42ad5c1529cc" },
+  { n = 11, title = "Bossa ma s fousama", mbid = "c74352b4-b0de-4298-985d-a3d11fc88753" },
+  { n = 12, title = "Semilla de valor", mbid = "4ecae543-4fa4-4dd0-8c55-c8e2aac9293e" },
+]
+
+[[release]]
+mbid = "627f93b5-671a-3fcd-b074-9e37f9268656"
+title = "Barvy všecky"
+type = "album"
+date = "2001-11-16"
+tracks = [
+  { n = 1, title = "Mami, já vodu nechci", mbid = "257481ad-90d6-4759-ad1e-a3c5b954c568" },
+  { n = 2, title = "V buši", mbid = "6bc5b63e-6a8a-4e0e-aaf0-70273aa3b875" },
+  { n = 3, title = "Taši delé", mbid = "a7929f39-2cef-4a97-a360-df720a2754db" },
+  { n = 4, title = "Gautama", mbid = "63d7afa5-ac43-4c4a-9ece-9bb8c0b0a882" },
+  { n = 5, title = "Piráti", mbid = "15b47bf9-527c-4290-b870-67d6466b8f6b" },
+  { n = 6, title = "Rosa", mbid = "d21eda6e-a901-40c1-b4e7-7a28411cdeca" },
+  { n = 7, title = "Soske", mbid = "2807787f-764e-4f28-be5d-75eed2eb6e0e" },
+  { n = 8, title = "Dnes nefouká vítr, miláčku", mbid = "9048836b-006f-4ab1-883f-5d7b1ad5eee3" },
+  { n = 9, title = "Pro labutě", mbid = "7c7c40e2-9691-4db8-a89e-330127ba3154" },
+  { n = 10, title = "Indiánská", mbid = "d2824247-bb93-47ee-bdc8-5ca263ad3884" },
+  { n = 11, title = "Lišaji", mbid = "d70f26a6-3f53-4070-9882-ca00d7fc14a1" },
+  { n = 12, title = "Kamínek", mbid = "942f9bb8-ace0-4da0-b155-a772a3ee4150" },
+  { n = 13, title = "A Deus", mbid = "f5563076-3e70-4eea-8f94-328980ff9671" },
+  { n = 14, title = "Řekni mi, Bože", mbid = "ebbacaff-00c4-42a3-9ed0-d1d1e6be54d6" },
+]
+
+[[release]]
+mbid = "40f2955b-2375-3431-95a0-bd75e9914723"
+title = "Jako Šántidéví"
+type = "album"
+date = "2003-10-27"
+tracks = [
+  { n = 1, title = "Marie", mbid = "bc945e13-d0a1-48f8-a167-728eba8b81a4" },
+  { n = 2, title = "Pokojný a jasný", mbid = "07cab120-1232-452d-9340-a8c3fe4ea14b" },
+  { n = 3, title = "Bagdád", mbid = "815e6992-9e9b-4bb1-aed2-f1258c412b20" },
+  { n = 4, title = "Do nebes", mbid = "8634c00f-2b87-4ab9-865d-de15dc5a310a" },
+  { n = 5, title = "Cesta dom'", mbid = "34504761-5243-40cf-845a-7f96fc9cab76" },
+  { n = 6, title = "Svátek má Žofie", mbid = "e5c7e6ce-4fcb-478e-b0e2-f937f734e40b" },
+  { n = 7, title = "Jarná", mbid = "eed4bf91-8d95-4cde-a42b-4b13cbe272c8" },
+  { n = 8, title = "Klobouk", mbid = "a9d5c117-04f4-437d-a72e-8711e3276922" },
+  { n = 9, title = "Orlice", mbid = "7065aaaa-3f06-413f-a27a-8026ebb9622d" },
+  { n = 10, title = "Amen", mbid = "77b466f2-ed1a-48af-8f3f-2a489b4013e1" },
+  { n = 11, title = "Koleda", mbid = "7faec42d-8078-4941-8c43-0c363f47489f" },
+  { n = 12, title = "E drabára", mbid = "056ce5ce-d389-4d79-be35-8154103f0394" },
+  { n = 13, title = "Vřelé díky z pupku", mbid = "417d2775-9ee2-4bb9-9d6d-0da358913f08" },
+  { n = 14, title = "Jablko", mbid = "3af82d57-83fa-4aae-b46e-2676cbc056bd" },
+  { n = 15, title = "Zatím hodně pus", mbid = "b171e1b5-df26-46a8-af90-ed71f6ea4c82" },
+  { n = 16, title = "Bohyně míru", mbid = "f9eb9f69-e2d0-4c07-959d-9822a1271dc3" },
+  { n = 17, title = "Vrabčák, čaroděj", mbid = "3276dc2f-efbd-4dcd-bfe1-6f30532e5741" },
+]
+
+[[release]]
+mbid = "0fe289bf-1194-4a37-84f0-8f893bc6095f"
+title = "Čert ví proč"
+type = "single"
+date = "2024-12-31"
+tracks = [
+  { n = 1, title = "Čert ví proč", mbid = "8eb70787-17a1-434e-ae95-2401d0faa952" },
+]
