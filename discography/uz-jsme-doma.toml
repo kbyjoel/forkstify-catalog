@@ -1,0 +1,256 @@
+format = 1
+
+[[release]]
+mbid = "0ad90edc-1da3-3ee3-bc8d-90cfd13f94f8"
+title = "Uprostřed slov"
+type = "album"
+date = "1990"
+tracks = [
+  { n = 1, title = "Ámen / Jó nebo nebo [Amen / Yeah or or]", mbid = "57808bbb-2898-4c14-9335-5ec6d4a40fe0" },
+  { n = 2, title = "Juleček - Little Julius", mbid = "fa080a68-9bd5-489d-8d1a-ab4ddadd3183" },
+  { n = 3, title = "Telefón - Telephone", mbid = "e33ca3d1-0734-435d-b136-5668c8ffdf5d" },
+  { n = 4, title = "Uprostřed slov - In the Middle of Words", mbid = "59c7459f-e666-47c6-946b-94a453457fee" },
+  { n = 5, title = "Dítě - Child", mbid = "c40508c4-1a91-48af-bde3-f8fd8e0a2d28" },
+  { n = 6, title = "Fíkus - Rubber Tree", mbid = "78d7934b-6257-43d9-8b8c-e140df152133" },
+  { n = 7, title = "Sousedská - Neighbourly", mbid = "222409d2-0ef9-48b8-81db-8ec438b2ed21" },
+  { n = 8, title = "Sopot - Sopot [a town in Poland]", mbid = "cba8a021-c763-46a5-b9c0-bfa3569484d2" },
+  { n = 9, title = "Soubor opatření [New Progress Regulations]", mbid = "d3aff641-4595-45a6-9b7f-d14fbe1178a0" },
+  { n = 10, title = "Mek medů - Mack Madoo", mbid = "413a37f4-22b0-422b-886e-209d4f5ae141" },
+  { n = 11, title = "Šantrůček - Shantrooczech", mbid = "5c7c7855-c80d-4f43-b5da-7b0bbbc4d533" },
+  { n = 12, title = "Krešlak - Glam Leather", mbid = "ab41ca6b-1e00-445b-af84-2eaa83a6d2f6" },
+]
+
+[[release]]
+mbid = "7b189fb4-2fb6-3357-a493-e6d2e7f35e27"
+title = "Nemilovaný svět"
+type = "album"
+date = "1991"
+tracks = [
+  { n = 1, title = "Sukničkář", mbid = "1ceb257a-9ccc-4399-94fe-37f59a67740e" },
+  { n = 2, title = "Mu je ha", mbid = "8a1ed284-7931-47de-8e1e-06820b77a20f" },
+  { n = 3, title = "Tangrešt", mbid = "814ac6b1-3725-4e82-a3bf-485492fc7732" },
+  { n = 4, title = "Jazz1960", mbid = "7d7e2898-e76c-4397-bd84-2bb6a1f9057a" },
+  { n = 5, title = "Výlov rybníka", mbid = "86e50e2e-f4a3-433f-8e26-b85ff632624e" },
+  { n = 6, title = "Napůl", mbid = "8f8ebabc-fac1-448d-b056-ec073dcd6087" },
+  { n = 7, title = "Nemilovaný svět", mbid = "cd69f8e8-dca8-4222-a297-1815ef331d0b" },
+  { n = 8, title = "Tradiční kočka", mbid = "a0d1e330-8f1d-4b97-9ea8-83dc7552e1fe" },
+  { n = 9, title = "Delikatesa", mbid = "937be2c9-d35d-4ccc-b64a-cd81e9b0591a" },
+]
+
+[[release]]
+mbid = "57931ac1-6783-3893-9399-32f1081e96fa"
+title = "Hollywood"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Koroze", mbid = "e23fc3b4-4e0a-43a0-a54d-dec284f7c900" },
+  { n = 2, title = "Polykat", mbid = "b5d08328-6312-428a-ae06-1430b0711423" },
+  { n = 3, title = "Jassica", mbid = "e5369816-f085-4472-a941-879133f41963" },
+  { n = 4, title = "Zvonek", mbid = "ac964664-f4b2-4209-83de-e5a05bdefe07" },
+  { n = 5, title = "Hollywood", mbid = "714f6664-e760-4e6a-9023-df0d67d9d93d" },
+  { n = 6, title = "Vlažná a šedivá", mbid = "83ab0763-ad31-4614-a412-1c5c6acb99ba" },
+  { n = 7, title = "Poslepu", mbid = "a56a0477-5617-4e32-b09a-56f68455af4e" },
+  { n = 8, title = "Cajdák", mbid = "b2b2c1da-7540-41b9-8b85-4c5d34e91d80" },
+  { n = 9, title = "Belveder", mbid = "31bb03de-5c9b-4eb9-a2f7-6ea333bad88c" },
+  { n = 10, title = "Jdi tam, nevím kam, přines to, nevím co", mbid = "5d150a27-1ef6-4fca-a82f-3d84735c585e" },
+]
+
+[[release]]
+mbid = "b9055068-81cb-4acb-bda0-49933948ff5f"
+title = "Hollywood"
+type = "single"
+date = "1993"
+tracks = [
+  { n = 1, title = "Holywood (Věnováno Ženám, Zubům a Nehtům)", mbid = "6f66151b-5ecb-480e-9d5a-e4e502caa140" },
+  { n = 2, title = "Cajdák", mbid = "73016aa2-d913-4189-ba9f-c242c2a050d8" },
+  { n = 3, title = "Poslepu", mbid = "5c38a617-45e1-46ad-8f9e-771d84fe485f" },
+]
+
+[[release]]
+mbid = "27011e2d-0cff-37cc-a1e7-a403e6fba5e5"
+title = "Unloved World"
+type = "album"
+date = "1993"
+tracks = [
+  { n = 1, title = "Der Schürzenjäger", mbid = "97a6efe9-004d-445f-9318-c1314a831616" },
+  { n = 2, title = "Mu je ha", mbid = "abab5071-1171-4ceb-9081-bdb20b1b3ba5" },
+  { n = 3, title = "Tangrest", mbid = "df2fe672-cd93-4afb-b52b-d887844d4bbe" },
+  { n = 4, title = "Jazz 1960", mbid = "9a00de76-2446-46e6-928c-6ec0557dc5d3" },
+  { n = 5, title = "Draining This Pond", mbid = "96276cde-6626-4213-b916-51d0fd83c7b6" },
+  { n = 6, title = "Halfway", mbid = "8dc56768-fe82-42a8-ab2d-40a4c933d281" },
+  { n = 7, title = "Unloved World", mbid = "e044e583-6fcf-4e5f-b381-af2db90cd5b4" },
+  { n = 8, title = "Traditional Cat", mbid = "fcbc8c6a-5fdb-489d-bdd7-38262cce9e37" },
+  { n = 9, title = "Delikates", mbid = "9dcc2fa8-8fba-428c-a190-e39dc68953b7" },
+]
+
+[[release]]
+mbid = "ce5fa93c-410d-3d8d-8a2d-a682f2a77374"
+title = "Pohádky ze Zapotřebí"
+type = "album"
+date = "1995"
+tracks = [
+  { n = 1, title = "Ránoc (pohádka o dvou možnostech) - Mornight (a fairytale about two possibilities)", mbid = "a4ef77d9-5e39-4451-89cc-827548848710" },
+  { n = 2, title = "Znovu (pohádka o nekonečném Opakování) - Over and Over (a fairytale about endless Flip-flopping)", mbid = "61bb9028-1918-4843-9469-faf72437e42c" },
+  { n = 3, title = "Kouzelník (pohádka o Zapotřebí) - Magician (a fairytale about Needland)", mbid = "b04cfca5-076f-4c4f-ac36-53c711800c70" },
+  { n = 4, title = "Bílá Hůl (pohádka o berné minci) - Blind Man's Cane (a fairytale about face value)", mbid = "88d18808-a4c4-4b59-abad-336e2b555181" },
+  { n = 5, title = "Hlína (pohádka o velkém Nepokoji) - Clay (a fairytale about a great Unrest)", mbid = "8005d55a-e4da-446e-96b4-67d7e329f319" },
+  { n = 6, title = "Ažpak (pohádka o Ažpakovi a Tadyně) - Mr. Lateron (a fairytale about Mr. Lateron and Hereona)", mbid = "b297e91e-1322-4979-8309-fad6c96cde0c" },
+  { n = 7, title = "Tadyna (pohádka o Ažpakovi a Tadyně) - Hereona (a fairytale about Mr. Lateron and Hereona)", mbid = "10ccfabb-8698-4486-ab02-5a9bfc62b399" },
+  { n = 8, title = 'Vodník (pohádka "O Vodníkovi") - Pond Troll (a fairytale about a Pond Troll)', mbid = "4ec45b2d-c284-4212-80d3-2658210469fa" },
+  { n = 9, title = "Tání (pohádka o Ochotě) - Thawing (a fairytale about Willingness)", mbid = "8b2fb9b9-57de-4dcb-9bed-969d1ee2c13f" },
+  { n = 10, title = "Kůželína (pohádka o plném vlaku) - Ms. Lazybones (a fairytale about a full train)", mbid = "7bc5123d-0e9c-49e2-95ec-07240adf5868" },
+  { n = 11, title = "Málokdo (pohádka o krunýří) - Hardly Anybody (a fairytale about armor)", mbid = "3ad57c26-f42a-4d4a-84c1-d900399fc113" },
+  { n = 12, title = "Todobot (pohádka o Chladu) - Shoefiller (a fairytale about the Chill)", mbid = "0c73026b-a6f3-4950-a2d5-fb212b10cea6" },
+]
+
+[[release]]
+mbid = "f2ec1d37-c8cd-41e8-a054-8e04421709a1"
+title = "Jaro, Peklo, Podzim, Zima"
+type = "album"
+date = "1996"
+tracks = [
+  { n = 1, title = "Vlažná a šedivá (Tanec v dolech)", mbid = "2efaa69d-e238-412d-b525-816022a5c770" },
+  { n = 2, title = "F1", mbid = "b656657b-2990-4edb-919f-ff3f3c4d81bd" },
+  { n = 3, title = "Jarní cesta", mbid = "7845f5b3-c237-47bd-9d5e-e4818124bc11" },
+  { n = 4, title = "První obrazy", mbid = "46527ec4-943b-4d64-931e-074b0884cf31" },
+  { n = 5, title = "Peklo", mbid = "57357266-8381-4942-b2c5-dacfc0029077" },
+  { n = 6, title = "Metafyzik", mbid = "3af99194-3762-46c5-a3f8-69f92260f601" },
+  { n = 7, title = "Skřítci", mbid = "52793c6a-222b-431b-91fc-516453f947a8" },
+  { n = 8, title = "Sklárna", mbid = "5a876f1f-3df5-4ae9-8c6b-930f1ae6294e" },
+  { n = 9, title = "Sbor", mbid = "65658c4d-9deb-41f2-b9c1-e44b344004a7" },
+  { n = 10, title = "Rvačka", mbid = "5c34a2c1-3f73-46f5-a660-b385bb055b7d" },
+  { n = 11, title = "Zpovědnice", mbid = "27c9f259-a4cb-47cf-98be-4ad33651c49b" },
+  { n = 12, title = "Zimní cesta", mbid = "892b5d1f-951f-41af-a65b-a96de0ecd8dc" },
+  { n = 13, title = "Závěr", mbid = "2af80908-6e1e-4ce4-950c-fe90075cab61" },
+]
+
+[[release]]
+mbid = "1f919d03-ae1b-393f-9ad4-f36beaa4d054"
+title = "Uši"
+type = "album"
+date = "1999"
+tracks = [
+  { n = 1, title = "Bosí", mbid = "c58a54d9-b010-43b4-b4a2-7f860efcf81b" },
+  { n = 2, title = "Tenký led", mbid = "a8bd4901-c14d-4ad9-bab1-d1bf5fce9de6" },
+  { n = 3, title = "Kovbojská", mbid = "1afa03e0-8750-4730-af09-d74760e9e3e9" },
+  { n = 4, title = "Oko", mbid = "a21b0982-79dd-448b-882c-7b67a2817a27" },
+  { n = 5, title = "Uši", mbid = "a335c756-552e-463d-a9fb-c71f9901821b" },
+  { n = 6, title = "Strach", mbid = "c962b4e8-1d66-4274-907a-13b4f22e7f95" },
+  { n = 7, title = "Pot", mbid = "c51f3826-e165-4d75-b272-192d721da196" },
+  { n = 8, title = "Řeka", mbid = "c32a7917-5f8c-41dd-9e30-29848f3d16b3" },
+  { n = 9, title = "Ticho", mbid = "fdcad78e-638a-4118-a53f-d0e80ec0b546" },
+]
+
+[[release]]
+mbid = "37691578-76e3-31e0-99e0-915be8cf1bad"
+title = "Rybí tuk"
+type = "album"
+date = "2003"
+tracks = [
+  { n = 1, title = "Pocity plotu", mbid = "67fcc637-2d46-4c92-8c00-8456b9f64cae" },
+  { n = 2, title = "Tříska", mbid = "e68b0f44-44f9-4236-a48f-0a0d4df166f0" },
+  { n = 3, title = "Tíha", mbid = "31323fb7-fd5b-470b-9cee-2a63b508ef99" },
+  { n = 4, title = "Rybí tuk", mbid = "76a2a896-f848-4e06-8649-c2189825d3fa" },
+  { n = 5, title = "Mlha", mbid = "04a9482e-0861-4208-8645-8bd500a98ba6" },
+  { n = 6, title = "Lavina", mbid = "2e84b5ab-5af8-4fee-ac51-d95768b1099f" },
+  { n = 7, title = "Chvíle", mbid = "6075ff2d-7622-4948-af8a-c065df45e0be" },
+  { n = 8, title = "Tvář", mbid = "48b4fec4-b38b-4a93-b048-38f826d29375" },
+  { n = 9, title = "Hodiny", mbid = "933c5cb1-e65c-426e-8020-625c519aa4fc" },
+  { n = 10, title = "Řeč", mbid = "d0969b19-f292-44e0-be48-d6a1418b6030" },
+  { n = 11, title = "Proud", mbid = "64b4ea60-27b6-4527-95ee-9478a9330ad6" },
+]
+
+[[release]]
+mbid = "a1cdc86d-64ad-4749-a8fb-ece2024f0520"
+title = "Caves"
+type = "album"
+date = "2010"
+tracks = [
+  { n = 1, title = "Cave", mbid = "ac6c692c-5fd8-4352-801d-1df62e0682ff" },
+  { n = 2, title = "Droplet", mbid = "359749d4-4261-4513-9a79-ac21fee9a23f" },
+  { n = 3, title = "Abyss", mbid = "3352b67b-4cd4-410d-995f-8f05459ad178" },
+  { n = 4, title = "Reel", mbid = "dcf92f3f-5ac5-4284-a598-9d7d42f81468" },
+  { n = 5, title = "Nugget", mbid = "1404d09b-67b6-4515-9967-b5e6ac527e36" },
+  { n = 6, title = "Fascination", mbid = "7e38e9eb-2897-4968-927f-385246a8bc89" },
+  { n = 7, title = "Ceilings", mbid = "48320e8b-5946-40af-bfdf-8eaf1aa6558c" },
+  { n = 8, title = "Shelter", mbid = "1cec03d9-9dd4-48ac-a708-e5f187f1a50a" },
+  { n = 9, title = "Marianne", mbid = "2b674a83-4b00-481e-807b-fa6b0cd5f6e9" },
+  { n = 10, title = "Cranny", mbid = "4bca4d7c-0bab-42b0-9c96-d5ae7554db2c" },
+  { n = 11, title = "Lullaby For Anezka", mbid = "d5522eb6-ff93-4025-a8cd-bcd4bd5108cd" },
+]
+
+[[release]]
+mbid = "52109483-2865-448a-b88d-73e2c6c5339a"
+title = "Pohádek ze Zapotřebí znovuudělání fortelné"
+type = "album"
+date = "2012-02"
+tracks = [
+  { n = 1, title = "Tady", mbid = "64ac45c6-22e1-4a22-b1d7-c73c2264aad8" },
+  { n = 2, title = "Ráno a noc", mbid = "c6b8d27d-be19-4703-a6b7-11618594ed4b" },
+  { n = 3, title = "Bílá hůl", mbid = "4ad9c68a-568f-409b-b5cc-d93573decc77" },
+  { n = 4, title = "Znovu", mbid = "09d88955-1e0e-497e-a448-4c24c75f6997" },
+  { n = 5, title = "40 vodník", mbid = "f3ceac7f-412b-4726-90c3-eabb97a1b35f" },
+  { n = 6, title = "Hlína", mbid = "52d514f0-671e-4de8-9499-5387e163dafd" },
+  { n = 7, title = "40 do bot", mbid = "08802571-f565-46f9-8b5c-cd8569612ace" },
+  { n = 8, title = "Ažpak", mbid = "2de1b9be-3ffc-4361-abb4-29f9aeee6ac1" },
+  { n = 9, title = "Tání", mbid = "a24e2f00-fed1-4e3b-a72c-acac2b265ef4" },
+  { n = 10, title = "40 kouzelník", mbid = "db2ce0db-3a8f-4fe5-b42e-237621f74dad" },
+  { n = 11, title = "Málokdy", mbid = "2a840cd3-b584-4e97-ae15-ad72a4287513" },
+  { n = 12, title = "Kůželína", mbid = "f34927e7-82da-4c62-9ca9-d4260d58e202" },
+]
+
+[[release]]
+mbid = "974e298b-c67d-4bd5-90f8-a2d977d59c0b"
+title = "Tři Křížky"
+type = "album"
+date = "2015-09-21"
+tracks = [
+  { n = 1, title = "Slaďák", mbid = "2de70fe8-0a4c-4ef8-9ee4-78ed663523e3" },
+  { n = 2, title = "50%", mbid = "4f89e6cf-0558-4945-8dc6-9b4d3b84fbfd" },
+  { n = 3, title = "Slechy", mbid = "aeb759f1-3b68-4d7b-9985-4aa89255cd59" },
+  { n = 4, title = "Blázen", mbid = "2d10222e-90dd-4c23-8617-2720679beaa9" },
+  { n = 5, title = "Obvyklý Savec", mbid = "3fda4eb0-82be-48a6-98e0-cda935049ec7" },
+  { n = 6, title = "Maruška", mbid = "63306cd9-aeae-4a4e-ae91-e9a20b281ae4" },
+  { n = 7, title = "Obavy", mbid = "cdd4a0f7-bde4-4d52-bc5f-44e8756907e7" },
+  { n = 8, title = "Kytovka", mbid = "0a5641db-2cab-4acd-a758-0b93ca7ae867" },
+  { n = 9, title = "Rez", mbid = "853e6a65-ee06-419c-961b-9e5b3bf1f719" },
+  { n = 10, title = "Hmotnost", mbid = "5f44c365-dd3f-498c-b7f9-ec56e06db167" },
+  { n = 11, title = "Ano Či Či", mbid = "336f446c-50ae-4127-9f18-0d02d23cbf3e" },
+]
+
+[[release]]
+mbid = "1e2ed126-e992-46a4-85f7-f216f319eb3d"
+title = "Kry"
+type = "album"
+date = "2018-07-09"
+tracks = [
+  { n = 1, title = "Vločky", mbid = "f48142d9-aaae-419c-8871-26ac8ae6de04" },
+  { n = 2, title = "Praskání", mbid = "e7a393b6-caba-42ab-bb2c-38420284122d" },
+  { n = 3, title = "Smetí", mbid = "25a223a0-839e-4a83-9245-b26e38611b68" },
+  { n = 4, title = "Pád", mbid = "8d2be0a5-9bd1-4f08-bf10-937f0388634d" },
+  { n = 5, title = "Cesta", mbid = "94e62a27-6365-471a-989c-10ac590ed6f5" },
+  { n = 6, title = "Dým", mbid = "67c089f2-2735-4909-8e7e-234d892262f8" },
+  { n = 7, title = "Věci", mbid = "b765c04a-c78d-4cd8-a6e5-9dc402e61499" },
+  { n = 8, title = "Kry", mbid = "ae086a03-fed7-4cef-bb2a-5fe8522bfa46" },
+]
+
+[[release]]
+mbid = "392ffe0e-c686-4130-96e7-7d2abef72b29"
+title = "Pět ran do čepice"
+type = "album"
+date = "2019-11-01"
+tracks = [
+  { n = 1, title = "Ježek pančoška", mbid = "0859b4a9-52b9-427f-b536-a3dfe23800c9" },
+  { n = 2, title = "Slepýš ivan", mbid = "cbaf7ef9-f447-4d30-bdc4-1f8543ccfa10" },
+  { n = 3, title = "Ropucha dáša", mbid = "0d80b34f-2ce8-4881-b63c-10e9b1e338e2" },
+  { n = 4, title = "Netopýr florián", mbid = "fcc496cf-6a61-4dc5-92b4-e8a17b07aaa2" },
+  { n = 5, title = "Rak vincent", mbid = "0bbeeac2-26fb-4d90-8fcd-89b31ca670d1" },
+  { n = 6, title = "Ještěrka karla", mbid = "1504aac0-3f2b-48b6-ab08-6b28ba34bbd5" },
+  { n = 7, title = "Zlatohlávek záhoř", mbid = "8894d86c-fca5-4d7b-984a-5d29fe03f0f3" },
+  { n = 8, title = "Holub emil", mbid = "e0f77a84-db0c-4aa8-ba6a-b49ee722d910" },
+  { n = 9, title = "Červotoč artur", mbid = "357ecb3a-f9c1-4c91-a5ce-7ee4ec011c82" },
+  { n = 10, title = "Pavouk pech", mbid = "a62a211b-fe55-4d93-a064-27f04de6df4b" },
+  { n = 11, title = "Kocour bruno", mbid = "d992b6e9-ccb9-4981-bf8c-8b2e2d53b243" },
+  { n = 12, title = "Stonožka viktorie", mbid = "3a23bd92-993e-4154-b417-a50d726dd674" },
+  { n = 13, title = "Dvě krysy", mbid = "8d5c5988-879d-413e-a448-cce641a9b1c0" },
+]
