@@ -447,6 +447,7 @@ mbid = "0853e292-94df-47fd-84cd-7b73613d1177"
 title = "Tea for the Tillerman²"
 type = "album"
 date = "2020-05-28"
+spotify = "1FKScTiXaADVfAp6gTWHKj"
 tracks = [
   { n = 1, title = "Where Do the Children Play?", mbid = "254289eb-0bcd-40ab-a98c-6b3edab2bf08" },
   { n = 2, title = "Hard Headed Woman", mbid = "81af61cc-5d4f-4891-89d6-35321047205b" },
