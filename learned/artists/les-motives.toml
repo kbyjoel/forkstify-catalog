@@ -1,4 +1,4 @@
-plays = 1.0
+plays = 2.0
 last = "2026-12-29"
 weight = 1.0
 added = true
@@ -12,6 +12,10 @@ last = "2026-12-29"
 [tops."Hasta Siempre"]
 liked = true
 albums = ["Motivés ! Chants de lutte"]
+
+[tops."Hasta siempre"]
+plays = 1.0
+last = "2026-12-29"
 
 [tops."Motivés, le chant des partisans"]
 liked = true

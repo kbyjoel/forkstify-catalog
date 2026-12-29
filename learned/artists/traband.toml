@@ -55,6 +55,9 @@ last = "2026-12-18"
 plays = 1.0
 last = "2026-12-18"
 
+[tops."Sáro!"]
+liked = true
+
 [tops."Trosecnik / Pani domaci"]
 plays = 1.0
 last = "2026-12-18"
@@ -64,6 +67,10 @@ plays = 1.0
 last = "2026-12-17"
 liked = true
 albums = ["Přítel člověka"]
+
+[tops."Zizkovska romance / Zizkov Love-Affair"]
+liked = true
+albums = ["Road Movie"]
 
 [tops."Zlodej A Dezertér"]
 plays = 1.0

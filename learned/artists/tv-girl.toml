@@ -1,6 +1,7 @@
 plays = 5.891363960729002
 last = "2026-11-11"
 weight = 1.4285714626312256
+unliked = true
 added = true
 
 [tops."Blue Hair"]
@@ -19,6 +20,8 @@ last = "2026-11-04"
 plays = 1.9700724360405784
 last = "2026-11-11"
 
-[connections]
-cigarettes-after-sex = 4
-xxxtentacion = 3
+[links.cigarettes-after-sex]
+strength = 4
+
+[links.xxxtentacion]
+strength = 3
