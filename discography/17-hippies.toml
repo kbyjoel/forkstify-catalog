@@ -286,6 +286,49 @@ tracks = [
 ]
 
 [[release]]
+mbid = "ce018295-d9cc-44f9-a044-c8f2eeb6e5be"
+title = "Anatomy & Metamorphosis"
+type = "album"
+date = "2016-01-15"
+by_hand = true
+tracks = [
+  { disc = 1, n = 1, title = "Son mystère", mbid = "ee22b752-5e4a-44f6-aa1e-a12f8aacd0e9" },
+  { disc = 1, n = 2, title = "Uz", mbid = "5744f5e5-dde4-4ebd-9b1d-af1a3e1712b0" },
+  { disc = 1, n = 3, title = "Beast on Your Tracks", mbid = "7f498ee5-e762-4943-93c8-aa08d5965df7" },
+  { disc = 1, n = 4, title = "Saragina Rumba", mbid = "ca8ca571-05b2-47ec-8639-cdb949d6664e" },
+  { disc = 1, n = 5, title = "Marlène", mbid = "a00eb523-edd6-43ea-b2d5-654308c0d9b3" },
+  { disc = 1, n = 6, title = "Was bleibt", mbid = "6ba458b3-2891-44d9-a3f0-79e37b131aa0" },
+  { disc = 1, n = 7, title = "Saint Behind the Glass", mbid = "38da0c6c-789f-4511-a824-153363ea466b" },
+  { disc = 1, n = 8, title = "Jovano Jovanke", mbid = "581aef8a-fca0-46fa-b655-7674789bcb2d" },
+  { disc = 1, n = 9, title = "Jolies filles", mbid = "022cdbaa-73bd-4b09-bbb3-830096d9f031" },
+  { disc = 1, n = 10, title = "Wann war das?", mbid = "0fcffbfd-5d10-4d48-8d71-96e748bffd47" },
+  { disc = 1, n = 11, title = "Adieu", mbid = "de32930e-5e0f-4bb4-a28b-345ad4f69377" },
+  { disc = 1, n = 12, title = "Stern am Ende der Welt", mbid = "5887b119-58ac-491b-91a4-6da6a4ac4c30" },
+  { disc = 1, n = 13, title = "Le son mystère", mbid = "b385f106-062d-424c-975e-2498b2955932" },
+  { disc = 1, n = 14, title = "Lazy Friends & Promises", mbid = "396d4c3e-2514-4516-9ee7-aace037b44a7" },
+  { disc = 1, n = 15, title = "Deine Tränen", mbid = "26aabe64-4c50-48d8-ad17-0e426d76d521" },
+  { disc = 1, n = 16, title = "Just Like You", mbid = "82f79478-7fdf-40e4-a211-5cab59de5596" },
+  { disc = 1, n = 17, title = "Valser nel bosco", mbid = "eaf71457-dad4-4820-a120-0f0a412e63ba" },
+  { disc = 1, n = 18, title = "Frau von ungefähr", mbid = "c2318b40-0aa5-486e-94a3-79b4b6b99691" },
+  { disc = 1, n = 19, title = "So leicht", mbid = "90db644a-a9c0-47dc-8274-057bf55174e1" },
+  { disc = 1, n = 20, title = "Hoyaka", mbid = "67d5eadb-0ff3-4488-80ed-3a9e3f9ffc0e" },
+  { disc = 2, n = 1, title = "Las mujeres mágicas de la calle mía", mbid = "36bb451e-5241-41fe-9141-fa8262af8282" },
+  { disc = 2, n = 2, title = "Uz ti sceglie", mbid = "2496a36b-84f7-45dc-b319-b1fbd58caa49" },
+  { disc = 2, n = 3, title = "Solitaire", mbid = "ea3d55ab-c598-4f86-9460-b8b14802fad4" },
+  { disc = 2, n = 4, title = "Thorn", mbid = "a0149621-2bda-41e3-89cc-f2c72cd5d1bf" },
+  { disc = 2, n = 5, title = "Schattenmann", mbid = "47e3dee7-623b-4661-8991-574be280c371" },
+  { disc = 2, n = 6, title = "Mijn mysterie", mbid = "37ad6fec-9763-4e37-b07f-2446337e993d" },
+  { disc = 2, n = 7, title = "Adieu", mbid = "023ed410-a092-4418-8093-8dfc827befb8" },
+  { disc = 2, n = 8, title = "Just Like You", mbid = "334a1e0d-57d6-464c-96b0-ee97b82b9d8d" },
+  { disc = 2, n = 9, title = "Диджей идёт домой (DJ id’ot domoy / Der DJ kehrt heim)", mbid = "be368f25-ddca-4e52-8e13-a7c54af217ba" },
+  { disc = 2, n = 10, title = "Sobreviviendo", mbid = "326e2d25-8469-4957-9e70-7f47979d5095" },
+  { disc = 2, n = 11, title = "Jolies filles", mbid = "afe650e2-ec4a-4f42-bae6-be93b8be0226" },
+  { disc = 2, n = 12, title = "Jiao hui ji guang (Funken der Berührung)", mbid = "1730bf60-b7fe-4a6b-864d-5402b004068a" },
+  { disc = 2, n = 13, title = "Son mystère", mbid = "7eca7af2-1dda-4084-911f-4d742fc96960" },
+  { disc = 2, n = 14, title = "Stranger", mbid = "f0779d7d-dd64-4c48-8eef-30bd3850bf42" },
+]
+
+[[release]]
 mbid = "4ecd56ce-f7b2-4b10-8f9a-3926d8149f13"
 title = "Gold"
 type = "single"
