@@ -108,6 +108,38 @@ tracks = [
 ]
 
 [[release]]
+mbid = "4c06b79c-cb99-34cb-806a-a9c50bb45966"
+title = "Le Tour de -M-"
+type = "album"
+date = "2001-05"
+by_hand = true
+tracks = [
+  { disc = 1, n = 1, title = "Prélude", mbid = "ff9d3d67-b3d4-4a45-b5f4-7a14ce5d1a7e" },
+  { disc = 1, n = 2, title = "Je dis aime", mbid = "7d6309cb-721f-4c53-8a01-694369372773" },
+  { disc = 1, n = 3, title = "Monde virtuel", mbid = "feb3304c-ba0b-4d6c-9762-9f42a8811d35" },
+  { disc = 1, n = 4, title = "Faut oublier", mbid = "49bf945a-8de0-4135-ad72-d20a999efc26" },
+  { disc = 1, n = 5, title = "Souvenir du futur", mbid = "e05a24ae-77ae-4ac8-afb3-53ff7f526182" },
+  { disc = 1, n = 6, title = "L'Amour ma thématique", mbid = "7872b820-7801-4026-97ad-f535244516d3" },
+  { disc = 1, n = 7, title = "Le Mec hamac", mbid = "5e9096d9-eb0a-4bb4-b64e-65b709c1e65d" },
+  { disc = 1, n = 8, title = "La Fleur", mbid = "5dfe4f68-63ca-4e55-aad1-26c59efe1ecc" },
+  { disc = 1, n = 9, title = "Onde sensuelle", mbid = "4268b503-43cb-42c2-90fd-d0f41361c1da" },
+  { disc = 1, n = 10, title = "Le Baptême", mbid = "6381f812-2495-44a9-b75d-abc943126669" },
+  { disc = 1, n = 11, title = "Le Festival de connes", mbid = "19118b95-cf36-4340-b175-9505f5ed3a47" },
+  { disc = 1, n = 12, title = "Au suivant", mbid = "fd42aaf8-56c7-409a-b5e2-d7532fa7af33" },
+  { disc = 1, n = 13, title = "Le Blues de Soustons", mbid = "763da5e2-1fa5-46ab-bf1c-e48a560500b1" },
+  { disc = 2, n = 1, title = "Jam Man", mbid = "f7b5f956-a8c1-4de5-bccb-b0aa9789161b" },
+  { disc = 2, n = 2, title = "Le Complexe du corn flakes", mbid = "5a37b388-375b-438c-ba6e-e8b4910516ec" },
+  { disc = 2, n = 3, title = "Cardiac Danse", mbid = "10b92bea-5210-47cb-9434-5d723868eacb" },
+  { disc = 2, n = 4, title = "À celle qui dure", mbid = "505f3b56-98cf-43e4-accd-eb7b48f5644e" },
+  { disc = 2, n = 5, title = "Close to Me", mbid = "de01b488-bb89-4551-b96d-73708ff1ea97" },
+  { disc = 2, n = 6, title = "Mama Sam", mbid = "2a88501e-1458-4004-a0dd-97a5a5104283" },
+  { disc = 2, n = 7, title = "Bonoboo", mbid = "39ebae26-2888-4823-90a7-230857d9a55f" },
+  { disc = 2, n = 8, title = "Machistador", mbid = "36bd9a28-f51d-41b2-8c32-ac2decaafe69" },
+  { disc = 2, n = 9, title = "Nostalgic du cool", mbid = "00788d0c-4035-44ac-8eb1-25549d38fdf0" },
+  { disc = 2, n = 10, title = "Je dis…", mbid = "c9735a02-2e46-42a3-9130-1463ea6211d3" },
+]
+
+[[release]]
 mbid = "74a5c8b7-4f19-4134-b71f-618b8d7a2320"
 title = "En piste"
 type = "single"
