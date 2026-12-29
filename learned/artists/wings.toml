@@ -2,6 +2,7 @@ plays = 2.9480333914746257
 last = "2026-10-06"
 weight = 1.0
 added = true
+starts = 1
 
 [tops."Band On The Run"]
 plays = 1.9554462206115173
@@ -11,3 +12,11 @@ liked = true
 [tops."Silly Love Songs"]
 plays = 1.0
 last = "2026-10-06"
+
+[links.blur]
+strength = 3
+added_on = "2026-12-29"
+
+[links.the-beatles]
+strength = 3
+added_on = "2026-12-29"
