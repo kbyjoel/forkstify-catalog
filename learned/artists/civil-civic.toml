@@ -2,3 +2,30 @@ plays = 0.0
 weight = 1.0
 added = true
 added_on = "2026-12-27"
+starts = 1
+
+[tops."Run Overdrive"]
+liked = true
+albums = ["Rules"]
+
+[links.jay-reatard]
+strength = 3
+added_on = "2026-12-29"
+
+[links.nasser]
+strength = 3
+how = "similar"
+why = ["Electronic rock built on heavy riffs, synths and relentless dancefloor drive."]
+added_on = "2026-12-29"
+
+[links.peter-kernel]
+strength = 3
+how = "similar"
+why = ["Bass-driven European art-punk duos with noisy guitars and taut, angular hooks."]
+added_on = "2026-12-29"
+
+[links.supersystem]
+strength = 3
+how = "similar"
+why = ["Wiry post-punk guitars locked to synths and danceable, driving electronic beats."]
+added_on = "2026-12-29"

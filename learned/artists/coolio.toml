@@ -1,6 +1,7 @@
 plays = 1.0
 last = "2026-09-13"
 weight = 1.0
+unliked = true
 added = true
 
 [tops."Gangsta's Paradise"]
