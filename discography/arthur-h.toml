@@ -132,6 +132,34 @@ tracks = [
 ]
 
 [[release]]
+mbid = "3ae80343-cee3-380a-b068-1553e2c90748"
+title = "Piano Solo"
+type = "album"
+date = "2002-06-11"
+by_hand = true
+tracks = [
+  { disc = 1, n = 1, title = "L'Alcool", mbid = "7540d3d7-65f5-4a4e-bbe5-add992793132" },
+  { disc = 1, n = 2, title = "www.com", mbid = "8b42b27d-89b7-4f86-b0cb-e9bf7d0e2a67" },
+  { disc = 1, n = 3, title = "Nue au soleil", mbid = "66138c2b-6c27-4bf4-8c9b-96869da6fd70" },
+  { disc = 1, n = 4, title = "La Magie (interlude)", mbid = "12000d23-fc3e-4867-9aca-403249f8387a" },
+  { disc = 1, n = 5, title = "Chem-cheminée", mbid = "f36a2762-52a3-45be-b042-21b02e4508bf" },
+  { disc = 1, n = 6, title = "Cool Jazz", mbid = "430257f7-7593-4f23-b1ce-ac48a5987f7a" },
+  { disc = 1, n = 7, title = "The Man I Love", mbid = "13e59f39-4e59-4062-a7ca-295e234653f4" },
+  { disc = 1, n = 8, title = "Je rêve de toi", mbid = "a18fd9e3-769d-4b38-9b94-357ba91a1f1d" },
+  { disc = 1, n = 9, title = "La Baron noir", mbid = "8b46eeda-0bfa-41fa-ba61-e2419e603ef9" },
+  { disc = 1, n = 10, title = "Le Temps d'un éclair", mbid = "f8818f27-2edd-44c4-ac99-5767daa1dadb" },
+  { disc = 1, n = 11, title = "J'ai un revolver", mbid = "1f9d0ee7-2c1f-426d-947e-b802f8c41573" },
+  { disc = 1, n = 12, title = "Crazy Rag (interlude)", mbid = "8ae792d0-cdc6-4066-a39f-588891002688" },
+  { disc = 1, n = 13, title = "La Lune", mbid = "b4df4468-3341-4862-8067-ca681725119e" },
+  { disc = 1, n = 14, title = "Inséparables mais…", mbid = "ae04db77-7af9-4e31-81f3-14cf83f12a4e" },
+  { disc = 1, n = 15, title = "Ô Carnaval", mbid = "54b62bc2-a818-42f9-a23d-271ebb61836c" },
+  { disc = 1, n = 16, title = "Hollywood", mbid = "4f0f95b8-ffb3-4c11-87ea-c903cd67d40b" },
+  { disc = 1, n = 17, title = "Souffle électrique", mbid = "4512842b-9fe5-49df-a278-13215d36a52e" },
+  { disc = 2, n = 1, title = "Johnny Palmer", mbid = "b4bfc5a3-158e-4bef-979e-ededc782b764" },
+  { disc = 2, n = 2, title = "Petite reine", mbid = "f7cbb320-b1b8-453e-8580-5f0b34f1c366" },
+]
+
+[[release]]
 mbid = "d5103bcf-25b8-312b-995d-2db994b4d98e"
 title = "Négresse blanche"
 type = "album"
